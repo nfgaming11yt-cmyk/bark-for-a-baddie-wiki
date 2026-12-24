@@ -2,7 +2,7 @@
 layout: default
 title: Events
 permalink: /events/
-color: blue
+star: astronaut
 lead: Something happens on the street every few minutes.
 ---
 ## Baddie Rush
@@ -26,7 +26,6 @@ Baddie Rush and weather both wait while a [raid](../raids/) is on.
 
 Step into the ring in the lobby and bark against another player, or against Big Dog. A battle lasts 15 seconds. A win gives 10 season stars.
 
-![A bark battle in the lobby, with Big Dog ahead 215 to 25](../assets/img/bark-battle.webp)
-*A battle against Big Dog, from an earlier version.*
+![Big Dog against a Streetwear baddie](../assets/img/battle.webp)
 
 Ten wins against players unlock the Top Dog title and the Champion Belt. Wins against Big Dog don't count for those.

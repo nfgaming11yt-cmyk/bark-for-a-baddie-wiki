@@ -2,7 +2,7 @@
 layout: default
 title: How to play
 permalink: /how-to-play/
-color: pink
+star: streetwear
 lead: Bark to catch baddies. Baddies earn money. Money makes you louder.
 ---
 ## The bark
@@ -13,8 +13,13 @@ Stand in the bark zone and hold the bark button, or **E** on a keyboard. A bar f
 - If you hold too long, the bar drops again.
 - A baddie needs 1 to 4 barks, depending on her [rarity](../baddies/#rarities).
 
-![The bark zone in front of Front Row, with the bark button and the loudness bar](../assets/img/bark-street.webp)
-*The bark zone during a Baddie Rush, from an earlier version. The bar at the bottom shows how loud you need to be for the next zone.*
+Try it here:
+
+<div class="try">
+<div class="meter" aria-hidden="true"><div id="fill"></div><i></i></div>
+<button id="bark" type="button">Hold to bark</button>
+<p id="result" role="status">Let go when the bar is almost full.</p>
+</div>
 
 ## Your spot
 

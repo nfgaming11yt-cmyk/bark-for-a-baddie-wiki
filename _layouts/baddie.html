@@ -1,0 +1,87 @@
+---
+layout: base
+---
+{% assign b = site.data.baddies | where: "slug", page.key | first %}{% assign prev = site.data.baddies | where: "slug", page.prev_key | first %}{% assign next = site.data.baddies | where: "slug", page.next_key | first %}{% capture img %}{{ '/assets/img/baddies/' | relative_url }}{% endcapture %}
+<main id="main" class="baddie" data-slug="{{ b.slug }}" data-group="{{ b.group }}" data-mult="{{ b.mult }}" data-name="{{ b.name }}"{% if b.glow %} data-glow="#{{ b.glow }}"{% endif %}>
+  <section class="show">
+    <div class="show-in">
+      <div class="stage">
+        <img src="{{ img }}{{ b.slug }}.webp" alt="{{ b.name }}" width="480" height="640">
+        <canvas aria-label="{{ b.name }} in 3D. Drag to turn her."></canvas>
+        <span class="woof" aria-hidden="true">WOOF!</span>
+        <button class="bark" type="button">Bark at her</button>
+      </div>
+      <div class="info">
+        <h1 class="sticker">{{ b.name }}</h1>
+        <p class="blurb">{{ b.blurb }}</p>
+        <p class="when" data-when hidden></p>
+        <form class="pick" id="pick">
+          <output><b id="income">{{ b.rows[0].income }} per second</b><span id="price">Sells for {{ b.rows[0].price }}</span></output>
+          {% if b.group == "season" %}
+          <fieldset><legend>Season Pass reward</legend>
+            <label><input type="radio" name="tier" value="4" checked><span>Level 1: Epic, normal size</span></label>
+            <label><input type="radio" name="tier" value="6"><span>Level 20: Mythical, giant</span></label>
+          </fieldset>
+          {% else %}
+          <fieldset><legend>Rarity</legend>{% for t in b.tiers %}{% assign r = site.data.rarities[t] %}<label style="--d:{{ r.color | prepend: '#' }}"><input type="radio" name="tier" value="{{ t }}"{% if forloop.first %} checked{% endif %}><span><i></i>{{ r.name }}</span></label>{% endfor %}</fieldset>
+          {% if b.group == "street" %}
+          <fieldset><legend>Version</legend><label><input type="radio" name="look" value="" data-mult="1" checked><span>Normal</span></label><label><input type="radio" name="look" value="Golden" data-mult="2"><span>Golden x2</span></label><label><input type="radio" name="look" value="Lava" data-mult="3"><span>Lava x3</span></label><label><input type="radio" name="look" value="Rainbow" data-mult="5"><span>Rainbow x5</span></label><label><input type="radio" name="look" value="Diamond" data-mult="8"><span>Diamond x8</span></label><label><input type="radio" name="look" value="Galaxy" data-mult="12"><span>Galaxy x12</span></label></fieldset>
+          {% endif %}
+          <fieldset><legend>Size</legend><label><input type="radio" name="size" value="0"><span>Tiny</span></label><label><input type="radio" name="size" value="1" checked><span>Normal</span></label><label><input type="radio" name="size" value="2"><span>Big</span></label><label><input type="radio" name="size" value="3"><span>Giant</span></label></fieldset>
+          {% endif %}
+          <label class="level">Level <b id="lv">1</b><input type="range" name="level" min="1" max="10" value="1"></label>
+        </form>
+      </div>
+    </div>
+  </section>
+  <div class="paper text">
+    {% if b.group == "street" %}
+    <h2 id="looks">Her looks</h2>
+    <p>Pick one to put it on her. Common, Uncommon, Rare, Very Rare, Epic and Mythical all wear her normal look.</p>
+    <div class="looks">
+      {% assign looks = "base,Golden,Lava,Rainbow,Diamond,Galaxy,Legendary,Ruby,Emerald,Secret,Godly" | split: "," %}
+      {% assign says = "All other rarities,Version: x2 money,Version: x3 money,Version: x5 money,Version: x8 money,Version: x12 money,Rarity,Rarity,Rarity,Rarity,Rarity" | split: "," %}
+      {% for l in looks %}<button type="button" data-look="{{ l }}"><img src="{{ img }}{{ b.slug }}-{{ l | downcase }}.webp" alt="" width="240" height="320" loading="lazy"><b>{% if l == "base" %}Normal{% else %}{{ l }}{% endif %}</b><span>{{ says[forloop.index0] }}</span></button>{% endfor %}
+    </div>
+    {% endif %}
+    <h2 id="sizes">Her sizes</h2>
+    {% if b.group == "season" %}<p>From the Season Pass she comes in two sizes: normal at level 1 and giant at level 20.</p>{% else %}<p>Her size is a matter of luck when you get her, and it changes her money.</p>{% endif %}
+    <div class="sizes">
+      {% if b.group != "season" %}<div style="--s:.75"><img src="{{ img }}{{ b.slug }}.webp" alt="" loading="lazy" width="480" height="640"><b>Tiny</b><span>x0.75 money<br>20% chance</span></div>{% endif %}
+      <div style="--s:1"><img src="{{ img }}{{ b.slug }}.webp" alt="" loading="lazy" width="480" height="640"><b>Normal</b><span>x1 money{% if b.group != "season" %}<br>60% chance{% endif %}</span></div>
+      {% if b.group != "season" %}<div style="--s:1.25"><img src="{{ img }}{{ b.slug }}.webp" alt="" loading="lazy" width="480" height="640"><b>Big</b><span>x1.5 money<br>16% chance</span></div>{% endif %}
+      <div style="--s:1.6"><img src="{{ img }}{{ b.slug }}.webp" alt="" loading="lazy" width="480" height="640"><b>Giant</b><span>x3 money{% if b.group != "season" %}<br>4% chance{% endif %}</span></div>
+    </div>
+    <h2 id="perks">Her perks</h2>
+    <ul class="perks">
+      {% case b.group %}
+      {% when "street" %}<li><b>+5% money</b>Finding your first {{ b.name }} adds 5% to all your money. Every new type does.</li>
+      {% when "limited" %}<li><b>x10 money</b>She earns ten times as much as a normal baddie of the same rarity.</li>
+      {% when "boss" %}<li><b>x5 money</b>She earns five times as much as a normal baddie of the same rarity.</li>
+      {% when "season" %}<li><b>x10 money</b>She earns ten times as much as a normal baddie of the same rarity.</li>
+      {% endcase %}
+      <li><b>x1.5 as your favorite</b>Make her your favorite. While she follows you, you get x1.5 money.</li>
+      <li><b>Up to x2.8 with levels</b>Each level adds 20%. She gets a glowing ring at level 3, circling lights at level 6 and wings at level 10.</li>
+      <li><b>What she eats</b>Treats, and baddies in the {{ b.kind }} outfit. The same rarity gives 3 points, any other gives 1.</li>
+    </ul>
+    <h2 id="get">How to get her</h2>
+    {% case b.group %}
+    {% when "street" %}<p>Bark at her on the street. Every zone has all 14 types, and the zone decides her rarity. <a href="{{ '/zones/' | relative_url }}">See the chances per zone</a>.</p>
+    {% when "limited" %}<p>In her week, every new baddie on every street has a 0.7% chance to be her. Luck does not change that.</p>
+    {% when "boss" %}<p>Help to win a <a href="{{ '/raids/' | relative_url }}">raid</a> in her week. The rank of the raid decides her rarity and your chance, from 20% to 30%, plus bonuses.</p>
+    {% when "season" %}<p>She is a reward on the Season Pass track in her month. The pass costs 299 Robux, and you can buy it when the game opens. <a href="{{ '/packs-and-seasons/#seasons' | relative_url }}">More about seasons</a>.</p>
+    {% endcase %}
+    <div class="table" tabindex="0" role="region" aria-label="Rarities"><table>
+      <thead><tr><th>Rarity</th><th>Money per second</th><th>Sells for</th>{% if b.group == "boss" %}<th>Raid rank</th>{% elsif b.group == "season" %}<th>Reward</th>{% else %}<th>Barks</th><th>Zones</th>{% endif %}</tr></thead>
+      <tbody>{% for r in b.rows %}<tr><td>{{ r.tier }}</td><td>{{ r.income }}</td><td>{{ r.price }}</td>{% if b.group == "boss" %}<td>{{ r.rank }}</td>{% elsif b.group == "season" %}<td>{% if forloop.first %}Level 1, normal size{% else %}Level 20, giant{% endif %}</td>{% else %}<td>{{ r.barks }}</td><td>{{ r.zones }}</td>{% endif %}</tr>{% endfor %}</tbody>
+    </table></div>
+    <p>{% if b.group == "season" %}The giant already has her x3 for size in this table.{% else %}These are for normal size at level 1.{% endif %}</p>
+    {% if b.family.size > 0 %}
+    <h2 id="family">Same outfit</h2>
+    <ul class="grid small">{% for s in b.family %}{% assign f = site.data.baddies | where: "slug", s | first %}{% include tile.html b=f %}{% endfor %}</ul>
+    {% endif %}
+  </div>
+  <nav class="next" aria-label="More baddies">
+    {% for x in (0..1) %}{% if x == 0 %}{% assign o = prev %}{% else %}{% assign o = next %}{% endif %}<a href="{{ '/baddies/' | append: o.slug | append: '/' | relative_url }}" style="--c:#{{ o.color }}"><img src="{{ img }}{{ o.slug }}.webp" alt="" width="480" height="640" loading="lazy"><span>{% if x == 0 %}Previous{% else %}Next{% endif %}<b>{{ o.name }}</b></span></a>{% endfor %}
+  </nav>
+</main>

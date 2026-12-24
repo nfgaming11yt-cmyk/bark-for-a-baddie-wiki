@@ -1,9 +1,9 @@
-- {title: How to play, path: /how-to-play/, about: "The bark bar, your spot, money and what to do first"}
-- {title: Baddies, path: /baddies/, about: "Rarities, types, special versions, sizes and levels"}
-- {title: Zones, path: /zones/, about: "How loud you need to be and who walks where"}
-- {title: Raids, path: /raids/, about: "Bosses, ranks D to S and how to win the boss"}
-- {title: Packs and seasons, path: /packs-and-seasons/, about: "Weekly pack goals and the monthly star track"}
-- {title: Upgrades and items, path: /upgrades/, about: "Voice training, speakers, going viral, market items"}
-- {title: Events, path: /events/, about: "Baddie Rush, weather and bark battles"}
-- {title: Titles and trophies, path: /titles/, about: "What to show off and how to unlock it"}
-- {title: Shop, path: /shop/, about: "Planned Robux prices. Nothing is on sale yet"}
+- {title: How to play, path: /how-to-play/}
+- {title: Rarities and looks, path: /baddies/}
+- {title: Zones, path: /zones/}
+- {title: Raids, path: /raids/}
+- {title: Packs and seasons, path: /packs-and-seasons/}
+- {title: Upgrades and items, path: /upgrades/}
+- {title: Events, path: /events/}
+- {title: Titles and trophies, path: /titles/}
+- {title: Shop, path: /shop/}

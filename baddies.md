@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Baddies
+title: Rarities and looks
 permalink: /baddies/
-color: violet
-lead: 11 rarities and 14 types make 154 cards in the Baddie Book.
+star: popstar
+lead: What makes one baddie worth more than another.
 ---
 ## Rarities
 
@@ -23,20 +23,9 @@ lead: 11 rarities and 14 types make 154 cards in the Baddie Book.
 
 The [zones page](../zones/) shows where each rarity walks.
 
-## What is she worth?
-
-<div class="calc" id="calc"></div>
-
-This is before your own bonuses, such as types, friends and going viral.
-
 ## Types
 
-There are 14 types: Streetwear, Sporty, Y2K, Goth, Preppy, Cowgirl, Astronaut, Popstar, Anime Ninja, Anime Moon Mage, Anime Sky Pirate, Anime Sword Hero, Anime Cat Idol and Anime Mech Pilot.
-
-Every type comes in every rarity. Each different type you find gives **+5% money**.
-
-![Twelve of the fourteen types standing in two rows](../assets/img/types.webp)
-*Top: Popstar, Anime Ninja, Moon Mage, Sky Pirate, Sword Hero, Cat Idol. Bottom: Streetwear, Sporty, Y2K, Goth, Preppy, Cowgirl. Astronaut and Mech Pilot are not in this picture.*
+There are 14 types, and every type comes in every rarity. Each different type you find gives **+5% money**. All types earn the same: rarity, version, size and level decide her money. [See all types](../#street).
 
 ## Special versions
 
@@ -93,6 +82,3 @@ The normal order is Frost Queen, Bubblegum Star, Toxic Ninja, Sunset Cowgirl, Ne
 ## The Baddie Book
 
 The book keeps a card for every rarity of every type. Fill 50 cards for the Collector [title](../titles/) and all 154 for Book Master.
-
-![The Baddie Book, with found cards in color and missing cards as question marks](../assets/img/baddie-book.webp)
-*The Baddie Book in an earlier version. Missing cards show a question mark.*

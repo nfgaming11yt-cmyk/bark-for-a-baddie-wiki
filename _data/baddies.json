@@ -1,0 +1,4157 @@
+[
+ {
+  "slug": "streetwear",
+  "name": "Streetwear",
+  "group": "street",
+  "kind": "Streetwear",
+  "color": "3fb8ff",
+  "blurb": "An orange puffer jacket, cargo pants and a cap that never comes off.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "sporty",
+  "name": "Sporty",
+  "group": "street",
+  "kind": "Sporty",
+  "color": "ffd34d",
+  "blurb": "A teal jersey, red sneakers and a basketball always in her hand.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "cherry-champ"
+  ]
+ },
+ {
+  "slug": "y2k",
+  "name": "Y2K",
+  "group": "street",
+  "kind": "Y2K",
+  "color": "b79bff",
+  "blurb": "Pink heart top, low blue jeans and star-shaped shades from the year 2000.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "retro-pop"
+  ]
+ },
+ {
+  "slug": "goth",
+  "name": "Goth",
+  "group": "street",
+  "kind": "Goth",
+  "color": "c3f04f",
+  "blurb": "Black and purple from her cat-ear hair to her striped boots.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "shadow-goth",
+   "queen-cobra"
+  ]
+ },
+ {
+  "slug": "preppy",
+  "name": "Preppy",
+  "group": "street",
+  "kind": "Preppy",
+  "color": "ffb3c7",
+  "blurb": "Green blazer, red pleated skirt and a school book under her arm.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "candy-cutie"
+  ]
+ },
+ {
+  "slug": "cowgirl",
+  "name": "Cowgirl",
+  "group": "street",
+  "kind": "Cowgirl",
+  "color": "5ad6c5",
+  "blurb": "Two long braids, a sheriff's star on her hat and dusty boots.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "sunset-cowgirl",
+   "rodeo-rampage"
+  ]
+ },
+ {
+  "slug": "astronaut",
+  "name": "Astronaut",
+  "group": "street",
+  "kind": "Astronaut",
+  "color": "5566ff",
+  "blurb": "A white space suit with orange trim and a glass helmet.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "moonwalker"
+  ]
+ },
+ {
+  "slug": "popstar",
+  "name": "Popstar",
+  "group": "street",
+  "kind": "Popstar",
+  "color": "ffb52e",
+  "blurb": "Sky blue hair, a star on her top and a microphone that is always on.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "bubblegum-star",
+   "lava-diva",
+   "party-queen",
+   "new-year-diva"
+  ]
+ },
+ {
+  "slug": "anime-ninja",
+  "name": "Anime Ninja",
+  "group": "street",
+  "kind": "Anime Ninja",
+  "color": "ff6b86",
+  "blurb": "Spiky white hair, a scarf over her mouth and armour on her arms.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "toxic-ninja",
+   "jungle-ninja"
+  ]
+ },
+ {
+  "slug": "anime-moon-mage",
+  "name": "Anime Moon Mage",
+  "group": "street",
+  "kind": "Anime Moon Mage",
+  "color": "ff9bd8",
+  "blurb": "Huge blonde pigtails, a bow and a long white staff.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "frost-queen",
+   "moon-empress",
+   "countdown-queen"
+  ]
+ },
+ {
+  "slug": "anime-sky-pirate",
+  "name": "Anime Sky Pirate",
+  "group": "street",
+  "kind": "Anime Sky Pirate",
+  "color": "a5dfff",
+  "blurb": "Teal hair, an eye patch, a red coat and a sword on her hip.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "ocean-captain",
+   "captain-thunder",
+   "surf-captain"
+  ]
+ },
+ {
+  "slug": "anime-sword-hero",
+  "name": "Anime Sword Hero",
+  "group": "street",
+  "kind": "Anime Sword Hero",
+  "color": "6fd98a",
+  "blurb": "Flame orange hair, silver armour and a red cape.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "royal-blade"
+  ]
+ },
+ {
+  "slug": "anime-cat-idol",
+  "name": "Anime Cat Idol",
+  "group": "street",
+  "kind": "Anime Cat Idol",
+  "color": "7886ff",
+  "blurb": "Pink pigtails, cat ears, paws and a bell on her collar.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "honey-idol",
+   "ice-princess"
+  ]
+ },
+ {
+  "slug": "anime-mech-pilot",
+  "name": "Anime Mech Pilot",
+  "group": "street",
+  "kind": "Anime Mech Pilot",
+  "color": "ffe066",
+  "blurb": "Violet hair, antennas and the red armour of her robot.",
+  "mult": 1,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$4",
+    "price": "$120",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$12",
+    "price": "$360",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1,200",
+    "price": "$36,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$50,000",
+    "price": "$1.5 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$300,000",
+    "price": "$9 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$100 million",
+    "price": "$3 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "neon-racer",
+   "mecha-barkzilla",
+   "neon-pilot"
+  ]
+ },
+ {
+  "slug": "frost-queen",
+  "name": "Frost Queen",
+  "group": "limited",
+  "kind": "Anime Moon Mage",
+  "color": "acdef7",
+  "glow": "bef0ff",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Anime Moon Mage outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-moon-mage",
+   "moon-empress",
+   "countdown-queen"
+  ]
+ },
+ {
+  "slug": "bubblegum-star",
+  "name": "Bubblegum Star",
+  "group": "limited",
+  "kind": "Popstar",
+  "color": "fbb5e0",
+  "glow": "ffc8eb",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Popstar outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "popstar",
+   "lava-diva",
+   "party-queen",
+   "new-year-diva"
+  ]
+ },
+ {
+  "slug": "toxic-ninja",
+  "name": "Toxic Ninja",
+  "group": "limited",
+  "kind": "Anime Ninja",
+  "color": "9ae63a",
+  "glow": "aaff3c",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Anime Ninja outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-ninja",
+   "jungle-ninja"
+  ]
+ },
+ {
+  "slug": "sunset-cowgirl",
+  "name": "Sunset Cowgirl",
+  "group": "limited",
+  "kind": "Cowgirl",
+  "color": "f7ad5a",
+  "glow": "ffbe5a",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Cowgirl outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "cowgirl",
+   "rodeo-rampage"
+  ]
+ },
+ {
+  "slug": "neon-racer",
+  "name": "Neon Racer",
+  "group": "limited",
+  "kind": "Anime Mech Pilot",
+  "color": "3ae3d5",
+  "glow": "3cffe6",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Anime Mech Pilot outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-mech-pilot",
+   "mecha-barkzilla",
+   "neon-pilot"
+  ]
+ },
+ {
+  "slug": "shadow-goth",
+  "name": "Shadow Goth",
+  "group": "limited",
+  "kind": "Goth",
+  "color": "9451e4",
+  "glow": "a55aff",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Goth outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "goth",
+   "queen-cobra"
+  ]
+ },
+ {
+  "slug": "honey-idol",
+  "name": "Honey Idol",
+  "group": "limited",
+  "kind": "Anime Cat Idol",
+  "color": "f2d06b",
+  "glow": "ffe178",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Anime Cat Idol outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-cat-idol",
+   "ice-princess"
+  ]
+ },
+ {
+  "slug": "ocean-captain",
+  "name": "Ocean Captain",
+  "group": "limited",
+  "kind": "Anime Sky Pirate",
+  "color": "62d7ca",
+  "glow": "6eebd7",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Anime Sky Pirate outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-sky-pirate",
+   "captain-thunder",
+   "surf-captain"
+  ]
+ },
+ {
+  "slug": "cherry-champ",
+  "name": "Cherry Champ",
+  "group": "limited",
+  "kind": "Sporty",
+  "color": "f2d0d4",
+  "glow": "ffebeb",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Sporty outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "sporty"
+  ]
+ },
+ {
+  "slug": "moonwalker",
+  "name": "Moonwalker",
+  "group": "limited",
+  "kind": "Astronaut",
+  "color": "d7d8ec",
+  "glow": "ebebff",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Astronaut outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "astronaut"
+  ]
+ },
+ {
+  "slug": "retro-pop",
+  "name": "Retro Pop",
+  "group": "limited",
+  "kind": "Y2K",
+  "color": "eed85e",
+  "glow": "fff050",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Y2K outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "y2k"
+  ]
+ },
+ {
+  "slug": "royal-blade",
+  "name": "Royal Blade",
+  "group": "limited",
+  "kind": "Anime Sword Hero",
+  "color": "e8b754",
+  "glow": "ffcd50",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Anime Sword Hero outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-sword-hero"
+  ]
+ },
+ {
+  "slug": "new-year-diva",
+  "name": "New Year Diva",
+  "group": "limited",
+  "kind": "Popstar",
+  "color": "e5ca74",
+  "glow": "ffe178",
+  "mult": 10,
+  "tiers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "blurb": "A limited baddie in the Popstar outfit, with colors nobody else has. She walks the streets for one week at a time.",
+  "rows": [
+   {
+    "tier": "Common",
+    "color": "bec3cd",
+    "income": "$40",
+    "price": "$1,200",
+    "barks": 1,
+    "zones": "Front Row, Main Street",
+    "rank": ""
+   },
+   {
+    "tier": "Uncommon",
+    "color": "6ed778",
+    "income": "$120",
+    "price": "$3,600",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip",
+    "rank": ""
+   },
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$400",
+    "price": "$12,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$2,000",
+    "price": "$60,000",
+    "barks": 2,
+    "zones": "Main Street, Mall Strip, Boardwalk, Red Carpet",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$80,000",
+    "price": "$2.4 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$500,000",
+    "price": "$15 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$3 million",
+    "price": "$90 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$20 million",
+    "price": "$600 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1 billion",
+    "price": "$30 billion",
+    "barks": 4,
+    "zones": "VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "popstar",
+   "bubblegum-star",
+   "lava-diva",
+   "party-queen"
+  ]
+ },
+ {
+  "slug": "queen-cobra",
+  "name": "Queen Cobra",
+  "group": "boss",
+  "kind": "Goth",
+  "color": "86e96f",
+  "glow": "96ff78",
+  "mult": 5,
+  "tiers": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A raid boss in the Goth outfit. She lands in the lobby as a giant, and you win her by barking together.",
+  "rows": [
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$6,000",
+    "price": "$180,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$40,000",
+    "price": "$1.2 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$10 million",
+    "price": "$300 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   }
+  ],
+  "family": [
+   "goth",
+   "shadow-goth"
+  ]
+ },
+ {
+  "slug": "captain-thunder",
+  "name": "Captain Thunder",
+  "group": "boss",
+  "kind": "Anime Sky Pirate",
+  "color": "e4d354",
+  "glow": "ffeb50",
+  "mult": 5,
+  "tiers": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A raid boss in the Anime Sky Pirate outfit. She lands in the lobby as a giant, and you win her by barking together.",
+  "rows": [
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$6,000",
+    "price": "$180,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$40,000",
+    "price": "$1.2 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$10 million",
+    "price": "$300 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   }
+  ],
+  "family": [
+   "anime-sky-pirate",
+   "ocean-captain",
+   "surf-captain"
+  ]
+ },
+ {
+  "slug": "lava-diva",
+  "name": "Lava Diva",
+  "group": "boss",
+  "kind": "Popstar",
+  "color": "ee8624",
+  "glow": "ff9628",
+  "mult": 5,
+  "tiers": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A raid boss in the Popstar outfit. She lands in the lobby as a giant, and you win her by barking together.",
+  "rows": [
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$6,000",
+    "price": "$180,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$40,000",
+    "price": "$1.2 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$10 million",
+    "price": "$300 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   }
+  ],
+  "family": [
+   "popstar",
+   "bubblegum-star",
+   "party-queen",
+   "new-year-diva"
+  ]
+ },
+ {
+  "slug": "mecha-barkzilla",
+  "name": "Mecha Barkzilla",
+  "group": "boss",
+  "kind": "Anime Mech Pilot",
+  "color": "6fd9e8",
+  "glow": "78f0ff",
+  "mult": 5,
+  "tiers": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A raid boss in the Anime Mech Pilot outfit. She lands in the lobby as a giant, and you win her by barking together.",
+  "rows": [
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$6,000",
+    "price": "$180,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$40,000",
+    "price": "$1.2 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$10 million",
+    "price": "$300 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   }
+  ],
+  "family": [
+   "anime-mech-pilot",
+   "neon-racer",
+   "neon-pilot"
+  ]
+ },
+ {
+  "slug": "moon-empress",
+  "name": "Moon Empress",
+  "group": "boss",
+  "kind": "Anime Moon Mage",
+  "color": "cdb8ef",
+  "glow": "e1cdff",
+  "mult": 5,
+  "tiers": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A raid boss in the Anime Moon Mage outfit. She lands in the lobby as a giant, and you win her by barking together.",
+  "rows": [
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$6,000",
+    "price": "$180,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$40,000",
+    "price": "$1.2 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$10 million",
+    "price": "$300 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   }
+  ],
+  "family": [
+   "anime-moon-mage",
+   "frost-queen",
+   "countdown-queen"
+  ]
+ },
+ {
+  "slug": "rodeo-rampage",
+  "name": "Rodeo Rampage",
+  "group": "boss",
+  "kind": "Cowgirl",
+  "color": "edb563",
+  "glow": "ffc86e",
+  "mult": 5,
+  "tiers": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A raid boss in the Cowgirl outfit. She lands in the lobby as a giant, and you win her by barking together.",
+  "rows": [
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$6,000",
+    "price": "$180,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$40,000",
+    "price": "$1.2 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$10 million",
+    "price": "$300 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   }
+  ],
+  "family": [
+   "cowgirl",
+   "sunset-cowgirl"
+  ]
+ },
+ {
+  "slug": "countdown-queen",
+  "name": "Countdown Queen",
+  "group": "boss",
+  "kind": "Anime Moon Mage",
+  "color": "efdda8",
+  "glow": "fff0be",
+  "mult": 5,
+  "tiers": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "blurb": "A raid boss in the Anime Moon Mage outfit. She lands in the lobby as a giant, and you win her by barking together.",
+  "rows": [
+   {
+    "tier": "Rare",
+    "color": "50a0ff",
+    "income": "$200",
+    "price": "$6,000",
+    "barks": 1,
+    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "rank": "D"
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$6,000",
+    "price": "$180,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$40,000",
+    "price": "$1.2 million",
+    "barks": 2,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": "B"
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "A"
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$10 million",
+    "price": "$300 million",
+    "barks": 3,
+    "zones": "Red Carpet, VIP Heights",
+    "rank": "S"
+   }
+  ],
+  "family": [
+   "anime-moon-mage",
+   "frost-queen",
+   "moon-empress"
+  ]
+ },
+ {
+  "slug": "ice-princess",
+  "name": "Ice Princess",
+  "group": "season",
+  "kind": "Anime Cat Idol",
+  "color": "d5eaf8",
+  "glow": "ebfaff",
+  "mult": 10,
+  "tiers": [
+   4,
+   6
+  ],
+  "blurb": "The baddie of her season, in the Anime Cat Idol outfit. You get her from the Season Pass track.",
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-cat-idol",
+   "honey-idol"
+  ]
+ },
+ {
+  "slug": "candy-cutie",
+  "name": "Candy Cutie",
+  "group": "season",
+  "kind": "Preppy",
+  "color": "c3e9dc",
+  "glow": "beffe6",
+  "mult": 10,
+  "tiers": [
+   4,
+   6
+  ],
+  "blurb": "The baddie of her season, in the Preppy outfit. You get her from the Season Pass track.",
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "preppy"
+  ]
+ },
+ {
+  "slug": "jungle-ninja",
+  "name": "Jungle Ninja",
+  "group": "season",
+  "kind": "Anime Ninja",
+  "color": "cdcb65",
+  "glow": "e6dc6e",
+  "mult": 10,
+  "tiers": [
+   4,
+   6
+  ],
+  "blurb": "The baddie of her season, in the Anime Ninja outfit. You get her from the Season Pass track.",
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-ninja",
+   "toxic-ninja"
+  ]
+ },
+ {
+  "slug": "neon-pilot",
+  "name": "Neon Pilot",
+  "group": "season",
+  "kind": "Anime Mech Pilot",
+  "color": "56e2d6",
+  "glow": "5affe6",
+  "mult": 10,
+  "tiers": [
+   4,
+   6
+  ],
+  "blurb": "The baddie of her season, in the Anime Mech Pilot outfit. You get her from the Season Pass track.",
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-mech-pilot",
+   "neon-racer",
+   "mecha-barkzilla"
+  ]
+ },
+ {
+  "slug": "surf-captain",
+  "name": "Surf Captain",
+  "group": "season",
+  "kind": "Anime Sky Pirate",
+  "color": "e0cf7c",
+  "glow": "ffdc78",
+  "mult": 10,
+  "tiers": [
+   4,
+   6
+  ],
+  "blurb": "The baddie of her season, in the Anime Sky Pirate outfit. You get her from the Season Pass track.",
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-sky-pirate",
+   "ocean-captain",
+   "captain-thunder"
+  ]
+ },
+ {
+  "slug": "party-queen",
+  "name": "Party Queen",
+  "group": "season",
+  "kind": "Popstar",
+  "color": "eac582",
+  "glow": "ffdc82",
+  "mult": 10,
+  "tiers": [
+   4,
+   6
+  ],
+  "blurb": "The baddie of her season, in the Popstar outfit. You get her from the Season Pass track.",
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$12,000",
+    "price": "$360,000",
+    "barks": 2,
+    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "rank": "C"
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$1.5 million",
+    "price": "$45 million",
+    "barks": 3,
+    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "popstar",
+   "bubblegum-star",
+   "lava-diva",
+   "new-year-diva"
+  ]
+ }
+]

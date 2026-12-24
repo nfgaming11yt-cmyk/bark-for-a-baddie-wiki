@@ -2,16 +2,16 @@
 layout: default
 title: Shop
 permalink: /shop/
-color: yellow
-lead: Nothing is on sale yet. These are the planned prices, and they can still change.
+star: anime-cat-idol
+lead: What you can buy with Robux when the game opens.
 ---
-<p class="note">No Robux item can be bought right now. The shop in the game says "coming soon".</p>
+<p class="note">The game is still private, so nobody can buy these yet. Prices can still change.</p>
 
 ## Passes
 
 You buy a pass once and keep it.
 
-| Item | What it does | Planned Robux |
+| Item | What it does | Robux |
 |---|---|---|
 | x2 Money | Double money, forever | 349 |
 | VIP | +25% money, VIP tag, gifts twice as big | 399 |
@@ -23,7 +23,7 @@ You buy a pass once and keep it.
 
 ## Boosts
 
-| Item | What it does | Planned Robux |
+| Item | What it does | Robux |
 |---|---|---|
 | Money Rush | x2 money for 10 minutes | 39 |
 | Big Voice | x2 loudness for 30 minutes | 39 |
@@ -38,7 +38,7 @@ You buy a pass once and keep it.
 
 These give you the money you would earn in that time.
 
-| Item | What it does | Planned Robux |
+| Item | What it does | Robux |
 |---|---|---|
 | Pocket Money | 30 minutes of your income | 25 |
 | Fat Wallet | 120 minutes of your income | 79 |
@@ -49,7 +49,7 @@ These give you the money you would earn in that time.
 
 You see exactly who you get. She keeps her own spot and is never used as food.
 
-| Item | What it does | Planned Robux |
+| Item | What it does | Robux |
 |---|---|---|
 | Starter Pack | Golden Epic Popstar, x2 money and x2 loudness for 10 min | 99 |
 | Lava Cowgirl | Big Lava Legendary Cowgirl | 199 |
@@ -58,7 +58,7 @@ You see exactly who you get. She keeps her own spot and is never used as food.
 
 ## Extras
 
-| Item | What it does | Planned Robux |
+| Item | What it does | Robux |
 |---|---|---|
 | Lasso | Steal the baddie following a player next to you | 79 |
 | 5 Lassos | Cheaper per lasso | 299 |

@@ -2,7 +2,7 @@
 layout: default
 title: Packs and seasons
 permalink: /packs-and-seasons/
-color: blue
+star: candy-cutie
 lead: Team up for weekly prizes, and collect stars for a new track every month.
 ---
 ## Packs
@@ -33,7 +33,7 @@ A season lasts one month, changes on the 1st at 00:00 UTC, and has **20 levels**
 | First visit of the day | 30 |
 | Win a [raid](../raids/#ranks-and-prizes) | 20 to 50 |
 
-Everyone gets the free track. The Season Pass adds a second track, where every reward is fixed and shown in advance. It is planned at 299 Robux and is not on sale yet.
+Everyone gets the free track. The Season Pass adds a second track, where every reward is fixed and shown in advance. It costs 299 Robux. You can buy it when the game opens.
 
 ## Season themes
 

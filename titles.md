@@ -2,7 +2,7 @@
 layout: default
 title: Titles and trophies
 permalink: /titles/
-color: violet
+star: royal-blade
 lead: Titles are for you. Trophies go in your house.
 ---
 ## Titles
@@ -24,7 +24,7 @@ lead: Titles are for you. Trophies go in your house.
 | Season Star | Season level 10 |
 | Season Legend | Season Pass level 10 |
 | Bark Crew | Join the Roblox Community, which is not open yet |
-| Icon | Robux [shop](../shop/), not on sale yet |
+| Icon | Robux [shop](../shop/) |
 
 ## House trophies
 

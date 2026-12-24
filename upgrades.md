@@ -2,7 +2,7 @@
 layout: default
 title: Upgrades and items
 permalink: /upgrades/
-color: yellow
+star: y2k
 lead: Everything here costs game money, not Robux, unless the table says otherwise.
 ---
 ## Voice training
@@ -53,5 +53,5 @@ Prices in the market grow with your income.
 | Lightning | $25 million |
 | Confetti | Season Pass level 5 |
 | Boss | 10 raids |
-| Rainbow | Robux [shop](../shop/), not on sale yet |
-| Galaxy | Robux [shop](../shop/), not on sale yet |
+| Rainbow | Robux [shop](../shop/) |
+| Galaxy | Robux [shop](../shop/) |

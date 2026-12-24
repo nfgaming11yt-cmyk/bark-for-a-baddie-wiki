@@ -1,4 +1,4 @@
 ---
 layout: null
 ---
-[{% assign first = true %}{% for p in site.pages %}{% if p.lead %}{% unless first %},{% endunless %}{% assign first = false %}{"title":{{ p.title | jsonify }},"url":{{ p.url | relative_url | jsonify }},"html":{{ p.content | markdownify | jsonify }}}{% endif %}{% endfor %}]
+[{% assign first = true %}{% for p in site.pages %}{% if p.lead %}{% unless first %},{% endunless %}{% assign first = false %}{"title":{{ p.title | jsonify }},"url":{{ p.url | relative_url | jsonify }},"html":{{ p.content | markdownify | jsonify }}}{% endif %}{% endfor %}{% for b in site.data.baddies %},{"title":{{ b.name | jsonify }},"url":{{ '/baddies/' | append: b.slug | append: '/' | relative_url | jsonify }},"img":{{ '/assets/img/baddies/' | append: b.slug | append: '.webp' | relative_url | jsonify }},"color":"{{ b.color }}","text":"{% case b.group %}{% when 'street' %}Street baddie{% when 'limited' %}Limited baddie, {{ b.kind }} outfit{% when 'boss' %}Raid boss, {{ b.kind }} outfit{% when 'season' %}Season baddie, {{ b.kind }} outfit{% endcase %}"}{% endfor %}]

@@ -2,19 +2,20 @@
 
 The wiki for the Roblox game Bark for a Baddie. Its page on Roblox is called Bark Crew.
 
-## Change a page
+## Change a guide
 
-Each page is a Markdown file in this folder, such as `raids.md`. Edit it on GitHub and save. The site rebuilds by itself.
+Each guide is a Markdown file in this folder, such as `raids.md`. Edit it on GitHub and save. The site rebuilds by itself in about a minute.
 
-- `_data/nav.yml`: the menu and the page list on the home page
-- `_data/schedule.yml`: who is out each week. Add a line under `special` for every new line in the game's `Updates.luau`, or the wiki shows the normal order that week
+## The baddies
+
+- `_data/baddies.json`: every baddie, her group, color, text and money
+- `_baddies/`: one small file per baddie, which makes her page
+- `_layouts/baddie.html`: what a baddie's page looks like
+- `assets/models/`: the part lists of her 3D model, taken from the game
+- `assets/img/baddies/`: pictures of her in every look
+- `_src/viewer.js`: draws the models. The built file is `assets/viewer.js`.
+
+## Every week
+
+- `_data/schedule.yml`: who is out each week. Add a line under `special` for every new line in the game's `Updates.luau`, or the wiki shows the normal order that week. A new baddie also needs a model, pictures and an entry in the files above.
 - `_config.yml`: the game version and date shown at the bottom of every page
-- `assets/wiki.js`: the bark button, the search and the baddie calculator. The calculator reads its numbers from the tables in `baddies.md`.
-- `assets/img`: pictures
-
-## See it on your own computer
-
-```
-gem install jekyll kramdown-parser-gfm webrick
-jekyll serve
-```

@@ -2,7 +2,7 @@
 layout: default
 title: Zones
 permalink: /zones/
-color: green
+star: cowgirl
 lead: Six streets. The louder you bark, the further you reach.
 ---
 ## Loudness needed

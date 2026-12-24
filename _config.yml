@@ -1,5 +1,5 @@
 title: Bark for a Baddie Wiki
-description: The player wiki for the Roblox game Bark for a Baddie. Baddies, zones, raids, packs, seasons and upgrades, with all the numbers.
+description: Every baddie in the Roblox game Bark for a Baddie, in 3D, with all her looks, sizes and perks.
 url: https://nfgaming11yt-cmyk.github.io
 baseurl: /bark-for-a-baddie-wiki
 markdown: kramdown
@@ -8,3 +8,7 @@ kramdown:
 game_version: 19
 updated: 24 December 2026
 exclude: [README.md]
+collections:
+  baddies:
+    output: true
+    permalink: /baddies/:name/

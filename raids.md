@@ -2,7 +2,7 @@
 layout: default
 title: Raids
 permalink: /raids/
-color: pink
+star: mecha-barkzilla
 lead: A giant boss lands in the lobby every 10 minutes. Bark together to win her.
 ---
 ## How a raid goes
