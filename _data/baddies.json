@@ -121,7 +121,10 @@
     "rank": ""
    }
   ],
-  "family": []
+  "family": [
+   "night-drifter",
+   "midnight-model"
+  ]
  },
  {
   "slug": "sporty",
@@ -246,7 +249,10 @@
    }
   ],
   "family": [
-   "cherry-champ"
+   "cherry-champ",
+   "sakura-skater",
+   "beach-striker",
+   "snow-rider"
   ]
  },
  {
@@ -372,7 +378,9 @@
    }
   ],
   "family": [
-   "retro-pop"
+   "retro-pop",
+   "arcade-angel",
+   "macaron-cutie"
   ]
  },
  {
@@ -499,7 +507,10 @@
   ],
   "family": [
    "shadow-goth",
-   "queen-cobra"
+   "queen-cobra",
+   "beret-rebel",
+   "crystal-goth",
+   "eclipse-goth"
   ]
  },
  {
@@ -625,7 +636,9 @@
    }
   ],
   "family": [
-   "candy-cutie"
+   "candy-cutie",
+   "cafe-muse",
+   "cocoa-cutie"
   ]
  },
  {
@@ -752,7 +765,9 @@
   ],
   "family": [
    "sunset-cowgirl",
-   "rodeo-rampage"
+   "rodeo-rampage",
+   "mango-cowgirl",
+   "crater-cowgirl"
   ]
  },
  {
@@ -878,7 +893,8 @@
    }
   ],
   "family": [
-   "moonwalker"
+   "moonwalker",
+   "galaxy-goddess"
   ]
  },
  {
@@ -1005,9 +1021,12 @@
   ],
   "family": [
    "bubblegum-star",
+   "new-year-diva",
    "lava-diva",
    "party-queen",
-   "new-year-diva"
+   "perfume-diva",
+   "drumline-diva",
+   "orbit-popstar"
   ]
  },
  {
@@ -1134,7 +1153,8 @@
   ],
   "family": [
    "toxic-ninja",
-   "jungle-ninja"
+   "jungle-ninja",
+   "blizzard-ninja"
   ]
  },
  {
@@ -1262,7 +1282,10 @@
   "family": [
    "frost-queen",
    "moon-empress",
-   "countdown-queen"
+   "countdown-queen",
+   "lantern-mage",
+   "runway-queen",
+   "aurora-mage"
   ]
  },
  {
@@ -1390,7 +1413,9 @@
   "family": [
    "ocean-captain",
    "captain-thunder",
-   "surf-captain"
+   "surf-captain",
+   "parrot-captain",
+   "comet-captain"
   ]
  },
  {
@@ -1516,7 +1541,9 @@
    }
   ],
   "family": [
-   "royal-blade"
+   "royal-blade",
+   "dragon-blade",
+   "ice-empress"
   ]
  },
  {
@@ -1643,7 +1670,9 @@
   ],
   "family": [
    "honey-idol",
-   "ice-princess"
+   "ice-princess",
+   "cyber-idol",
+   "carnival-queen"
   ]
  },
  {
@@ -1771,7 +1800,9 @@
   "family": [
    "neon-racer",
    "mecha-barkzilla",
-   "neon-pilot"
+   "neon-pilot",
+   "parade-pilot",
+   "robo-racer"
   ]
  },
  {
@@ -1900,7 +1931,10 @@
   "family": [
    "anime-moon-mage",
    "moon-empress",
-   "countdown-queen"
+   "countdown-queen",
+   "lantern-mage",
+   "runway-queen",
+   "aurora-mage"
   ]
  },
  {
@@ -2028,9 +2062,12 @@
   ],
   "family": [
    "popstar",
+   "new-year-diva",
    "lava-diva",
    "party-queen",
-   "new-year-diva"
+   "perfume-diva",
+   "drumline-diva",
+   "orbit-popstar"
   ]
  },
  {
@@ -2158,7 +2195,8 @@
   ],
   "family": [
    "anime-ninja",
-   "jungle-ninja"
+   "jungle-ninja",
+   "blizzard-ninja"
   ]
  },
  {
@@ -2286,7 +2324,9 @@
   ],
   "family": [
    "cowgirl",
-   "rodeo-rampage"
+   "rodeo-rampage",
+   "mango-cowgirl",
+   "crater-cowgirl"
   ]
  },
  {
@@ -2415,7 +2455,9 @@
   "family": [
    "anime-mech-pilot",
    "mecha-barkzilla",
-   "neon-pilot"
+   "neon-pilot",
+   "parade-pilot",
+   "robo-racer"
   ]
  },
  {
@@ -2543,7 +2585,10 @@
   ],
   "family": [
    "goth",
-   "queen-cobra"
+   "queen-cobra",
+   "beret-rebel",
+   "crystal-goth",
+   "eclipse-goth"
   ]
  },
  {
@@ -2671,7 +2716,9 @@
   ],
   "family": [
    "anime-cat-idol",
-   "ice-princess"
+   "ice-princess",
+   "cyber-idol",
+   "carnival-queen"
   ]
  },
  {
@@ -2800,7 +2847,9 @@
   "family": [
    "anime-sky-pirate",
    "captain-thunder",
-   "surf-captain"
+   "surf-captain",
+   "parrot-captain",
+   "comet-captain"
   ]
  },
  {
@@ -2927,7 +2976,10 @@
    }
   ],
   "family": [
-   "sporty"
+   "sporty",
+   "sakura-skater",
+   "beach-striker",
+   "snow-rider"
   ]
  },
  {
@@ -3054,7 +3106,8 @@
    }
   ],
   "family": [
-   "astronaut"
+   "astronaut",
+   "galaxy-goddess"
   ]
  },
  {
@@ -3181,7 +3234,9 @@
    }
   ],
   "family": [
-   "y2k"
+   "y2k",
+   "arcade-angel",
+   "macaron-cutie"
   ]
  },
  {
@@ -3308,7 +3363,9 @@
    }
   ],
   "family": [
-   "anime-sword-hero"
+   "anime-sword-hero",
+   "dragon-blade",
+   "ice-empress"
   ]
  },
  {
@@ -3438,7 +3495,10 @@
    "popstar",
    "bubblegum-star",
    "lava-diva",
-   "party-queen"
+   "party-queen",
+   "perfume-diva",
+   "drumline-diva",
+   "orbit-popstar"
   ]
  },
  {
@@ -3454,7 +3514,9 @@
    4,
    5,
    7,
-   8
+   8,
+   9,
+   10
   ],
   "blurb": "A raid boss in the Goth outfit. She lands in the lobby as a giant, and you win her by barking together.",
   "rows": [
@@ -3464,7 +3526,7 @@
     "income": "$200",
     "price": "$6,000",
     "barks": 1,
-    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "zones": "",
     "rank": "D"
    },
    {
@@ -3473,7 +3535,7 @@
     "income": "$6,000",
     "price": "$180,000",
     "barks": 2,
-    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "C"
    },
    {
@@ -3482,7 +3544,7 @@
     "income": "$40,000",
     "price": "$1.2 million",
     "barks": 2,
-    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "B"
    },
    {
@@ -3491,7 +3553,7 @@
     "income": "$1.5 million",
     "price": "$45 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "A"
    },
    {
@@ -3500,13 +3562,34 @@
     "income": "$10 million",
     "price": "$300 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$75 million",
+    "price": "$2.25 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SS"
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$500 million",
+    "price": "$15 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SSS"
    }
   ],
   "family": [
    "goth",
-   "shadow-goth"
+   "shadow-goth",
+   "beret-rebel",
+   "crystal-goth",
+   "eclipse-goth"
   ]
  },
  {
@@ -3522,7 +3605,9 @@
    4,
    5,
    7,
-   8
+   8,
+   9,
+   10
   ],
   "blurb": "A raid boss in the Anime Sky Pirate outfit. She lands in the lobby as a giant, and you win her by barking together.",
   "rows": [
@@ -3532,7 +3617,7 @@
     "income": "$200",
     "price": "$6,000",
     "barks": 1,
-    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "zones": "",
     "rank": "D"
    },
    {
@@ -3541,7 +3626,7 @@
     "income": "$6,000",
     "price": "$180,000",
     "barks": 2,
-    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "C"
    },
    {
@@ -3550,7 +3635,7 @@
     "income": "$40,000",
     "price": "$1.2 million",
     "barks": 2,
-    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "B"
    },
    {
@@ -3559,7 +3644,7 @@
     "income": "$1.5 million",
     "price": "$45 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "A"
    },
    {
@@ -3568,14 +3653,34 @@
     "income": "$10 million",
     "price": "$300 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$75 million",
+    "price": "$2.25 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SS"
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$500 million",
+    "price": "$15 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SSS"
    }
   ],
   "family": [
    "anime-sky-pirate",
    "ocean-captain",
-   "surf-captain"
+   "surf-captain",
+   "parrot-captain",
+   "comet-captain"
   ]
  },
  {
@@ -3591,7 +3696,9 @@
    4,
    5,
    7,
-   8
+   8,
+   9,
+   10
   ],
   "blurb": "A raid boss in the Popstar outfit. She lands in the lobby as a giant, and you win her by barking together.",
   "rows": [
@@ -3601,7 +3708,7 @@
     "income": "$200",
     "price": "$6,000",
     "barks": 1,
-    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "zones": "",
     "rank": "D"
    },
    {
@@ -3610,7 +3717,7 @@
     "income": "$6,000",
     "price": "$180,000",
     "barks": 2,
-    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "C"
    },
    {
@@ -3619,7 +3726,7 @@
     "income": "$40,000",
     "price": "$1.2 million",
     "barks": 2,
-    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "B"
    },
    {
@@ -3628,7 +3735,7 @@
     "income": "$1.5 million",
     "price": "$45 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "A"
    },
    {
@@ -3637,15 +3744,36 @@
     "income": "$10 million",
     "price": "$300 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$75 million",
+    "price": "$2.25 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SS"
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$500 million",
+    "price": "$15 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SSS"
    }
   ],
   "family": [
    "popstar",
    "bubblegum-star",
+   "new-year-diva",
    "party-queen",
-   "new-year-diva"
+   "perfume-diva",
+   "drumline-diva",
+   "orbit-popstar"
   ]
  },
  {
@@ -3661,7 +3789,9 @@
    4,
    5,
    7,
-   8
+   8,
+   9,
+   10
   ],
   "blurb": "A raid boss in the Anime Mech Pilot outfit. She lands in the lobby as a giant, and you win her by barking together.",
   "rows": [
@@ -3671,7 +3801,7 @@
     "income": "$200",
     "price": "$6,000",
     "barks": 1,
-    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "zones": "",
     "rank": "D"
    },
    {
@@ -3680,7 +3810,7 @@
     "income": "$6,000",
     "price": "$180,000",
     "barks": 2,
-    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "C"
    },
    {
@@ -3689,7 +3819,7 @@
     "income": "$40,000",
     "price": "$1.2 million",
     "barks": 2,
-    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "B"
    },
    {
@@ -3698,7 +3828,7 @@
     "income": "$1.5 million",
     "price": "$45 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "A"
    },
    {
@@ -3707,14 +3837,34 @@
     "income": "$10 million",
     "price": "$300 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$75 million",
+    "price": "$2.25 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SS"
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$500 million",
+    "price": "$15 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SSS"
    }
   ],
   "family": [
    "anime-mech-pilot",
    "neon-racer",
-   "neon-pilot"
+   "neon-pilot",
+   "parade-pilot",
+   "robo-racer"
   ]
  },
  {
@@ -3730,7 +3880,9 @@
    4,
    5,
    7,
-   8
+   8,
+   9,
+   10
   ],
   "blurb": "A raid boss in the Anime Moon Mage outfit. She lands in the lobby as a giant, and you win her by barking together.",
   "rows": [
@@ -3740,7 +3892,7 @@
     "income": "$200",
     "price": "$6,000",
     "barks": 1,
-    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "zones": "",
     "rank": "D"
    },
    {
@@ -3749,7 +3901,7 @@
     "income": "$6,000",
     "price": "$180,000",
     "barks": 2,
-    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "C"
    },
    {
@@ -3758,7 +3910,7 @@
     "income": "$40,000",
     "price": "$1.2 million",
     "barks": 2,
-    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "B"
    },
    {
@@ -3767,7 +3919,7 @@
     "income": "$1.5 million",
     "price": "$45 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "A"
    },
    {
@@ -3776,14 +3928,35 @@
     "income": "$10 million",
     "price": "$300 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$75 million",
+    "price": "$2.25 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SS"
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$500 million",
+    "price": "$15 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SSS"
    }
   ],
   "family": [
    "anime-moon-mage",
    "frost-queen",
-   "countdown-queen"
+   "countdown-queen",
+   "lantern-mage",
+   "runway-queen",
+   "aurora-mage"
   ]
  },
  {
@@ -3799,7 +3972,9 @@
    4,
    5,
    7,
-   8
+   8,
+   9,
+   10
   ],
   "blurb": "A raid boss in the Cowgirl outfit. She lands in the lobby as a giant, and you win her by barking together.",
   "rows": [
@@ -3809,7 +3984,7 @@
     "income": "$200",
     "price": "$6,000",
     "barks": 1,
-    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "zones": "",
     "rank": "D"
    },
    {
@@ -3818,7 +3993,7 @@
     "income": "$6,000",
     "price": "$180,000",
     "barks": 2,
-    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "C"
    },
    {
@@ -3827,7 +4002,7 @@
     "income": "$40,000",
     "price": "$1.2 million",
     "barks": 2,
-    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "B"
    },
    {
@@ -3836,7 +4011,7 @@
     "income": "$1.5 million",
     "price": "$45 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "A"
    },
    {
@@ -3845,13 +4020,33 @@
     "income": "$10 million",
     "price": "$300 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$75 million",
+    "price": "$2.25 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SS"
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$500 million",
+    "price": "$15 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SSS"
    }
   ],
   "family": [
    "cowgirl",
-   "sunset-cowgirl"
+   "sunset-cowgirl",
+   "mango-cowgirl",
+   "crater-cowgirl"
   ]
  },
  {
@@ -3867,7 +4062,9 @@
    4,
    5,
    7,
-   8
+   8,
+   9,
+   10
   ],
   "blurb": "A raid boss in the Anime Moon Mage outfit. She lands in the lobby as a giant, and you win her by barking together.",
   "rows": [
@@ -3877,7 +4074,7 @@
     "income": "$200",
     "price": "$6,000",
     "barks": 1,
-    "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
+    "zones": "",
     "rank": "D"
    },
    {
@@ -3886,7 +4083,7 @@
     "income": "$6,000",
     "price": "$180,000",
     "barks": 2,
-    "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "C"
    },
    {
@@ -3895,7 +4092,7 @@
     "income": "$40,000",
     "price": "$1.2 million",
     "barks": 2,
-    "zones": "Boardwalk, Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "B"
    },
    {
@@ -3904,7 +4101,7 @@
     "income": "$1.5 million",
     "price": "$45 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "A"
    },
    {
@@ -3913,14 +4110,35 @@
     "income": "$10 million",
     "price": "$300 million",
     "barks": 3,
-    "zones": "Red Carpet, VIP Heights",
+    "zones": "",
     "rank": "S"
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$75 million",
+    "price": "$2.25 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SS"
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$500 million",
+    "price": "$15 billion",
+    "barks": 4,
+    "zones": "",
+    "rank": "SSS"
    }
   ],
   "family": [
    "anime-moon-mage",
    "frost-queen",
-   "moon-empress"
+   "moon-empress",
+   "lantern-mage",
+   "runway-queen",
+   "aurora-mage"
   ]
  },
  {
@@ -3958,7 +4176,9 @@
   ],
   "family": [
    "anime-cat-idol",
-   "honey-idol"
+   "honey-idol",
+   "cyber-idol",
+   "carnival-queen"
   ]
  },
  {
@@ -3995,7 +4215,9 @@
    }
   ],
   "family": [
-   "preppy"
+   "preppy",
+   "cafe-muse",
+   "cocoa-cutie"
   ]
  },
  {
@@ -4033,7 +4255,8 @@
   ],
   "family": [
    "anime-ninja",
-   "toxic-ninja"
+   "toxic-ninja",
+   "blizzard-ninja"
   ]
  },
  {
@@ -4072,7 +4295,9 @@
   "family": [
    "anime-mech-pilot",
    "neon-racer",
-   "mecha-barkzilla"
+   "mecha-barkzilla",
+   "parade-pilot",
+   "robo-racer"
   ]
  },
  {
@@ -4111,7 +4336,9 @@
   "family": [
    "anime-sky-pirate",
    "ocean-captain",
-   "captain-thunder"
+   "captain-thunder",
+   "parrot-captain",
+   "comet-captain"
   ]
  },
  {
@@ -4150,8 +4377,2520 @@
   "family": [
    "popstar",
    "bubblegum-star",
+   "new-year-diva",
    "lava-diva",
-   "new-year-diva"
+   "perfume-diva",
+   "drumline-diva",
+   "orbit-popstar"
+  ]
+ },
+ {
+  "slug": "sakura-skater",
+  "name": "Sakura Skater",
+  "group": "star",
+  "kind": "Sporty",
+  "color": "ecafc9",
+  "glow": "ffcde1",
+  "mult": 40,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "zone": "Arcade Alley",
+  "loud": "16,000",
+  "blurb": "The star of Arcade Alley in Neon Tokyo. She wears the Sporty outfit in colors nobody else has.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8,000",
+    "price": "$240,000",
+    "barks": 2,
+    "zones": "30%",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48,000",
+    "price": "$1.44 million",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320,000",
+    "price": "$9.6 million",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 million",
+    "price": "$360 million",
+    "barks": 3,
+    "zones": "2.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 million",
+    "price": "$2.4 billion",
+    "barks": 3,
+    "zones": "0.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "sporty",
+   "cherry-champ",
+   "beach-striker",
+   "snow-rider"
+  ]
+ },
+ {
+  "slug": "arcade-angel",
+  "name": "Arcade Angel",
+  "group": "star",
+  "kind": "Y2K",
+  "color": "6ad7da",
+  "glow": "78fff0",
+  "mult": 40,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "zone": "Cherry Lane",
+  "loud": "27,200",
+  "blurb": "The star of Cherry Lane in Neon Tokyo. She wears the Y2K outfit in colors nobody else has.",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48,000",
+    "price": "$1.44 million",
+    "barks": 2,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320,000",
+    "price": "$9.6 million",
+    "barks": 2,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "21%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 million",
+    "price": "$360 million",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 million",
+    "price": "$2.4 billion",
+    "barks": 3,
+    "zones": "3.2%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 4,
+    "zones": "0.7%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 billion",
+    "price": "$120 billion",
+    "barks": 4,
+    "zones": "0.1%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "y2k",
+   "retro-pop",
+   "macaron-cutie"
+  ]
+ },
+ {
+  "slug": "night-drifter",
+  "name": "Night Drifter",
+  "group": "star",
+  "kind": "Streetwear",
+  "color": "d54d8b",
+  "glow": "ff5aa0",
+  "mult": 40,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "zone": "Ramen Row",
+  "loud": "43,200",
+  "blurb": "The star of Ramen Row in Neon Tokyo. She wears the Streetwear outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320,000",
+    "price": "$9.6 million",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 million",
+    "price": "$360 million",
+    "barks": 3,
+    "zones": "20%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 million",
+    "price": "$2.4 billion",
+    "barks": 3,
+    "zones": "8%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 4,
+    "zones": "2.4%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 billion",
+    "price": "$120 billion",
+    "barks": 4,
+    "zones": "0.6%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "streetwear",
+   "midnight-model"
+  ]
+ },
+ {
+  "slug": "lantern-mage",
+  "name": "Lantern Mage",
+  "group": "star",
+  "kind": "Anime Moon Mage",
+  "color": "e9ac5f",
+  "glow": "ffcd6e",
+  "mult": 40,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "zone": "Neon Crossing",
+  "loud": "67,200",
+  "blurb": "The star of Neon Crossing in Neon Tokyo. She wears the Anime Moon Mage outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320,000",
+    "price": "$9.6 million",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 million",
+    "price": "$360 million",
+    "barks": 3,
+    "zones": "26%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 million",
+    "price": "$2.4 billion",
+    "barks": 3,
+    "zones": "12%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 4,
+    "zones": "4.6%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 billion",
+    "price": "$120 billion",
+    "barks": 4,
+    "zones": "1.4%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-moon-mage",
+   "frost-queen",
+   "moon-empress",
+   "countdown-queen",
+   "runway-queen",
+   "aurora-mage"
+  ]
+ },
+ {
+  "slug": "cyber-idol",
+  "name": "Cyber Idol",
+  "group": "star",
+  "kind": "Anime Cat Idol",
+  "color": "7cb7e5",
+  "glow": "8cdcff",
+  "mult": 40,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "zone": "Dragon Gate",
+  "loud": "96,000",
+  "blurb": "The star of Dragon Gate in Neon Tokyo. She wears the Anime Cat Idol outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 million",
+    "price": "$360 million",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 million",
+    "price": "$2.4 billion",
+    "barks": 3,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 4,
+    "zones": "9.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 billion",
+    "price": "$120 billion",
+    "barks": 4,
+    "zones": "3.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-cat-idol",
+   "honey-idol",
+   "ice-princess",
+   "carnival-queen"
+  ]
+ },
+ {
+  "slug": "dragon-blade",
+  "name": "Dragon Blade",
+  "group": "star",
+  "kind": "Anime Sword Hero",
+  "color": "d3c355",
+  "glow": "ffdc5a",
+  "mult": 40,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "zone": "Sky Tower",
+  "loud": "136,000",
+  "blurb": "The star of Sky Tower in Neon Tokyo. She wears the Anime Sword Hero outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 million",
+    "price": "$60 million",
+    "barks": 3,
+    "zones": "18%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 million",
+    "price": "$360 million",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 million",
+    "price": "$2.4 billion",
+    "barks": 3,
+    "zones": "28%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 4,
+    "zones": "15%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 billion",
+    "price": "$120 billion",
+    "barks": 4,
+    "zones": "7%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-sword-hero",
+   "royal-blade",
+   "ice-empress"
+  ]
+ },
+ {
+  "slug": "cafe-muse",
+  "name": "Cafe Muse",
+  "group": "star",
+  "kind": "Preppy",
+  "color": "e2cbae",
+  "glow": "ffebcd",
+  "mult": 3000,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "zone": "Cafe Corner",
+  "loud": "150,000",
+  "blurb": "The star of Cafe Corner in Paris Runway. She wears the Preppy outfit in colors nobody else has.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$600,000",
+    "price": "$18 million",
+    "barks": 2,
+    "zones": "30%",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$3.6 million",
+    "price": "$108 million",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$24 million",
+    "price": "$720 million",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$900 million",
+    "price": "$27 billion",
+    "barks": 3,
+    "zones": "2.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$6 billion",
+    "price": "$180 billion",
+    "barks": 3,
+    "zones": "0.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "preppy",
+   "candy-cutie",
+   "cocoa-cutie"
+  ]
+ },
+ {
+  "slug": "macaron-cutie",
+  "name": "Macaron Cutie",
+  "group": "star",
+  "kind": "Y2K",
+  "color": "cee5d5",
+  "glow": "c8ffe1",
+  "mult": 3000,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "zone": "Macaron Lane",
+  "loud": "255,000",
+  "blurb": "The star of Macaron Lane in Paris Runway. She wears the Y2K outfit in colors nobody else has.",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$3.6 million",
+    "price": "$108 million",
+    "barks": 2,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$24 million",
+    "price": "$720 million",
+    "barks": 2,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 3,
+    "zones": "21%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$900 million",
+    "price": "$27 billion",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$6 billion",
+    "price": "$180 billion",
+    "barks": 3,
+    "zones": "3.2%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$45 billion",
+    "price": "$1.35 trillion",
+    "barks": 4,
+    "zones": "0.7%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 4,
+    "zones": "0.1%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "y2k",
+   "retro-pop",
+   "arcade-angel"
+  ]
+ },
+ {
+  "slug": "perfume-diva",
+  "name": "Perfume Diva",
+  "group": "star",
+  "kind": "Popstar",
+  "color": "e5b3e0",
+  "glow": "ffd2f5",
+  "mult": 3000,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "zone": "Perfume Street",
+  "loud": "405,000",
+  "blurb": "The star of Perfume Street in Paris Runway. She wears the Popstar outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$24 million",
+    "price": "$720 million",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$900 million",
+    "price": "$27 billion",
+    "barks": 3,
+    "zones": "20%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$6 billion",
+    "price": "$180 billion",
+    "barks": 3,
+    "zones": "8%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$45 billion",
+    "price": "$1.35 trillion",
+    "barks": 4,
+    "zones": "2.4%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 4,
+    "zones": "0.6%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "popstar",
+   "bubblegum-star",
+   "new-year-diva",
+   "lava-diva",
+   "party-queen",
+   "drumline-diva",
+   "orbit-popstar"
+  ]
+ },
+ {
+  "slug": "beret-rebel",
+  "name": "Beret Rebel",
+  "group": "star",
+  "kind": "Goth",
+  "color": "c9363f",
+  "glow": "f03c46",
+  "mult": 3000,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "zone": "Art Quarter",
+  "loud": "630,000",
+  "blurb": "The star of Art Quarter in Paris Runway. She wears the Goth outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$24 million",
+    "price": "$720 million",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 3,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$900 million",
+    "price": "$27 billion",
+    "barks": 3,
+    "zones": "26%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$6 billion",
+    "price": "$180 billion",
+    "barks": 3,
+    "zones": "12%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$45 billion",
+    "price": "$1.35 trillion",
+    "barks": 4,
+    "zones": "4.6%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 4,
+    "zones": "1.4%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "goth",
+   "shadow-goth",
+   "queen-cobra",
+   "crystal-goth",
+   "eclipse-goth"
+  ]
+ },
+ {
+  "slug": "midnight-model",
+  "name": "Midnight Model",
+  "group": "star",
+  "kind": "Streetwear",
+  "color": "c4bdde",
+  "glow": "ebe1ff",
+  "mult": 3000,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "zone": "Fashion Avenue",
+  "loud": "900,000",
+  "blurb": "The star of Fashion Avenue in Paris Runway. She wears the Streetwear outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$900 million",
+    "price": "$27 billion",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$6 billion",
+    "price": "$180 billion",
+    "barks": 3,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$45 billion",
+    "price": "$1.35 trillion",
+    "barks": 4,
+    "zones": "9.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 4,
+    "zones": "3.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "streetwear",
+   "night-drifter"
+  ]
+ },
+ {
+  "slug": "runway-queen",
+  "name": "Runway Queen",
+  "group": "star",
+  "kind": "Anime Moon Mage",
+  "color": "e9dcb4",
+  "glow": "fff8d7",
+  "mult": 3000,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "zone": "Grand Runway",
+  "loud": "1.27 million",
+  "blurb": "The star of Grand Runway in Paris Runway. She wears the Anime Moon Mage outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$150 million",
+    "price": "$4.5 billion",
+    "barks": 3,
+    "zones": "18%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$900 million",
+    "price": "$27 billion",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$6 billion",
+    "price": "$180 billion",
+    "barks": 3,
+    "zones": "28%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$45 billion",
+    "price": "$1.35 trillion",
+    "barks": 4,
+    "zones": "15%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 4,
+    "zones": "7%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-moon-mage",
+   "frost-queen",
+   "moon-empress",
+   "countdown-queen",
+   "lantern-mage",
+   "aurora-mage"
+  ]
+ },
+ {
+  "slug": "beach-striker",
+  "name": "Beach Striker",
+  "group": "star",
+  "kind": "Sporty",
+  "color": "d3d655",
+  "glow": "ffeb5a",
+  "mult": 400000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "zone": "Sunny Beach",
+  "loud": "1.4 million",
+  "blurb": "The star of Sunny Beach in Rio Carnival. She wears the Sporty outfit in colors nobody else has.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$80 million",
+    "price": "$2.4 billion",
+    "barks": 2,
+    "zones": "30%",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$480 million",
+    "price": "$14.4 billion",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$3.2 billion",
+    "price": "$96 billion",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$20 billion",
+    "price": "$600 billion",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$120 billion",
+    "price": "$3.6 trillion",
+    "barks": 3,
+    "zones": "2.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$800 billion",
+    "price": "$24 trillion",
+    "barks": 3,
+    "zones": "0.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "sporty",
+   "cherry-champ",
+   "sakura-skater",
+   "snow-rider"
+  ]
+ },
+ {
+  "slug": "mango-cowgirl",
+  "name": "Mango Cowgirl",
+  "group": "star",
+  "kind": "Cowgirl",
+  "color": "f5c766",
+  "glow": "ffe178",
+  "mult": 400000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "zone": "Mango Market",
+  "loud": "2.38 million",
+  "blurb": "The star of Mango Market in Rio Carnival. She wears the Cowgirl outfit in colors nobody else has.",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$480 million",
+    "price": "$14.4 billion",
+    "barks": 2,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$3.2 billion",
+    "price": "$96 billion",
+    "barks": 2,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$20 billion",
+    "price": "$600 billion",
+    "barks": 3,
+    "zones": "21%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$120 billion",
+    "price": "$3.6 trillion",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$800 billion",
+    "price": "$24 trillion",
+    "barks": 3,
+    "zones": "3.2%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$6 trillion",
+    "price": "$180 trillion",
+    "barks": 4,
+    "zones": "0.7%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$40 trillion",
+    "price": "$1.2Qa",
+    "barks": 4,
+    "zones": "0.1%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "cowgirl",
+   "sunset-cowgirl",
+   "rodeo-rampage",
+   "crater-cowgirl"
+  ]
+ },
+ {
+  "slug": "parrot-captain",
+  "name": "Parrot Captain",
+  "group": "star",
+  "kind": "Anime Sky Pirate",
+  "color": "d46a5d",
+  "glow": "ff6e46",
+  "mult": 400000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "zone": "Parrot Park",
+  "loud": "3.78 million",
+  "blurb": "The star of Parrot Park in Rio Carnival. She wears the Anime Sky Pirate outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$3.2 billion",
+    "price": "$96 billion",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$20 billion",
+    "price": "$600 billion",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$120 billion",
+    "price": "$3.6 trillion",
+    "barks": 3,
+    "zones": "20%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$800 billion",
+    "price": "$24 trillion",
+    "barks": 3,
+    "zones": "8%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$6 trillion",
+    "price": "$180 trillion",
+    "barks": 4,
+    "zones": "2.4%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$40 trillion",
+    "price": "$1.2Qa",
+    "barks": 4,
+    "zones": "0.6%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-sky-pirate",
+   "ocean-captain",
+   "captain-thunder",
+   "surf-captain",
+   "comet-captain"
+  ]
+ },
+ {
+  "slug": "drumline-diva",
+  "name": "Drumline Diva",
+  "group": "star",
+  "kind": "Popstar",
+  "color": "7dd5b0",
+  "glow": "78ffbe",
+  "mult": 400000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "zone": "Drum Street",
+  "loud": "5.88 million",
+  "blurb": "The star of Drum Street in Rio Carnival. She wears the Popstar outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$3.2 billion",
+    "price": "$96 billion",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$20 billion",
+    "price": "$600 billion",
+    "barks": 3,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$120 billion",
+    "price": "$3.6 trillion",
+    "barks": 3,
+    "zones": "26%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$800 billion",
+    "price": "$24 trillion",
+    "barks": 3,
+    "zones": "12%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$6 trillion",
+    "price": "$180 trillion",
+    "barks": 4,
+    "zones": "4.6%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$40 trillion",
+    "price": "$1.2Qa",
+    "barks": 4,
+    "zones": "1.4%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "popstar",
+   "bubblegum-star",
+   "new-year-diva",
+   "lava-diva",
+   "party-queen",
+   "perfume-diva",
+   "orbit-popstar"
+  ]
+ },
+ {
+  "slug": "parade-pilot",
+  "name": "Parade Pilot",
+  "group": "star",
+  "kind": "Anime Mech Pilot",
+  "color": "e0a84a",
+  "glow": "ffc83c",
+  "mult": 400000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "zone": "Carnival Parade",
+  "loud": "8.4 million",
+  "blurb": "The star of Carnival Parade in Rio Carnival. She wears the Anime Mech Pilot outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$20 billion",
+    "price": "$600 billion",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$120 billion",
+    "price": "$3.6 trillion",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$800 billion",
+    "price": "$24 trillion",
+    "barks": 3,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$6 trillion",
+    "price": "$180 trillion",
+    "barks": 4,
+    "zones": "9.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$40 trillion",
+    "price": "$1.2Qa",
+    "barks": 4,
+    "zones": "3.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-mech-pilot",
+   "neon-racer",
+   "mecha-barkzilla",
+   "neon-pilot",
+   "robo-racer"
+  ]
+ },
+ {
+  "slug": "carnival-queen",
+  "name": "Carnival Queen",
+  "group": "star",
+  "kind": "Anime Cat Idol",
+  "color": "f3c875",
+  "glow": "fff082",
+  "mult": 400000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "zone": "Golden Peak",
+  "loud": "11.9 million",
+  "blurb": "The star of Golden Peak in Rio Carnival. She wears the Anime Cat Idol outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$20 billion",
+    "price": "$600 billion",
+    "barks": 3,
+    "zones": "18%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$120 billion",
+    "price": "$3.6 trillion",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$800 billion",
+    "price": "$24 trillion",
+    "barks": 3,
+    "zones": "28%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$6 trillion",
+    "price": "$180 trillion",
+    "barks": 4,
+    "zones": "15%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$40 trillion",
+    "price": "$1.2Qa",
+    "barks": 4,
+    "zones": "7%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-cat-idol",
+   "honey-idol",
+   "ice-princess",
+   "cyber-idol"
+  ]
+ },
+ {
+  "slug": "snow-rider",
+  "name": "Snow Rider",
+  "group": "star",
+  "kind": "Sporty",
+  "color": "d8e1f5",
+  "glow": "ffffff",
+  "mult": 60000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "zone": "Snowball Square",
+  "loud": "13 million",
+  "blurb": "The star of Snowball Square in Aurora Ice. She wears the Sporty outfit in colors nobody else has.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 2,
+    "zones": "30%",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$72 billion",
+    "price": "$2.16 trillion",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$480 billion",
+    "price": "$14.4 trillion",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$3 trillion",
+    "price": "$90 trillion",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 3,
+    "zones": "2.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 3,
+    "zones": "0.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "sporty",
+   "cherry-champ",
+   "sakura-skater",
+   "beach-striker"
+  ]
+ },
+ {
+  "slug": "cocoa-cutie",
+  "name": "Cocoa Cutie",
+  "group": "star",
+  "kind": "Preppy",
+  "color": "e2c2c4",
+  "glow": "ffe1e6",
+  "mult": 60000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "zone": "Cocoa Lane",
+  "loud": "22.1 million",
+  "blurb": "The star of Cocoa Lane in Aurora Ice. She wears the Preppy outfit in colors nobody else has.",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$72 billion",
+    "price": "$2.16 trillion",
+    "barks": 2,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$480 billion",
+    "price": "$14.4 trillion",
+    "barks": 2,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$3 trillion",
+    "price": "$90 trillion",
+    "barks": 3,
+    "zones": "21%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 3,
+    "zones": "3.2%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$900 trillion",
+    "price": "$27Qa",
+    "barks": 4,
+    "zones": "0.7%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$6Qa",
+    "price": "$180Qa",
+    "barks": 4,
+    "zones": "0.1%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "preppy",
+   "candy-cutie",
+   "cafe-muse"
+  ]
+ },
+ {
+  "slug": "blizzard-ninja",
+  "name": "Blizzard Ninja",
+  "group": "star",
+  "kind": "Anime Ninja",
+  "color": "a1d4e5",
+  "glow": "bef5ff",
+  "mult": 60000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "zone": "Frozen Lake",
+  "loud": "35.1 million",
+  "blurb": "The star of Frozen Lake in Aurora Ice. She wears the Anime Ninja outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$480 billion",
+    "price": "$14.4 trillion",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$3 trillion",
+    "price": "$90 trillion",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 3,
+    "zones": "20%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 3,
+    "zones": "8%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$900 trillion",
+    "price": "$27Qa",
+    "barks": 4,
+    "zones": "2.4%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$6Qa",
+    "price": "$180Qa",
+    "barks": 4,
+    "zones": "0.6%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-ninja",
+   "toxic-ninja",
+   "jungle-ninja"
+  ]
+ },
+ {
+  "slug": "crystal-goth",
+  "name": "Crystal Goth",
+  "group": "star",
+  "kind": "Goth",
+  "color": "94b8e1",
+  "glow": "aadcff",
+  "mult": 60000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "zone": "Crystal Cave",
+  "loud": "54.6 million",
+  "blurb": "The star of Crystal Cave in Aurora Ice. She wears the Goth outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$480 billion",
+    "price": "$14.4 trillion",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$3 trillion",
+    "price": "$90 trillion",
+    "barks": 3,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 3,
+    "zones": "26%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 3,
+    "zones": "12%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$900 trillion",
+    "price": "$27Qa",
+    "barks": 4,
+    "zones": "4.6%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$6Qa",
+    "price": "$180Qa",
+    "barks": 4,
+    "zones": "1.4%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "goth",
+   "shadow-goth",
+   "queen-cobra",
+   "beret-rebel",
+   "eclipse-goth"
+  ]
+ },
+ {
+  "slug": "aurora-mage",
+  "name": "Aurora Mage",
+  "group": "star",
+  "kind": "Anime Moon Mage",
+  "color": "96e5b8",
+  "glow": "b4ffc8",
+  "mult": 60000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "zone": "Aurora Road",
+  "loud": "78 million",
+  "blurb": "The star of Aurora Road in Aurora Ice. She wears the Anime Moon Mage outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$3 trillion",
+    "price": "$90 trillion",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 3,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$900 trillion",
+    "price": "$27Qa",
+    "barks": 4,
+    "zones": "9.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$6Qa",
+    "price": "$180Qa",
+    "barks": 4,
+    "zones": "3.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-moon-mage",
+   "frost-queen",
+   "moon-empress",
+   "countdown-queen",
+   "lantern-mage",
+   "runway-queen"
+  ]
+ },
+ {
+  "slug": "ice-empress",
+  "name": "Ice Empress",
+  "group": "star",
+  "kind": "Anime Sword Hero",
+  "color": "d4e6f7",
+  "glow": "f5fcff",
+  "mult": 60000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "zone": "Ice Palace",
+  "loud": "110.5 million",
+  "blurb": "The star of Ice Palace in Aurora Ice. She wears the Anime Sword Hero outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$3 trillion",
+    "price": "$90 trillion",
+    "barks": 3,
+    "zones": "18%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 3,
+    "zones": "28%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$900 trillion",
+    "price": "$27Qa",
+    "barks": 4,
+    "zones": "15%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$6Qa",
+    "price": "$180Qa",
+    "barks": 4,
+    "zones": "7%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-sword-hero",
+   "royal-blade",
+   "dragon-blade"
+  ]
+ },
+ {
+  "slug": "crater-cowgirl",
+  "name": "Crater Cowgirl",
+  "group": "star",
+  "kind": "Cowgirl",
+  "color": "e0b280",
+  "glow": "ffc882",
+  "mult": 15000000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "zone": "Landing Pad",
+  "loud": "120 million",
+  "blurb": "The star of Landing Pad in Moon Station. She wears the Cowgirl outfit in colors nobody else has.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$3 trillion",
+    "price": "$90 trillion",
+    "barks": 2,
+    "zones": "30%",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$750 trillion",
+    "price": "$22.5Qa",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$4.5Qa",
+    "price": "$135Qa",
+    "barks": 3,
+    "zones": "2.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$30Qa",
+    "price": "$900Qa",
+    "barks": 3,
+    "zones": "0.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "cowgirl",
+   "sunset-cowgirl",
+   "rodeo-rampage",
+   "mango-cowgirl"
+  ]
+ },
+ {
+  "slug": "orbit-popstar",
+  "name": "Orbit Popstar",
+  "group": "star",
+  "kind": "Popstar",
+  "color": "73d5ec",
+  "glow": "78ffff",
+  "mult": 15000000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "zone": "Crater Mall",
+  "loud": "204 million",
+  "blurb": "The star of Crater Mall in Moon Station. She wears the Popstar outfit in colors nobody else has.",
+  "tiers": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$18 trillion",
+    "price": "$540 trillion",
+    "barks": 2,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 2,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$750 trillion",
+    "price": "$22.5Qa",
+    "barks": 3,
+    "zones": "21%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$4.5Qa",
+    "price": "$135Qa",
+    "barks": 3,
+    "zones": "9%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$30Qa",
+    "price": "$900Qa",
+    "barks": 3,
+    "zones": "3.2%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$225Qa",
+    "price": "$6.75Qi",
+    "barks": 4,
+    "zones": "0.7%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1.5Qi",
+    "price": "$45Qi",
+    "barks": 4,
+    "zones": "0.1%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "popstar",
+   "bubblegum-star",
+   "new-year-diva",
+   "lava-diva",
+   "party-queen",
+   "perfume-diva",
+   "drumline-diva"
+  ]
+ },
+ {
+  "slug": "robo-racer",
+  "name": "Robo Racer",
+  "group": "star",
+  "kind": "Anime Mech Pilot",
+  "color": "6ad975",
+  "glow": "78ff82",
+  "mult": 15000000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "zone": "Robot Row",
+  "loud": "324 million",
+  "blurb": "The star of Robot Row in Moon Station. She wears the Anime Mech Pilot outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 2,
+    "zones": "36%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$750 trillion",
+    "price": "$22.5Qa",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$4.5Qa",
+    "price": "$135Qa",
+    "barks": 3,
+    "zones": "20%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$30Qa",
+    "price": "$900Qa",
+    "barks": 3,
+    "zones": "8%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$225Qa",
+    "price": "$6.75Qi",
+    "barks": 4,
+    "zones": "2.4%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1.5Qi",
+    "price": "$45Qi",
+    "barks": 4,
+    "zones": "0.6%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-mech-pilot",
+   "neon-racer",
+   "mecha-barkzilla",
+   "neon-pilot",
+   "parade-pilot"
+  ]
+ },
+ {
+  "slug": "comet-captain",
+  "name": "Comet Captain",
+  "group": "star",
+  "kind": "Anime Sky Pirate",
+  "color": "f2ca7f",
+  "glow": "ffeb96",
+  "mult": 15000000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "zone": "Comet Club",
+  "loud": "504 million",
+  "blurb": "The star of Comet Club in Moon Station. She wears the Anime Sky Pirate outfit in colors nobody else has.",
+  "tiers": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$120 trillion",
+    "price": "$3.6Qa",
+    "barks": 2,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$750 trillion",
+    "price": "$22.5Qa",
+    "barks": 3,
+    "zones": "34%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$4.5Qa",
+    "price": "$135Qa",
+    "barks": 3,
+    "zones": "26%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$30Qa",
+    "price": "$900Qa",
+    "barks": 3,
+    "zones": "12%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$225Qa",
+    "price": "$6.75Qi",
+    "barks": 4,
+    "zones": "4.6%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1.5Qi",
+    "price": "$45Qi",
+    "barks": 4,
+    "zones": "1.4%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "anime-sky-pirate",
+   "ocean-captain",
+   "captain-thunder",
+   "surf-captain",
+   "parrot-captain"
+  ]
+ },
+ {
+  "slug": "eclipse-goth",
+  "name": "Eclipse Goth",
+  "group": "star",
+  "kind": "Goth",
+  "color": "d38d35",
+  "glow": "ffaa3c",
+  "mult": 15000000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "zone": "Eclipse Point",
+  "loud": "720 million",
+  "blurb": "The star of Eclipse Point in Moon Station. She wears the Goth outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$750 trillion",
+    "price": "$22.5Qa",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$4.5Qa",
+    "price": "$135Qa",
+    "barks": 3,
+    "zones": "33%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$30Qa",
+    "price": "$900Qa",
+    "barks": 3,
+    "zones": "22%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$225Qa",
+    "price": "$6.75Qi",
+    "barks": 4,
+    "zones": "9.5%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1.5Qi",
+    "price": "$45Qi",
+    "barks": 4,
+    "zones": "3.5%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "goth",
+   "shadow-goth",
+   "queen-cobra",
+   "beret-rebel",
+   "crystal-goth"
+  ]
+ },
+ {
+  "slug": "galaxy-goddess",
+  "name": "Galaxy Goddess",
+  "group": "star",
+  "kind": "Astronaut",
+  "color": "dcb4e9",
+  "glow": "ffd7ff",
+  "mult": 15000000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "zone": "Star Throne",
+  "loud": "1.02 billion",
+  "blurb": "The star of Star Throne in Moon Station. She wears the Astronaut outfit in colors nobody else has.",
+  "tiers": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$750 trillion",
+    "price": "$22.5Qa",
+    "barks": 3,
+    "zones": "18%",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$4.5Qa",
+    "price": "$135Qa",
+    "barks": 3,
+    "zones": "32%",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$30Qa",
+    "price": "$900Qa",
+    "barks": 3,
+    "zones": "28%",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$225Qa",
+    "price": "$6.75Qi",
+    "barks": 4,
+    "zones": "15%",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$1.5Qi",
+    "price": "$45Qi",
+    "barks": 4,
+    "zones": "7%",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "astronaut",
+   "moonwalker"
   ]
  }
 ]

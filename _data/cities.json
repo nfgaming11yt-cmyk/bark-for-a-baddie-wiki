@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Hometown",
+  "slug": "hometown",
+  "mult": 1,
+  "label": "1"
+ },
+ {
+  "name": "Neon Tokyo",
+  "slug": "neon-tokyo",
+  "mult": 4,
+  "label": "4"
+ },
+ {
+  "name": "Paris Runway",
+  "slug": "paris-runway",
+  "mult": 300,
+  "label": "300"
+ },
+ {
+  "name": "Rio Carnival",
+  "slug": "rio-carnival",
+  "mult": 40000,
+  "label": "40,000"
+ },
+ {
+  "name": "Aurora Ice",
+  "slug": "aurora-ice",
+  "mult": 6000000,
+  "label": "6M"
+ },
+ {
+  "name": "Moon Station",
+  "slug": "moon-station",
+  "mult": 1500000000,
+  "label": "1.5B"
+ }
+]

@@ -18,6 +18,13 @@ Each level makes you **13% louder**. The first level costs $50, and each next on
 | Party Speaker | x3.2 | $4 million |
 | Stage Stack | x5 | $250 million |
 | Stadium Rig | x8 | $8 billion |
+| Festival Wall | x12 | $1 trillion |
+| Skyline Array | x18 | $300 trillion |
+| Thunder Dome | x27 | $60Qa |
+| Volcano Horn | x40 | $20Qi |
+| Moon Blaster | x60 | $8Sx |
+
+Qa, Qi and Sx are [big numbers](../how-to-play/#big-numbers).
 
 ## Wider Bark
 
@@ -26,6 +33,8 @@ Wider Bark has 8 levels. The first costs $2,000, and each next one costs 8 times
 ## Going viral
 
 Going viral starts you over, and you keep **+50% money forever**. The first time costs $25 billion, and each next time costs 6 times more. It also unlocks the Viral [title](../titles/), and Superstar after 5 times.
+
+Each time also gives you [Fame](../fame/), 1 for every city you have opened. Your cities stay open, and you start again in Hometown.
 
 ## Market items
 

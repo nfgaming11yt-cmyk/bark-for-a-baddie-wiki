@@ -15,6 +15,7 @@ home: true
       <span class="week-text"><span>Limited baddie of this week</span><b data-now="baddie"></b>Leaves in <span class="clock" id="clock"></span></span>
     </a>
   </section>
+  <nav class="jump" aria-label="Jump to"><a href="#street">Street</a><a href="#limited">Limited</a><a href="#boss">Raid bosses</a><a href="#season">Season</a><a href="#stars">City stars</a></nav>
   {% assign groups = "street,limited,boss,season" | split: "," %}
   {% for g in groups %}{% assign list = site.data.baddies | where: "group", g %}
   <section class="group" id="{{ g }}">
@@ -27,4 +28,11 @@ home: true
     <ul class="grid">{% for b in list %}{% include tile.html b=b %}{% endfor %}</ul>
   </section>
   {% endfor %}
+  <section class="group" id="stars">
+    <h2>City stars</h2><p>Six in every city of the <a href="{{ '/world-tour/' | relative_url }}">World Tour</a>, with x10 money on top of the city.</p>
+    {% for c in site.data.cities offset:1 %}{% assign list = site.data.baddies | where: "city", c.name %}
+    <h3 id="{{ c.slug }}">{{ c.name }}</h3>
+    <ul class="grid six">{% for b in list %}{% include tile.html b=b %}{% endfor %}</ul>
+    {% endfor %}
+  </section>
 </main>

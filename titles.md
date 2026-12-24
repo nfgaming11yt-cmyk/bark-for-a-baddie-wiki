@@ -20,6 +20,12 @@ lead: Titles are for you. Trophies go in your house.
 | Book Master | All 154 cards |
 | Viral | Go viral once |
 | Superstar | Go viral 5 times |
+| Neon Rider | Open 2 cities |
+| Globetrotter | Open 4 cities |
+| Moonwalker | Open all 6 cities |
+| Star Hunter | Find all 30 [city stars](../world-tour/#city-stars) |
+| Everyday Hero | 30 daily missions |
+| Perfect Pitch | 2,000 perfect barks |
 | Pack Animal | 1 weekly pack goal |
 | Season Star | Season level 10 |
 | Season Legend | Season Pass level 10 |
@@ -36,3 +42,27 @@ lead: Titles are for you. Trophies go in your house.
 | Pack Banner | 1 weekly pack goal |
 | Season Cup | Season level 20 |
 | Golden Puppy | Season Pass level 15 |
+
+## World Tour souvenirs
+
+Find all six stars of a city to unlock its souvenir. You then buy it with game money.
+
+| Souvenir | Stars you need | Price |
+|---|---|---|
+| Little Tokyo Tower | All of Neon Tokyo | $1 million |
+| Little Iron Tower | All of Paris Runway | $1 billion |
+| Carnival Parrot | All of Rio Carnival | $1 trillion |
+| Ice Crystal | All of Aurora Ice | $1Qa |
+| Own Little Moon | All of Moon Station | $1Qi |
+| Galaxy Globe | All 30 | $1Sx |
+
+## Big furniture
+
+Every different piece in your house raises your income. These four cost the most, and you need no stars for them.
+
+| Piece | Price |
+|---|---|
+| Arcade Corner | $2 trillion |
+| Fashion Runway | $500 trillion |
+| Carnival Float | $300Qa |
+| Ice Castle | $200Qi |

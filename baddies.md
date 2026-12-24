@@ -25,7 +25,7 @@ The [zones page](../zones/) shows where each rarity walks.
 
 ## Types
 
-There are 14 types, and every type comes in every rarity. Each different type you find gives **+5% money**. All types earn the same: rarity, version, size and level decide her money. [See all types](../#street).
+There are 14 types, and every type comes in every rarity. Each different type you find gives **+5% money**. All types earn the same: rarity, version, size, level and [city](../world-tour/) decide her money. [See all types](../#street).
 
 ## Special versions
 
@@ -69,7 +69,7 @@ Baddies bought with Robux are never used as food.
 | 9 | 16 | 72 | |
 | 10 | 18 | 90 | Wings |
 
-You get treats from [raids](../raids/) and [pack goals](../packs-and-seasons/#weekly-pack-goals).
+You get treats from [raids](../raids/), [pack goals](../packs-and-seasons/#weekly-pack-goals), and your [career, daily missions](../fame/) and [secrets](../secrets/).
 
 ## Limited baddies
 
@@ -78,6 +78,10 @@ Every week one limited baddie walks the streets. Each new baddie has a 0.7% chan
 <div data-weeks="baddie"></div>
 
 The normal order is Frost Queen, Bubblegum Star, Toxic Ninja, Sunset Cowgirl, Neon Racer, Shadow Goth, Honey Idol, Ocean Captain, Cherry Champ, Moonwalker, Retro Pop, Royal Blade. In a special week, another baddie takes the place of the normal one: New Year Diva starts on 1 January 2027.
+
+## City stars
+
+The [World Tour](../world-tour/#city-stars) has 30 more named baddies, one in every zone of the five new cities. They earn **x10 money** too. [See all stars](../#stars).
 
 ## The Baddie Book
 

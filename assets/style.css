@@ -24,7 +24,7 @@ button,input,select{font:inherit}
 .guides summary{list-style:none;cursor:pointer;font:600 1.05rem/1 Fredoka,sans-serif;background:var(--yellow);color:var(--ink);border-radius:99px;padding:.75rem 1.25rem}
 .guides summary::-webkit-details-marker{display:none}
 .guides ul,#results{position:absolute;right:0;top:calc(100% + .7rem);z-index:12;margin:0;padding:.5rem;list-style:none;background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink)}
-.guides ul{width:15rem}
+.guides ul{width:16rem;max-height:calc(100vh - 6rem);overflow:auto}
 .guides a{display:block;padding:.6rem .9rem;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700}
 .guides a:hover,.guides a[aria-current],#results a:hover,#results a:focus{background:var(--wash)}
 #results{width:min(25rem,calc(100vw - 2rem));max-height:70vh;overflow:auto}
@@ -52,6 +52,11 @@ button,input,select{font:inherit}
 .group>p{color:#fff;margin:.35rem 0 0}
 .group>p a{color:var(--yellow)}
 
+.group h3{color:#fff;font:700 1.5rem/1.1 Fredoka,sans-serif;margin:2.4rem 0 -.4rem}
+.jump{display:flex;flex-wrap:wrap;gap:.6rem;padding-top:1.6rem}
+.jump a{background:var(--ink);color:#fff;border-radius:99px;padding:.55rem 1.1rem;font:600 1.05rem/1.2 Fredoka,sans-serif;text-decoration:none}
+@media (hover:hover){.jump a:hover{background:var(--yellow);color:var(--ink)}}
+
 /* the baddie buttons */
 .grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(9.4rem,1fr));gap:2.9rem 1.1rem;padding-top:3rem}
 .tile{position:relative;display:block;aspect-ratio:4/4.6;color:#fff;text-decoration:none;border:4px solid var(--ink);border-radius:26px;background:repeating-conic-gradient(from 0deg at 50% 62%,#ffffff52 0 10deg,#0000 10deg 20deg),var(--c);box-shadow:0 8px 0 var(--ink);transition:transform .14s,box-shadow .14s;-webkit-tap-highlight-color:transparent}
@@ -66,6 +71,8 @@ button,input,select{font:inherit}
 @media (hover:hover){.tile:hover .who img,.tile:hover .who canvas{transform:translateY(-5%) scale(1.15)}.tile:hover{z-index:3}}
 .tile:focus-visible .who img,.tile:focus-visible .who canvas{transform:translateY(-5%) scale(1.15)}
 .grid.small{grid-template-columns:repeat(auto-fill,minmax(8.4rem,10rem))}
+.grid.six{grid-template-columns:repeat(auto-fill,minmax(min(9.4rem,100%),1fr))}
+@media (min-width:70rem){.grid.six{grid-template-columns:repeat(6,minmax(0,1fr))}}
 
 /* a baddie's page */
 .show{background:repeating-conic-gradient(from 0deg at 28% 55%,#ffffff4d 0 8deg,#0000 8deg 16deg),var(--c);border-bottom:5px solid var(--ink)}
@@ -94,6 +101,7 @@ button,input,select{font:inherit}
 .pick label i{width:.8em;height:.8em;border-radius:50%;background:var(--d);border:2px solid #fff}
 .pick input:checked+span{background:var(--yellow);color:var(--ink)}
 .pick input:checked+span i{border-color:var(--ink)}
+.pick input:disabled+span{opacity:.38;cursor:not-allowed}
 .pick input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
 @media (hover:hover){.pick label:hover input:not(:checked)+span{background:#584797}}
 .level{display:flex;align-items:center;gap:.7rem;margin:1rem 0 0}
@@ -145,6 +153,15 @@ td:first-child{font-weight:800}
 .guide-star img{height:19rem;width:auto;margin:1rem 1rem -1.05rem 0;transition:transform .28s cubic-bezier(.3,1.6,.5,1);transform-origin:50% 95%}
 @media (hover:hover){.guide-star:hover img{transform:scale(1.07)}}
 .guide .paper{margin-top:0}
+.text .grid{margin:0 0 1.8rem}
+.text .grid li{margin:0}
+.secrets{list-style:none;padding:0;max-width:none!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1rem}
+.text .secrets li{margin:0;background:var(--wash);border-radius:20px;padding:1rem 1.2rem 1.1rem}
+.secrets b{display:block;font:700 1.25rem/1.2 Fredoka,sans-serif}
+.secrets p{margin:.3rem 0 .7rem}
+.secrets summary{display:inline-block;list-style:none;cursor:pointer;background:var(--ink);color:#fff;border-radius:99px;padding:.4rem 1rem;font-weight:700}
+.secrets summary::-webkit-details-marker{display:none}
+.secrets .answer{font-weight:700;margin:.6rem 0 0}
 .try{background:var(--ink);color:#fff;border-radius:26px;padding:1.2rem;max-width:32rem;margin:0 0 1.5rem}
 .meter{position:relative;height:1.6rem;border-radius:99px;background:#443679;overflow:hidden}
 #fill{height:100%;background:var(--yellow);transform-origin:0 50%;transform:scaleX(0)}
@@ -177,7 +194,7 @@ footer p{margin:.2rem 0;max-width:80ch}
   .hero p{font-size:1.1rem}
   .week{height:14.5rem}.week-stage{height:17rem}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.7rem .9rem}
-  .grid.small{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid.small,.grid.six{grid-template-columns:repeat(2,minmax(0,1fr))}
   .looks{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pick{margin-inline:-.4rem;padding:1.1rem 1rem}
   .guide-top{min-height:0}

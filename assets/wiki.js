@@ -46,6 +46,7 @@
   const load = () => index ||= fetch(base + '/search.json').then(r => r.json()).then(all => all.flatMap(p => {
     if (p.color) return [{ page: 'Baddies', title: p.title, url: p.url, text: p.text, color: p.color, img: p.img }];
     const doc = new DOMParser().parseFromString(p.html, 'text/html'), parts = [];
+    doc.querySelectorAll('.answer').forEach(x => x.remove()); // no spoilers
     let cur = { page: p.title, title: p.title, url: p.url, text: '' };
     for (const el of doc.body.children) {
       if (el.tagName === 'H2') { parts.push(cur); cur = { page: p.title, title: el.textContent, url: p.url + '#' + el.id, text: '' }; }
@@ -199,24 +200,31 @@
     const finish = { 5: 'Legendary', 7: 'Ruby', 8: 'Emerald', 9: 'Secret', 10: 'Godly' };
     const shine = { Legendary: '#ffe169', Ruby: '#f00f28', Emerald: '#14d764', Secret: '#c3c3cd', Godly: '#ffffff', Golden: '#ffcd32', Rainbow: '#ff78dc', Galaxy: '#965aff', Lava: '#ff641e', Diamond: '#aaf0ff' };
     const money = n => {
-      const [d, w] = n >= 1e12 ? [1e12, ' trillion'] : n >= 1e9 ? [1e9, ' billion'] : n >= 1e6 ? [1e6, ' million'] : [1, ''];
+      const [d, w] = n >= 1e21 ? [1e21, 'Sx'] : n >= 1e18 ? [1e18, 'Qi'] : n >= 1e15 ? [1e15, 'Qa'] : n >= 1e12 ? [1e12, ' trillion'] : n >= 1e9 ? [1e9, ' billion'] : n >= 1e6 ? [1e6, ' million'] : [1, ''];
       return '$' + (n / d).toLocaleString('en', { maximumFractionDigits: 2 }) + w;
     };
     let stage;
+    const street = group === 'street' || group === 'limited', normal = group === 'street';
     const read = () => {
       const f = new FormData(form), tier = +f.get('tier'), look = f.get('look') || '', level = +f.get('level');
       const size = group === 'season' ? (tier === 6 ? 3 : 1) : +f.get('size');
-      const mult = +page.dataset.mult * (form.querySelector('[name=look]:checked')?.dataset.mult || 1);
+      const mult = +page.dataset.mult * (form.querySelector('[name=city]:checked')?.dataset.mult || 1) * (form.querySelector('[name=look]:checked')?.dataset.mult || 1);
       return { tier, look, level, size, money: tiers[tier] * mult * [.75, 1, 1.5, 3][size] * (1 + .2 * (level - 1)) };
     };
     const update = () => {
-      const s = read(), street = group === 'street';
+      // The other cities have nobody below Very Rare on the street
+      if (street) {
+        const away = new FormData(form).get('city') > 1, all = [...form.elements.tier];
+        all.forEach(i => { i.disabled = away && +i.value < 3; });
+        if (all.find(i => i.checked)?.disabled) all[3].checked = true;
+      }
+      const s = read();
       $('#income').textContent = money(s.money) + ' per second'; $('#price').textContent = 'Sells for ' + money(s.money * 30); $('#lv').textContent = s.level;
-      const look = street ? finish[s.tier] || s.look || 'base' : 'base';
+      const look = normal ? finish[s.tier] || s.look || 'base' : 'base';
       document.querySelectorAll('.looks button').forEach(b => b.setAttribute('aria-pressed', b.dataset.look === look));
       if (!stage) return;
       // A special rarity keeps its look, so a ring shows the version
-      const ring = street && s.look && finish[s.tier] ? shine[s.look] : s.level >= 3 ? glow || rgb[s.tier] : null;
+      const ring = normal && s.look && finish[s.tier] ? shine[s.look] : s.level >= 3 ? glow || rgb[s.tier] : null;
       stage.dress({ look, ring, level: s.level, scale: [.75, 1, 1.25, 1.6][s.size], sparkle: glow || shine[s.look] || shine[look] || (s.tier === 6 ? rgb[6] : null) });
       if (stage.rim) stage.rim.material.color.set(rgb[s.tier]);
     };
@@ -224,7 +232,7 @@
     const check = (n, v) => { const x = [...form.elements[n]].find(i => i.value === v); if (x) x.checked = true; };
     document.querySelectorAll('.looks button').forEach(b => b.onclick = () => {
       const l = b.dataset.look, t = Object.keys(finish).find(k => finish[k] === l);
-      check('tier', t || '0'); check('look', t || l === 'base' ? '' : l); update();
+      if (t || l === 'base' || !new FormData(form).get('tier')) check('tier', t || '0'); else if (finish[new FormData(form).get('tier')]) check('tier', '0'); check('look', t || l === 'base' ? '' : l); update();
       window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
     });
     update();

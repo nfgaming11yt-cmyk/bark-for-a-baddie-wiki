@@ -9,6 +9,7 @@ Each guide is a Markdown file in this folder, such as `raids.md`. Edit it on Git
 ## The baddies
 
 - `_data/baddies.json`: every baddie, her group, color, text and money
+- `_data/cities.json`: the cities of the World Tour and their money
 - `_baddies/`: one small file per baddie, which makes her page
 - `_layouts/baddie.html`: what a baddie's page looks like
 - `assets/models/`: the part lists of her 3D model, taken from the game

@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Zones
+title: Hometown zones
 permalink: /zones/
 star: cowgirl
-lead: Six streets. The louder you bark, the further you reach.
+lead: The first six zones. The louder you bark, the further you reach.
 ---
 ## Loudness needed
 
@@ -15,6 +15,8 @@ lead: Six streets. The louder you bark, the further you reach.
 | 4. Boardwalk | 400 | Mythical |
 | 5. Red Carpet | 1,800 | Emerald |
 | 6. VIP Heights | 9,000 | Godly |
+
+After VIP Heights the [World Tour](../world-tour/) goes on in five more cities, with six zones each.
 
 Raise your loudness with [voice training and speakers](../upgrades/).
 

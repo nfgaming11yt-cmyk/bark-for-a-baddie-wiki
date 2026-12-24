@@ -30,6 +30,7 @@ A season lasts one month, changes on the 1st at 00:00 UTC, and has **20 levels**
 | Catch a baddie | 1 |
 | Finish a goal | 15 |
 | Win a bark battle | 10 |
+| Finish a [daily mission](../fame/#every-day) | 20 |
 | First visit of the day | 30 |
 | Win a [raid](../raids/#ranks-and-prizes) | 20 to 50 |
 

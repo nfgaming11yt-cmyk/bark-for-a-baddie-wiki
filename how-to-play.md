@@ -23,13 +23,13 @@ Try it here:
 
 ## Your spot
 
-Caught baddies stand on your own spot and earn money every second. The spot holds **10 baddies**, and you can make it bigger with money, up to **20**.
+Caught baddies stand on your own spot and earn money every second. The spot holds **10 baddies**, and you can make it bigger with money, up to **20**. The Extra Room [perk](../fame/#perks) adds 10 more.
 
 When it is full, sell the ones that earn the least. A baddie sells for 30 seconds of her income.
 
 ## Getting louder
 
-Each [zone](../zones/) needs a certain loudness. Voice training and speakers raise yours. Both are on the [upgrades page](../upgrades/).
+Each [zone](../zones/) of Hometown needs a certain loudness. Voice training and speakers raise yours. Both are on the [upgrades page](../upgrades/). After Hometown, the [World Tour](../world-tour/) takes you to five more cities.
 
 ## Earn more
 
@@ -39,4 +39,23 @@ Each [zone](../zones/) needs a certain loudness. Voice training and speakers rai
 | Each different type in your Baddie Book | +5% |
 | Each friend in the server | +10%, for 5 friends at most |
 | While you are offline | 25% of your income, for up to 8 hours |
+| All six [stars of a city](../world-tour/#city-stars) | +25% forever, for each city |
 | Each time you [go viral](../upgrades/#going-viral) | +50% forever |
+
+## Big numbers
+
+The game shortens big numbers, and so does this wiki.
+
+| Letters | Means | Zeros |
+|---|---|---|
+| K | thousand | 3 |
+| M | million | 6 |
+| B | billion | 9 |
+| T | trillion | 12 |
+| Qa | quadrillion | 15 |
+| Qi | quintillion | 18 |
+| Sx | sextillion | 21 |
+
+## Settings
+
+The settings window changes the volume of the music and the sounds. It also has a switch for flashes and shaking.

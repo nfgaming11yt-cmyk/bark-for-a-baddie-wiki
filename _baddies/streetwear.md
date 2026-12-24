@@ -2,6 +2,6 @@
 layout: baddie
 title: Streetwear
 key: streetwear
-prev_key: party-queen
+prev_key: galaxy-goddess
 next_key: sporty
 ---

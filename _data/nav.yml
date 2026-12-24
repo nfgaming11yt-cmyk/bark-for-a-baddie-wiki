@@ -1,9 +1,12 @@
 - {title: How to play, path: /how-to-play/}
 - {title: Rarities and looks, path: /baddies/}
-- {title: Zones, path: /zones/}
+- {title: Hometown zones, path: /zones/}
+- {title: World Tour, path: /world-tour/}
 - {title: Raids, path: /raids/}
 - {title: Packs and seasons, path: /packs-and-seasons/}
 - {title: Upgrades and items, path: /upgrades/}
+- {title: Fame and career, path: /fame/}
+- {title: Secrets, path: /secrets/}
 - {title: Events, path: /events/}
 - {title: Titles and trophies, path: /titles/}
 - {title: Shop, path: /shop/}
