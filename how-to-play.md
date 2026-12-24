@@ -23,6 +23,29 @@ Try it here, with six zones:
 <p id="result" role="status">Let go in the part of the zone you want.</p>
 </div>
 
+## Your first minutes
+
+You start on your own street. Your first bark always catches a **Golden Rare** baddie.
+
+A short guide shows you how to catch a baddie, train your voice and pick a favorite. At the end you get **$1,000 and a megaphone**.
+
+Then you do eight first steps, one at a time:
+
+| Step | Reward |
+|---|---|
+| 1. Break your first wall | Every bark counts double for 60 seconds |
+| 2. Catch 8 baddies | 3 treats |
+| 3. Give a baddie a treat | 1 voice level |
+| 4. Open a free gift | 3 minutes of your income |
+| 5. Reach the Mall Strip | A megaphone |
+| 6. Place something in your house | 2 voice levels |
+| 7. Collect 10 different types | 5 minutes of your income |
+| 8. Reach the Boardwalk | A mystery baddie |
+
+A wall stands in front of every zone you are not loud enough for. You break the first one when your voice reaches Main Street.
+
+After these steps, the **GOALS** box appears. It has three goals at a time, and new ones come every 10 minutes.
+
 ## Your spot
 
 Caught baddies stand on your own spot and earn money every second. The spot holds **10 baddies**, and you can make it bigger with money, up to **20**. The Extra Room [perk](../fame/#perks) adds 10 more.
