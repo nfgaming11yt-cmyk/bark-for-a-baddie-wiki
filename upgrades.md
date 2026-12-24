@@ -48,9 +48,9 @@ Prices in the market grow with your income.
 |---|---|
 | Classic | You start with it |
 | Fire | $5,000 |
-| Speed | $100,000 |
 | Ice | $500,000 |
 | Lightning | $25 million |
+| Speed | $2 billion |
 | Confetti | Season Pass level 5 |
 | Boss | 10 raids |
 | Rainbow | Robux [shop](../shop/) |
