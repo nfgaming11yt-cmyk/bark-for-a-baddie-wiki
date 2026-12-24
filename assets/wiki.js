@@ -118,6 +118,8 @@
   // ---------- 3D ----------
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const viewer = () => import(base + '/assets/viewer.js');
+  // A named baddie has two colors of her own
+  const own = el => el.dataset.glow ? { named: [el.dataset.dark, el.dataset.glow], sparkle: el.dataset.glow } : {};
   const slugOf = n => n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   // Runs a drawing loop only while the canvas is on screen
   const run = (stage, box, each) => {
@@ -145,7 +147,7 @@
       left(); setInterval(left, 1000);
       viewer().then(async ({ Stage }) => {
         const box = card.querySelector('.week-stage'), st = new Stage(box.querySelector('canvas'), base);
-        await st.show(tile.dataset.slug); st.dress({ sparkle: tile.dataset.glow }); st.frame = 8.9;
+        await st.show(tile.dataset.kind); st.dress(own(tile)); st.frame = 8.9;
         run(st, box, dt => { if (!calm) st.yaw += dt * .7; });
         requestAnimationFrame(() => requestAnimationFrame(() => { img.style.opacity = 0; }));
       }).catch(() => {});
@@ -164,10 +166,9 @@
       try {
         const { Stage } = await viewer();
         if (!stage) { canvas = document.createElement('canvas'); stage = new Stage(canvas, base); run2(); }
-        const slug = tile.dataset.slug;
-        await stage.show(slug);
+        await stage.show(tile.dataset.kind);
         if (current !== tile) return;
-        stage.dress({ sparkle: tile.dataset.glow }); stage.frame = 8.7; stage.view = Math.max(8.7, stage.tall + 1);
+        stage.dress(own(tile)); stage.frame = 8.7; stage.view = Math.max(8.7, stage.tall + 1);
         stage.yaw = Math.PI - .38; stage.cheer = 0; stage.wantCheer = 1;
         document.querySelectorAll('.live').forEach(x => x.classList.remove('live'));
         const who = tile.querySelector('.who'); who.append(canvas);
@@ -185,7 +186,7 @@
   // A baddie's own page
   const page = $('.baddie');
   if (page) {
-    const { slug, group, name, glow } = page.dataset, form = $('#pick'), box = $('.stage'), canvas = box.querySelector('canvas');
+    const { kind: type, group, name, glow } = page.dataset, form = $('#pick'), box = $('.stage'), canvas = box.querySelector('canvas');
     const when = $('[data-when]'), kind = { limited: 'baddie', boss: 'boss' }[group];
     let line = '';
     if (kind) {
@@ -204,7 +205,8 @@
       return '$' + (n / d).toLocaleString('en', { maximumFractionDigits: 2 }) + w;
     };
     let stage;
-    const street = group === 'street' || group === 'limited', normal = group === 'street';
+    const first = form.elements.tier[0].value;
+    const roams = group === 'limited', normal = group === 'street';
     const read = () => {
       const f = new FormData(form), tier = +f.get('tier'), look = f.get('look') || '', level = +f.get('level');
       const size = group === 'season' ? (tier === 6 ? 3 : 1) : +f.get('size');
@@ -213,7 +215,7 @@
     };
     const update = () => {
       // The other cities have nobody below Very Rare on the street
-      if (street) {
+      if (roams) {
         const away = new FormData(form).get('city') > 1, all = [...form.elements.tier];
         all.forEach(i => { i.disabled = away && +i.value < 3; });
         if (all.find(i => i.checked)?.disabled) all[3].checked = true;
@@ -225,14 +227,14 @@
       if (!stage) return;
       // A special rarity keeps its look, so a ring shows the version
       const ring = normal && s.look && finish[s.tier] ? shine[s.look] : s.level >= 3 ? glow || rgb[s.tier] : null;
-      stage.dress({ look, ring, level: s.level, scale: [.75, 1, 1.25, 1.6][s.size], sparkle: glow || shine[s.look] || shine[look] || (s.tier === 6 ? rgb[6] : null) });
+      stage.dress({ ...own(page), look, ring, level: s.level, scale: [.75, 1, 1.25, 1.6][s.size], sparkle: glow || shine[s.look] || shine[look] || (s.tier === 6 ? rgb[6] : null) });
       if (stage.rim) stage.rim.material.color.set(rgb[s.tier]);
     };
     form.oninput = update; form.onsubmit = e => e.preventDefault();
     const check = (n, v) => { const x = [...form.elements[n]].find(i => i.value === v); if (x) x.checked = true; };
     document.querySelectorAll('.looks button').forEach(b => b.onclick = () => {
       const l = b.dataset.look, t = Object.keys(finish).find(k => finish[k] === l);
-      if (t || l === 'base' || !new FormData(form).get('tier')) check('tier', t || '0'); else if (finish[new FormData(form).get('tier')]) check('tier', '0'); check('look', t || l === 'base' ? '' : l); update();
+      if (t || l === 'base' || !new FormData(form).get('tier')) check('tier', t || first); else if (finish[new FormData(form).get('tier')]) check('tier', first); check('look', t || l === 'base' ? '' : l); update();
       window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
     });
     update();
@@ -244,7 +246,7 @@
     };
     viewer().then(async ({ Stage }) => {
       const st = new Stage(canvas, base, { podium: '#ffd34d' });
-      await st.show(slug); st.frame = 10.4; st.view = 10.4;
+      await st.show(type); st.frame = 10.4; st.view = 10.4;
       stage = st; update();
       let drag = null, speed = 0, idle = 0;
       canvas.onpointerdown = e => { drag = e.clientX; speed = 0; canvas.setPointerCapture(e.pointerId); };

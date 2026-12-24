@@ -25,7 +25,9 @@ The [zones page](../zones/) shows where each rarity walks.
 
 ## Types
 
-There are 14 types, and every type comes in every rarity. Each different type you find gives **+5% money**. All types earn the same: rarity, version, size, level and [city](../world-tour/) decide her money. [See all types](../#street).
+There are 54 types, and each one walks in one city only. [Hometown](../#hometown) has 14, in every rarity. Every other city of the [World Tour](../world-tour/) has 8, from Very Rare up. Each different type you find gives **+5% money**.
+
+In the same city all types earn the same: rarity, version, size and level decide her money.
 
 ## Special versions
 
@@ -81,8 +83,15 @@ The normal order is Frost Queen, Bubblegum Star, Toxic Ninja, Sunset Cowgirl, Ne
 
 ## City stars
 
-The [World Tour](../world-tour/#city-stars) has 30 more named baddies, one in every zone of the five new cities. They earn **x10 money** too. [See all stars](../#stars).
+The [World Tour](../world-tour/#city-stars) has 30 more named baddies, one in every zone of the five new cities. They earn **x10 money** too. [See them city by city](../world-tour/#neon-tokyo).
 
 ## The Baddie Book
 
-The book keeps a card for every rarity of every type. Fill 50 cards for the Collector [title](../titles/) and all 154 for Book Master.
+The book keeps a card for every rarity of every type, **474 cards** in total. Buttons at the top switch between the cities.
+
+| City | Cards |
+|---|---|
+| Hometown | 154: 14 types in 11 rarities |
+| Every other city | 64: 8 types in 8 rarities |
+
+Fill 50 cards for the Collector [title](../titles/) and all 474 for Book Master.

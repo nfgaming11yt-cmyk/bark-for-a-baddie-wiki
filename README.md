@@ -1,6 +1,6 @@
-# Bark for a Baddie Wiki
+# Bark for Baddies Wiki
 
-The wiki for the Roblox game Bark for a Baddie. Its page on Roblox is called Bark Crew.
+The wiki for the Roblox game Bark for Baddies.
 
 ## Change a guide
 
@@ -12,7 +12,7 @@ Each guide is a Markdown file in this folder, such as `raids.md`. Edit it on Git
 - `_data/cities.json`: the cities of the World Tour and their money
 - `_baddies/`: one small file per baddie, which makes her page
 - `_layouts/baddie.html`: what a baddie's page looks like
-- `assets/models/`: the part lists of her 3D model, taken from the game
+- `assets/models/`: the 3D model of every type, taken from the game, and the list of colors. A named baddie uses the model of her type in her own two colors.
 - `assets/img/baddies/`: pictures of her in every look
 - `_src/viewer.js`: draws the models. The built file is `assets/viewer.js`.
 

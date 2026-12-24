@@ -1,31 +1,66 @@
-// Draws the baddies from the game's own part lists in assets/models.
+// Draws the baddies from the game's own meshes in assets/models.
 // Build: npx esbuild _src/viewer.js --bundle --minify --format=esm --outfile=assets/viewer.js
 import {
-  Scene, PerspectiveCamera, WebGLRenderer, Group, Mesh, Points, Color, Matrix4, Vector3, BufferGeometry, BufferAttribute, SphereGeometry, CylinderGeometry, BoxGeometry,
+  Scene, PerspectiveCamera, WebGLRenderer, Group, Mesh, Points, Color, Euler, BufferGeometry, BufferAttribute, SphereGeometry, CylinderGeometry, BoxGeometry,
   PlaneGeometry, MeshStandardMaterial, MeshBasicMaterial, PointsMaterial, CanvasTexture, HemisphereLight, DirectionalLight, PMREMGenerator, SRGBColorSpace,
 } from 'three';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-const wedge = new BufferGeometry();
-{ // the slope rises towards +Z
-  const v = [[-.5, -.5, -.5], [.5, -.5, -.5], [-.5, -.5, .5], [.5, -.5, .5], [-.5, .5, .5], [.5, .5, .5]];
-  const f = [0, 1, 3, 0, 3, 2, 2, 3, 5, 2, 5, 4, 0, 4, 5, 0, 5, 1, 0, 2, 4, 1, 5, 3];
-  wedge.setAttribute('position', new BufferAttribute(new Float32Array(f.flatMap(i => v[i])), 3));
-  wedge.computeVertexNormals();
-}
-const flat = g => { const x = g.index ? g.toNonIndexed() : g; x.deleteAttribute('uv'); return x; };
-const SHAPES = [new SphereGeometry(.5, 22, 15), new CylinderGeometry(.5, .5, 1, 26).rotateZ(Math.PI / 2), new BoxGeometry(1, 1, 1), wedge].map(flat);
-
-// "ff8800m50": color, material (s smooth, m metal, n neon, l lava, g glass), see-through percent
-const parse = s => ({ color: s.slice(0, 6), mat: s[6], clear: +(s.slice(7) || 0) / 100 });
-const matrix = n => new Matrix4().set(n[0], n[3], n[6], n[9], n[1], n[4], n[7], n[10], n[2], n[5], n[8], n[11], 0, 0, 0, 1).scale(new Vector3(n[12], n[13], n[14]));
-
+// "assets/models/<type>.bin" is gzip: a header with the meshes, then their numbers column by column, as differences
 const cache = {};
-export const load = (base, slug) => cache[slug] ||= fetch(`${base}/assets/models/${slug}.json`).then(r => { if (!r.ok) throw new Error(slug); return r.json(); });
+const get = url => fetch(url).then(r => { if (!r.ok) throw new Error(url); return r; });
+export const load = (base, kind) => cache[kind] ||= get(`${base}/assets/models/${kind}.bin`)
+  .then(r => new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()).then(unpack).catch(e => { delete cache[kind]; throw e; });
+const loadPalette = base => cache['#'] ||= get(`${base}/assets/models/palette.json`).then(r => r.json()).then(list => list.map(c => ({ r: parseInt(c.slice(1, 3), 16) / 255, g: parseInt(c.slice(3, 5), 16) / 255, b: parseInt(c.slice(5, 7), 16) / 255, on: c[7] })))
+  .catch(e => { delete cache['#']; throw e; });
+function unpack(buffer) {
+  const size = new DataView(buffer).getUint32(0, true), bytes = new Uint8Array(buffer, 4 + size);
+  const head = JSON.parse(new TextDecoder().decode(new Uint8Array(buffer, 4, size)));
+  let at = 0;
+  const columns = (n, width) => {
+    const out = new Int32Array(n * width), total = n * width;
+    for (let c = 0, i = at; c < width; c++) for (let k = 0, sum = 0; k < n; k++, i++) {
+      const z = bytes[i] | bytes[i + total] << 8; sum += z >> 1 ^ -(z & 1); out[k * width + c] = sum;
+    }
+    at += total * 2; return out;
+  };
+  head.meshes = head.meshes.map(([limb, look, nv, nn, nf]) => {
+    const v = columns(nv, 3), n = columns(nn, 3), f = columns(nf, 7), pos = new Float32Array(nf * 9), nor = new Float32Array(nf * 9), cells = new Uint16Array(nf);
+    for (let t = 0; t < nf; t++) {
+      cells[t] = f[t * 7 + 6];
+      for (let k = 0; k < 3; k++) {
+        const p = f[t * 7 + k] * 3, q = f[t * 7 + 3 + k] * 3, o = t * 9 + k * 3;
+        for (let x = 0; x < 3; x++) { pos[o + x] = (v[p + x] / 4000 + (x === 1 ? 3.45 : 0)) * 1.08; nor[o + x] = n[q + x] / 100; }
+      }
+    }
+    return { limb, look, pos, nor, cells };
+  });
+  return head;
+}
+
+// The rarities, versions and named baddies wear the same clothes in other colors
+const LOOKS = {
+  Legendary: { dark: 'ce800a', light: 'fff08c', shine: .14 }, Ruby: { dark: '5c000e', light: 'ff3c50', shine: .08 }, Emerald: { dark: '004822', light: '46f08c', shine: .08 },
+  Secret: { dark: '50505c', light: 'd7d7e4', shine: .05, clear: .3 }, Godly: { dark: 'bec8e8', light: 'fafafa', shine: .1 },
+  Golden: { dark: 'ce800a', light: 'fff08c', mix: .9, skin: .45, shine: .1 }, Rainbow: { rainbow: true }, Galaxy: { dark: '26105c', light: 'c48eff', mix: .85, skin: .4 },
+  Lava: { dark: '540c06', light: 'ff962c', mix: .85, skin: .35 }, Diamond: { dark: '60b2de', light: 'eefdff', shine: .3 },
+};
+const hex = s => [0, 2, 4].map(i => parseInt(s.replace('#', '').slice(i, i + 2), 16) / 255), mix = (a, b, t) => a.map((x, i) => x + (b[i] - x) * t);
+const paint = (cell, look, i) => {
+  const c = [cell.r, cell.g, cell.b], on = cell.on, skin = on === 's' || on === 't';
+  if (!look || on === 'f') return c;
+  const bright = c[0] * .3 + c[1] * .59 + c[2] * .11;
+  if (look.rainbow) {
+    if (on !== 'c') return c;
+    const h = i * .13 % 1 * 6, value = .55 + bright * .45, part = k => value * (1 - .62 * Math.max(0, Math.min(1, Math.min((k + h) % 6, 4 - (k + h) % 6))));
+    return [part(5), part(3), part(1)];
+  }
+  return mix(c, mix(hex(look.dark), hex(look.light), Math.min(1, bright)), (skin ? look.skin : look.mix) ?? 1);
+};
 
 // Where each limb turns, in studs
-const JOINT = { legL: [-.38, 2.8], legR: [.38, 2.8], armL: [-1, 4.15], armR: [1, 4.15], hair: [0, 6], cap: [0, 6] };
+const JOINT = { ll: [-.38, 3.55], rl: [.38, 3.55], la: [-.62, 5.2], ra: [.62, 5.2], head: [0, 5.55] };
+const turned = (x, y, z) => new Euler(x * Math.PI / 180, y * Math.PI / 180, z * Math.PI / 180);
 const soft = (() => {
   let t; return () => {
     if (t) return t;
@@ -63,65 +98,73 @@ export class Stage {
     shade.rotation.x = -Math.PI / 2; shade.position.y = this.floor + .012; this.scene.add(shade); this.shade = shade;
     this.body = new Group(); this.turn.add(this.body);
   }
-  async show(slug) {
-    const [model, levels] = await Promise.all([load(this.base, slug), load(this.base, 'levels')]);
-    this.model = model; this.levels = levels;
+  // kind: the type of baddie, such as "goth"
+  async show(kind) {
+    const [model, palette] = await Promise.all([load(this.base, kind), loadPalette(this.base)]);
+    this.model = model; this.palette = palette;
   }
-  // look: a name from the file; ring: color of the ring on the floor; sparkle: color; level 1 to 10
-  dress({ look = 'base', ring, sparkle, level = 1, scale = 1 }) {
-    const l = this.model.looks[look] || this.model.looks.base;
-    const parts = this.model.parts.map((p, i) => [p, l.p[l.i[i]]]);
-    for (const x of l.x || []) parts.push([x, x[17]]);
-    for (const x of this.levels) if (x[1] === 'crown' ? level >= 6 : level >= 10) parts.push([x, x[17]]);
+  build() {
     this.body.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); });
-    this.body.clear(); this.limbs = {}; this.hues = [];
-    const buckets = {};
-    let painted = 1;
-    this.tall = 0;
-    for (const [p, code] of parts) {
-      if (!code) continue;
-      const s = parse(code), n = p.slice(2, 17), limb = p[1], name = `${limb}|${s.mat}|${s.clear}`;
-      const g = SHAPES[p[0]].clone().applyMatrix4(matrix(n)), count = g.attributes.position.count;
-      const c = new Color('#' + s.color), a = new Float32Array(count * 3);
-      for (let i = 0; i < count; i++) a.set([c.r, c.g, c.b], i * 3);
-      g.setAttribute('color', new BufferAttribute(a, 3));
-      this.tall = Math.max(this.tall, n[10] + Math.min(n[13], 1) / 2);
-      (buckets[name] ||= []).push(g);
-      if (look === 'Rainbow' && limb !== 'crown') g.userData = { hue: s.color !== this.style('base', p) ? ++painted * .03 : null };
+    this.body.clear(); this.limbs = {}; this.skins = []; this.built = this.model;
+    for (const { limb, look, pos, nor, cells } of this.model.meshes) {
+      const [x, y] = JOINT[limb] || [0, 0];
+      if (!this.limbs[limb]) { const hinge = new Group(); hinge.position.set(x, y, 0); this.body.add(hinge); this.limbs[limb] = hinge; }
+      const geo = new BufferGeometry(), glass = look === 'glass';
+      geo.setAttribute('position', new BufferAttribute(pos, 3)); geo.setAttribute('normal', new BufferAttribute(nor, 3)); geo.setAttribute('color', new BufferAttribute(new Float32Array(pos.length), 3));
+      const mat = look === 'neon' ? new MeshBasicMaterial({ vertexColors: true }) : new MeshStandardMaterial({ vertexColors: true, roughness: glass ? .1 : .62, transparent: glass, opacity: glass ? .25 : 1, depthWrite: !glass });
+      const mesh = new Mesh(geo, mat); mesh.position.set(-x, -y, 0);
+      this.limbs[limb].add(mesh); this.skins.push({ geo, mat, cells, look });
     }
-    for (const [name, list] of Object.entries(buckets)) {
-      const [limb, mat, clear] = name.split('|');
-      const geo = mergeGeometries(list);
-      if (look === 'Rainbow') { let at = 0; for (const g of list) { const n = g.attributes.position.count; if (g.userData.hue) this.hues.push([geo, at, n, g.userData.hue]); at += n; } }
-      list.forEach(g => g.dispose());
-      const o = { vertexColors: true };
-      if (+clear) Object.assign(o, { transparent: true, opacity: 1 - clear });
-      const m = mat === 'n' ? new MeshBasicMaterial(o) : new MeshStandardMaterial({ ...o, roughness: mat === 'm' ? .32 : mat === 'g' ? .1 : .62, metalness: mat === 'm' ? .35 : 0 });
-      if (mat === 'l') { m.emissive = new Color(0xff4a10); m.emissiveIntensity = .28; }
-      if (look !== 'base' && mat === 's' && look !== 'Rainbow') { m.roughness = .28; m.envMapIntensity = 3; }
-      if (!this.limbs[limb]) {
-        const [x, y] = JOINT[limb] || [0, 0], hinge = new Group();
-        hinge.position.set(x, y, 0); this.body.add(hinge); this.limbs[limb] = hinge;
-      }
-      const mesh = new Mesh(geo, m), [x, y] = JOINT[limb] || [0, 0];
-      mesh.position.set(-x, -y, 0); this.limbs[limb].add(mesh);
+    this.extra = new Group(); this.body.add(this.extra);
+    this.wings = new Group(); (this.limbs.body || this.body).add(this.wings);
+    this.crown = new Group(); this.body.add(this.crown);
+  }
+  // look: a rarity or version from LOOKS; named: [dark, light] of a named baddie; ring: color of the ring on the floor; sparkle: color; level 1 to 10
+  dress({ look, named, ring, sparkle, level = 1, scale = 1 } = {}) {
+    if (this.built !== this.model) this.build();
+    const style = named ? { dark: named[0], light: named[1], skin: 0 } : LOOKS[look], c = new Color();
+    const colors = this.palette.map((cell, i) => { c.setRGB(...paint(cell, style, i), SRGBColorSpace); return [c.r, c.g, c.b]; });
+    const plain = this.palette.map(p => { c.setRGB(p.r, p.g, p.b, SRGBColorSpace); return [c.r, c.g, c.b]; });
+    for (const { geo, mat, cells, look: kind } of this.skins) {
+      const a = geo.attributes.color, from = kind === 'glass' ? plain : colors;
+      for (let t = 0; t < cells.length; t++) { const v = from[cells[t]]; for (let k = 0; k < 9; k++) a.array[t * 9 + k] = v[k % 3]; }
+      a.needsUpdate = true;
+      if (kind) continue;
+      mat.roughness = style?.shine ? .3 : .62; mat.envMapIntensity = 1 + (style?.shine || 0) * 22;
+      const clear = style?.clear || 0; mat.opacity = 1 - clear;
+      if (mat.transparent !== !!clear) { mat.transparent = !!clear; mat.needsUpdate = true; }
     }
-    if (ring) {
-      const r = new Mesh(new CylinderGeometry(2.4, 2.4, .1, 48), new MeshBasicMaterial({ color: ring, transparent: true, opacity: .6 }));
-      r.position.y = .06; this.body.add(r); this.ring = r;
+    for (const g of [this.extra, this.wings, this.crown]) { g.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); }); g.clear(); }
+    const add = (to, geo, color, [x, y, z], turn, clear = 0, metal) => {
+      const o = { color, transparent: clear > 0, opacity: 1 - clear };
+      const m = new Mesh(geo, metal ? new MeshStandardMaterial({ ...o, roughness: .32, metalness: .35 }) : new MeshBasicMaterial(o));
+      m.position.set(x, y, z); if (turn) m.rotation.copy(turned(...turn)); to.add(m); return m;
+    };
+    const top = Math.max(6.4, this.model.top), around = (n, r, each) => { for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2; each(i, Math.cos(a) * r, Math.sin(a) * r); } };
+    this.tall = top;
+    if (named) { around(6, 1.9, (i, x, z) => add(this.crown, new BoxGeometry(.4, .4, .4), i % 2 ? 0xfafafa : named[1], [x, top + .8, z], [45, i * 60, 45])); this.tall = top + 1.1; }
+    if (look === 'Godly') {
+      around(8, 1.05, (i, x, z) => {
+        add(this.crown, new BoxGeometry(.3, .45, .9), 0xffcd3c, [x, top + 1.1, z], [0, -i * 45, 0], 0, true);
+        add(this.crown, new BoxGeometry(.28, .75, .28), 0xffcd3c, [x, top + 1.6, z], [0, -i * 45, 0], 0, true);
+        add(this.crown, new SphereGeometry(.17, 12, 8), i % 2 ? 0x5ac8ff : 0xff3c5a, [x, top + 2.1, z]);
+      });
+      this.tall = top + 2.3;
     }
+    if (level >= 6) around(3, 2.3, (i, x, z) => add(this.crown, new SphereGeometry(.225, 16, 10), i ? 0xffd65c : 0xffffff, [x, 3.4 + i * .7, z]));
+    if (level >= 10) for (const s of [-1, 1]) for (let i = 0; i < 4; i++) add(this.wings, new BoxGeometry(.14, 2.7 - i * .45, .62), i % 2 ? 0xffe082 : 0xfafafa, [s * (.95 + i * .42), 4.7 - i * .42, .85 + i * .08], [-12, s * 24, s * (-34 - i * 21)], .12);
+    if (ring) add(this.extra, new CylinderGeometry(2.4, 2.4, .1, 48), ring, [0, .06, 0], null, .4);
     this.dust = null;
     if (sparkle) {
       const n = 26, pos = new Float32Array(n * 3), col = new Float32Array(n * 4);
       this.dust = { pos, col, at: Array.from({ length: n }, (_, i) => ({ t: (i * .37) % 1, a: i * 2.4, r: 1.5 + (i * .61 % 1) * 1.1, y: (i * .73 % 1) * 6.6 + .4 })), c: new Color(sparkle).lerp(new Color('#fff'), .6) };
       const g = new BufferGeometry(); g.setAttribute('position', new BufferAttribute(pos, 3)); g.setAttribute('color', new BufferAttribute(col, 4));
       this.dust.g = g;
-      this.body.add(new Points(g, new PointsMaterial({ size: .62, map: soft(), vertexColors: true, transparent: true, depthWrite: false })));
+      this.extra.add(new Points(g, new PointsMaterial({ size: .62, map: soft(), vertexColors: true, transparent: true, depthWrite: false })));
     }
     this.wantScale = scale;
     if (this.still) this.scale = scale;
   }
-  style(look, p) { const l = this.model.looks[look], c = l.p[l.i[this.model.parts.indexOf(p)]]; return c && c.slice(0, 6); }
   size(w, h) { if (this.w === w && this.h === h) return; this.w = w; this.h = h; this.gl.setSize(w, h, false); this.cam.aspect = w / h; this.cam.updateProjectionMatrix(); }
   // t in seconds
   draw(t, dt = .016) {
@@ -133,11 +176,11 @@ export class Stage {
     this.turn.rotation.y = this.yaw;
     const L = this.limbs || {}, lift = this.cheer * 2.6, step = Math.sin(t * 6) * .3 * this.cheer;
     // she faces -Z, so a positive turn swings a limb forward
-    if (L.armL) L.armL.rotation.set(lift - step + breathe, 0, -.1 - this.cheer * .12);
-    if (L.armR) L.armR.rotation.set(lift + step - breathe, 0, .1 + this.cheer * .12);
-    if (L.legL) L.legL.rotation.x = step; if (L.legR) L.legR.rotation.x = -step;
-    for (const k of ['hair', 'cap']) if (L[k]) L[k].rotation.set(breathe * .6 - Math.abs(step) * .2, 0, breathe);
-    if (L.crown) { L.crown.rotation.y = this.still ? 0 : t * 1.4; L.crown.position.y = this.still ? 0 : Math.sin(t * 2) * .3; }
+    if (L.la) L.la.rotation.set(lift - step * .9, 0, -.05);
+    if (L.ra) L.ra.rotation.set(lift + step * .9, 0, .05);
+    if (L.ll) L.ll.rotation.x = step; if (L.rl) L.rl.rotation.x = -step;
+    if (L.head) L.head.rotation.set(breathe * .5 - Math.abs(step) * .1, 0, breathe);
+    if (this.crown) { this.crown.rotation.y = this.still ? .3 : t * 1.4; this.crown.position.y = this.still ? 0 : Math.sin(t * 2) * .35; }
     if (this.dust) {
       const { at, pos, col, c, g } = this.dust;
       at.forEach((d, i) => {
@@ -145,16 +188,6 @@ export class Stage {
         pos.set([Math.cos(d.a) * d.r, d.y + k * 1.1, Math.sin(d.a) * d.r], i * 3); col.set([c.r, c.g, c.b, glow], i * 4);
       });
       g.attributes.position.needsUpdate = g.attributes.color.needsUpdate = true;
-    }
-    if (this.hues?.length && !this.still && t - (this.hueAt || 0) > .08) {
-      this.hueAt = t;
-      const c = new Color(), done = new Set();
-      for (const [geo, at, n, h] of this.hues) {
-        c.setHSL((h + t * .12) % 1, 1, .675); const a = geo.attributes.color;
-        for (let i = at; i < at + n; i++) a.setXYZ(i, c.r, c.g, c.b);
-        done.add(geo);
-      }
-      done.forEach(g => { g.attributes.color.needsUpdate = true; });
     }
     // Keep her whole body in the picture, also when she is a giant with a crown
     const want = Math.max(this.frame || 9, this.tall * this.scale + 1 + this.floor + (this.cheer > .1 ? 1.2 * this.scale : 0)) ;

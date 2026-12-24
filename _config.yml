@@ -1,11 +1,11 @@
-title: Bark for a Baddie Wiki
-description: Every baddie in the Roblox game Bark for a Baddie, in 3D, with all her looks, sizes and perks.
+title: Bark for Baddies Wiki
+description: Every baddie in the Roblox game Bark for Baddies, in 3D, with all her looks, sizes and perks.
 url: https://nfgaming11yt-cmyk.github.io
 baseurl: /bark-for-a-baddie-wiki
 markdown: kramdown
 kramdown:
   input: GFM
-game_version: 23
+game_version: 25
 updated: 24 December 2026
 exclude: [README.md]
 collections:

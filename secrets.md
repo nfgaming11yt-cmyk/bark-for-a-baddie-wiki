@@ -2,7 +2,7 @@
 layout: default
 title: Secrets
 permalink: /secrets/
-star: eclipse-goth
+star: eclipse-dj
 lead: Twelve riddles. Try them yourself before you look at the answers.
 ---
 ## The riddles

@@ -5,8 +5,11 @@
   "group": "street",
   "kind": "Streetwear",
   "color": "3fb8ff",
-  "blurb": "An orange puffer jacket, cargo pants and a cap that never comes off.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "A pink puffer jacket, green cargo pants and gold chains. Hometown is her catwalk.",
   "tiers": [
    0,
    1,
@@ -46,7 +49,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -64,7 +67,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -73,7 +76,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -91,7 +94,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -100,7 +103,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -121,10 +124,7 @@
     "rank": ""
    }
   ],
-  "family": [
-   "night-drifter",
-   "midnight-model"
-  ]
+  "family": []
  },
  {
   "slug": "sporty",
@@ -132,8 +132,11 @@
   "group": "street",
   "kind": "Sporty",
   "color": "ffd34d",
-  "blurb": "A teal jersey, red sneakers and a basketball always in her hand.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "A teal jersey, a red headband and a basketball always in her hand.",
   "tiers": [
    0,
    1,
@@ -173,7 +176,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -191,7 +194,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -200,7 +203,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -218,7 +221,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -227,7 +230,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -249,10 +252,7 @@
    }
   ],
   "family": [
-   "cherry-champ",
-   "sakura-skater",
-   "beach-striker",
-   "snow-rider"
+   "cherry-champ"
   ]
  },
  {
@@ -261,8 +261,11 @@
   "group": "street",
   "kind": "Y2K",
   "color": "b79bff",
-  "blurb": "Pink heart top, low blue jeans and star-shaped shades from the year 2000.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Pink arm warmers, wide blue jeans and heart shades from the year 2000.",
   "tiers": [
    0,
    1,
@@ -302,7 +305,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -320,7 +323,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -329,7 +332,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -347,7 +350,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -356,7 +359,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -378,9 +381,7 @@
    }
   ],
   "family": [
-   "retro-pop",
-   "arcade-angel",
-   "macaron-cutie"
+   "retro-pop"
   ]
  },
  {
@@ -389,8 +390,11 @@
   "group": "street",
   "kind": "Goth",
   "color": "c3f04f",
-  "blurb": "Black and purple from her cat-ear hair to her striped boots.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Black from her hair to her boots, with purple stripes and a purple star.",
   "tiers": [
    0,
    1,
@@ -430,7 +434,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -448,7 +452,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -457,7 +461,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -475,7 +479,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -484,7 +488,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -507,10 +511,7 @@
   ],
   "family": [
    "shadow-goth",
-   "queen-cobra",
-   "beret-rebel",
-   "crystal-goth",
-   "eclipse-goth"
+   "queen-cobra"
   ]
  },
  {
@@ -519,8 +520,11 @@
   "group": "street",
   "kind": "Preppy",
   "color": "ffb3c7",
-  "blurb": "Green blazer, red pleated skirt and a school book under her arm.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "A green blazer, a red bow and a little bag. Top of the class.",
   "tiers": [
    0,
    1,
@@ -560,7 +564,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -578,7 +582,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -587,7 +591,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -605,7 +609,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -614,7 +618,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -636,9 +640,7 @@
    }
   ],
   "family": [
-   "candy-cutie",
-   "cafe-muse",
-   "cocoa-cutie"
+   "candy-cutie"
   ]
  },
  {
@@ -647,8 +649,11 @@
   "group": "street",
   "kind": "Cowgirl",
   "color": "5ad6c5",
-  "blurb": "Two long braids, a sheriff's star on her hat and dusty boots.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Two long braids, a gold star on her hat and boots made for the road.",
   "tiers": [
    0,
    1,
@@ -688,7 +693,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -706,7 +711,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -715,7 +720,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -733,7 +738,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -742,7 +747,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -765,9 +770,7 @@
   ],
   "family": [
    "sunset-cowgirl",
-   "rodeo-rampage",
-   "mango-cowgirl",
-   "crater-cowgirl"
+   "rodeo-rampage"
   ]
  },
  {
@@ -776,8 +779,11 @@
   "group": "street",
   "kind": "Astronaut",
   "color": "5566ff",
-  "blurb": "A white space suit with orange trim and a glass helmet.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "A white space suit with orange trim and a glass helmet.",
   "tiers": [
    0,
    1,
@@ -817,7 +823,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -835,7 +841,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -844,7 +850,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -862,7 +868,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -871,7 +877,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -893,8 +899,7 @@
    }
   ],
   "family": [
-   "moonwalker",
-   "galaxy-goddess"
+   "moonwalker"
   ]
  },
  {
@@ -903,8 +908,11 @@
   "group": "street",
   "kind": "Popstar",
   "color": "ffb52e",
-  "blurb": "Sky blue hair, a star on her top and a microphone that is always on.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "A blue and pink ponytail, a gold star on her top and a microphone that is always on.",
   "tiers": [
    0,
    1,
@@ -944,7 +952,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -962,7 +970,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -971,7 +979,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -989,7 +997,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -998,7 +1006,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -1023,10 +1031,7 @@
    "bubblegum-star",
    "new-year-diva",
    "lava-diva",
-   "party-queen",
-   "perfume-diva",
-   "drumline-diva",
-   "orbit-popstar"
+   "party-queen"
   ]
  },
  {
@@ -1035,8 +1040,11 @@
   "group": "street",
   "kind": "Anime Ninja",
   "color": "ff6b86",
-  "blurb": "Spiky white hair, a scarf over her mouth and armour on her arms.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Spiky silver hair, a red scarf and a sword on her back.",
   "tiers": [
    0,
    1,
@@ -1076,7 +1084,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -1094,7 +1102,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -1103,7 +1111,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -1121,7 +1129,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -1130,7 +1138,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -1153,8 +1161,7 @@
   ],
   "family": [
    "toxic-ninja",
-   "jungle-ninja",
-   "blizzard-ninja"
+   "jungle-ninja"
   ]
  },
  {
@@ -1162,9 +1169,12 @@
   "name": "Anime Moon Mage",
   "group": "street",
   "kind": "Anime Moon Mage",
-  "color": "ff9bd8",
-  "blurb": "Huge blonde pigtails, a bow and a long white staff.",
+  "color": "a5dfff",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Long blonde pigtails, a tall wizard hat and a staff with a gold star.",
   "tiers": [
    0,
    1,
@@ -1204,7 +1214,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -1222,7 +1232,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -1231,7 +1241,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -1249,7 +1259,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -1258,7 +1268,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -1282,10 +1292,7 @@
   "family": [
    "frost-queen",
    "moon-empress",
-   "countdown-queen",
-   "lantern-mage",
-   "runway-queen",
-   "aurora-mage"
+   "countdown-queen"
   ]
  },
  {
@@ -1293,9 +1300,12 @@
   "name": "Anime Sky Pirate",
   "group": "street",
   "kind": "Anime Sky Pirate",
-  "color": "a5dfff",
-  "blurb": "Teal hair, an eye patch, a red coat and a sword on her hip.",
+  "color": "8fe0b8",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Teal hair, a red coat and a flower on her pirate hat.",
   "tiers": [
    0,
    1,
@@ -1335,7 +1345,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -1353,7 +1363,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -1362,7 +1372,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -1380,7 +1390,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -1389,7 +1399,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -1413,9 +1423,7 @@
   "family": [
    "ocean-captain",
    "captain-thunder",
-   "surf-captain",
-   "parrot-captain",
-   "comet-captain"
+   "surf-captain"
   ]
  },
  {
@@ -1424,8 +1432,11 @@
   "group": "street",
   "kind": "Anime Sword Hero",
   "color": "6fd98a",
-  "blurb": "Flame orange hair, silver armour and a red cape.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Flame orange hair, silver armour, a red cape and a big sword.",
   "tiers": [
    0,
    1,
@@ -1465,7 +1476,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -1483,7 +1494,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -1492,7 +1503,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -1510,7 +1521,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -1519,7 +1530,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -1541,9 +1552,7 @@
    }
   ],
   "family": [
-   "royal-blade",
-   "dragon-blade",
-   "ice-empress"
+   "royal-blade"
   ]
  },
  {
@@ -1552,8 +1561,11 @@
   "group": "street",
   "kind": "Anime Cat Idol",
   "color": "7886ff",
-  "blurb": "Pink pigtails, cat ears, paws and a bell on her collar.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Pink pigtails, cat ears and a bell on her collar.",
   "tiers": [
    0,
    1,
@@ -1593,7 +1605,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -1611,7 +1623,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -1620,7 +1632,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -1638,7 +1650,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -1647,7 +1659,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -1670,9 +1682,7 @@
   ],
   "family": [
    "honey-idol",
-   "ice-princess",
-   "cyber-idol",
-   "carnival-queen"
+   "ice-princess"
   ]
  },
  {
@@ -1681,8 +1691,11 @@
   "group": "street",
   "kind": "Anime Mech Pilot",
   "color": "ffe066",
-  "blurb": "Violet hair, antennas and the red armour of her robot.",
   "mult": 1,
+  "city": "Hometown",
+  "city_slug": "hometown",
+  "city_mult": "1",
+  "blurb": "Violet hair, antennas and a suit that plugs into her robot.",
   "tiers": [
    0,
    1,
@@ -1722,7 +1735,7 @@
     "price": "$1,200",
     "barks": 1,
     "zones": "Front Row, Main Street, Mall Strip, Boardwalk",
-    "rank": "D"
+    "rank": ""
    },
    {
     "tier": "Very Rare",
@@ -1740,7 +1753,7 @@
     "price": "$36,000",
     "barks": 2,
     "zones": "Mall Strip, Boardwalk, Red Carpet, VIP Heights",
-    "rank": "C"
+    "rank": ""
    },
    {
     "tier": "Legendary",
@@ -1749,7 +1762,7 @@
     "price": "$240,000",
     "barks": 2,
     "zones": "Boardwalk, Red Carpet, VIP Heights",
-    "rank": "B"
+    "rank": ""
    },
    {
     "tier": "Mythical",
@@ -1767,7 +1780,7 @@
     "price": "$9 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "A"
+    "rank": ""
    },
    {
     "tier": "Emerald",
@@ -1776,7 +1789,7 @@
     "price": "$60 million",
     "barks": 3,
     "zones": "Red Carpet, VIP Heights",
-    "rank": "S"
+    "rank": ""
    },
    {
     "tier": "Secret",
@@ -1800,8 +1813,3946 @@
   "family": [
    "neon-racer",
    "mecha-barkzilla",
-   "neon-pilot",
-   "parade-pilot",
+   "neon-pilot"
+  ]
+ },
+ {
+  "slug": "kimono-dancer",
+  "name": "Kimono Dancer",
+  "group": "street",
+  "kind": "Kimono Dancer",
+  "color": "ffc2d4",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "A red kimono with cherry blossoms, a gold sash and a fan.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "sakura-dancer"
+  ]
+ },
+ {
+  "slug": "street-racer",
+  "name": "Street Racer",
+  "group": "street",
+  "kind": "Street Racer",
+  "color": "5ad1ff",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "Red racing leathers, goggles up and her helmet in her hand.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "night-drifter"
+  ]
+ },
+ {
+  "slug": "ramen-chef",
+  "name": "Ramen Chef",
+  "group": "street",
+  "kind": "Ramen Chef",
+  "color": "ffcf5a",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "Two buns, a white apron and a hot bowl with chopsticks ready.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "pro-gamer",
+  "name": "Pro Gamer",
+  "group": "street",
+  "kind": "Pro Gamer",
+  "color": "b79bff",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "Bright green hair, a headset with horns and a controller she never puts down.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "arcade-angel"
+  ]
+ },
+ {
+  "slug": "harajuku-pop",
+  "name": "Harajuku Pop",
+  "group": "street",
+  "kind": "Harajuku Pop",
+  "color": "ffe066",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "Candy pigtails, a giant yellow bow and stripes in every color.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "cyber-idol"
+  ]
+ },
+ {
+  "slug": "shrine-keeper",
+  "name": "Shrine Keeper",
+  "group": "street",
+  "kind": "Shrine Keeper",
+  "color": "9be3c0",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "A white top, wide red trousers and a golden bell staff.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "lantern-keeper"
+  ]
+ },
+ {
+  "slug": "city-dj",
+  "name": "City DJ",
+  "group": "street",
+  "kind": "City DJ",
+  "color": "ffd34d",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "Big pink curls, mirror shades and a record under her arm.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "taiko-drummer",
+  "name": "Taiko Drummer",
+  "group": "street",
+  "kind": "Taiko Drummer",
+  "color": "ff9d6b",
+  "mult": 4,
+  "city": "Neon Tokyo",
+  "city_slug": "neon-tokyo",
+  "city_mult": "4",
+  "blurb": "A blue festival coat, a tied headband and a drum you hear three streets away.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$800",
+    "price": "$24,000",
+    "barks": 2,
+    "zones": "Arcade Alley",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$4,800",
+    "price": "$144,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$32,000",
+    "price": "$960,000",
+    "barks": 2,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$200,000",
+    "price": "$6 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.2 million",
+    "price": "$36 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 3,
+    "zones": "Arcade Alley, Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$60 million",
+    "price": "$1.8 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$400 million",
+    "price": "$12 billion",
+    "barks": 4,
+    "zones": "Cherry Lane, Ramen Row, Neon Crossing, Dragon Gate, Sky Tower",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "dragon-drummer"
+  ]
+ },
+ {
+  "slug": "runway-model",
+  "name": "Runway Model",
+  "group": "street",
+  "kind": "Runway Model",
+  "color": "ff8fa8",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "A long cream coat, gold earrings and red soles.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "midnight-model"
+  ]
+ },
+ {
+  "slug": "pastry-chef",
+  "name": "Pastry Chef",
+  "group": "street",
+  "kind": "Pastry Chef",
+  "color": "a8ead2",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "A tall white hat, a pink apron and a plate of macarons.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "macaron-cutie"
+  ]
+ },
+ {
+  "slug": "street-painter",
+  "name": "Street Painter",
+  "group": "street",
+  "kind": "Street Painter",
+  "color": "ffd34d",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "A red beret, painted dungarees and a brush in her hand.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "cafe-muse"
+  ]
+ },
+ {
+  "slug": "ballet-star",
+  "name": "Ballet Star",
+  "group": "street",
+  "kind": "Ballet Star",
+  "color": "b9c6ff",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "A pink tutu, a silver tiara and ribbons on her shoes.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "perfume-maker",
+  "name": "Perfume Maker",
+  "group": "street",
+  "kind": "Perfume Maker",
+  "color": "ffe08a",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "All in purple, with a flower in her hair and a pink bottle of her own scent.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "perfume-diva"
+  ]
+ },
+ {
+  "slug": "mime",
+  "name": "Mime",
+  "group": "street",
+  "kind": "Mime",
+  "color": "ff8a80",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "Black and white stripes, red braces and not a single word.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "beret-rebel"
+  ]
+ },
+ {
+  "slug": "vintage-biker",
+  "name": "Vintage Biker",
+  "group": "street",
+  "kind": "Vintage Biker",
+  "color": "7fd8d0",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "A brown leather jacket, an old white helmet and a teal scarf.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "masquerade-lady",
+  "name": "Masquerade Lady",
+  "group": "street",
+  "kind": "Masquerade Lady",
+  "color": "ffb3c7",
+  "mult": 300,
+  "city": "Paris Runway",
+  "city_slug": "paris-runway",
+  "city_mult": "300",
+  "blurb": "A green ball gown, white gloves, a golden mask and a feather fan.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$60,000",
+    "price": "$1.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$360,000",
+    "price": "$10.8 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$2.4 million",
+    "price": "$72 million",
+    "barks": 2,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$15 million",
+    "price": "$450 million",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$90 million",
+    "price": "$2.7 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$600 million",
+    "price": "$18 billion",
+    "barks": 3,
+    "zones": "Cafe Corner, Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$4.5 billion",
+    "price": "$135 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$30 billion",
+    "price": "$900 billion",
+    "barks": 4,
+    "zones": "Macaron Lane, Perfume Street, Art Quarter, Fashion Avenue, Grand Runway",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "runway-queen"
+  ]
+ },
+ {
+  "slug": "samba-dancer",
+  "name": "Samba Dancer",
+  "group": "street",
+  "kind": "Samba Dancer",
+  "color": "8fe388",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "A crown of pink and gold feathers and a skirt that never stands still.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "carnival-queen"
+  ]
+ },
+ {
+  "slug": "football-striker",
+  "name": "Football Striker",
+  "group": "street",
+  "kind": "Football Striker",
+  "color": "7fd4ff",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "A yellow shirt, blue shorts and the ball at her side.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "beach-striker"
+  ]
+ },
+ {
+  "slug": "surfer",
+  "name": "Surfer",
+  "group": "street",
+  "kind": "Surfer",
+  "color": "ffc46b",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "A navy wetsuit, a pink flower in her hair and a board as tall as she is.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "capoeira-fighter",
+  "name": "Capoeira Fighter",
+  "group": "street",
+  "kind": "Capoeira Fighter",
+  "color": "ffb0a0",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "White trousers, a green and gold cord and her berimbau.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "fruit-seller",
+  "name": "Fruit Seller",
+  "group": "street",
+  "kind": "Fruit Seller",
+  "color": "ffe066",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "A basket of fresh fruit balanced on her head, all day long.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "mango-queen"
+  ]
+ },
+ {
+  "slug": "carnival-drummer",
+  "name": "Carnival Drummer",
+  "group": "street",
+  "kind": "Carnival Drummer",
+  "color": "ffa7d6",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "A purple parade uniform, a tall hat with a feather and a teal drum.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "drumline-diva"
+  ]
+ },
+ {
+  "slug": "parrot-trainer",
+  "name": "Parrot Trainer",
+  "group": "street",
+  "kind": "Parrot Trainer",
+  "color": "a5dfff",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "Khaki shorts, a big hat and a parrot on her shoulder.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "parrot-captain"
+  ]
+ },
+ {
+  "slug": "kite-flyer",
+  "name": "Kite Flyer",
+  "group": "street",
+  "kind": "Kite Flyer",
+  "color": "c9b2ff",
+  "mult": 40000,
+  "city": "Rio Carnival",
+  "city_slug": "rio-carnival",
+  "city_mult": "40,000",
+  "blurb": "A yellow cap, a blue shirt and a kite in four colors.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$8 million",
+    "price": "$240 million",
+    "barks": 2,
+    "zones": "Sunny Beach",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$48 million",
+    "price": "$1.44 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$320 million",
+    "price": "$9.6 billion",
+    "barks": 2,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$2 billion",
+    "price": "$60 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$12 billion",
+    "price": "$360 billion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$80 billion",
+    "price": "$2.4 trillion",
+    "barks": 3,
+    "zones": "Sunny Beach, Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$600 billion",
+    "price": "$18 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$4 trillion",
+    "price": "$120 trillion",
+    "barks": 4,
+    "zones": "Mango Market, Parrot Park, Drum Street, Carnival Parade, Golden Peak",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "parade-flyer"
+  ]
+ },
+ {
+  "slug": "figure-skater",
+  "name": "Figure Skater",
+  "group": "street",
+  "kind": "Figure Skater",
+  "color": "ffc2e0",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "A sky blue dress with silver stars, a tiara and real skates.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "ice-empress"
+  ]
+ },
+ {
+  "slug": "snowboarder",
+  "name": "Snowboarder",
+  "group": "street",
+  "kind": "Snowboarder",
+  "color": "8fe0ff",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "A pink snow jacket, a teal hat with goggles and a board behind her.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "snow-rider"
+  ]
+ },
+ {
+  "slug": "ice-fisher",
+  "name": "Ice Fisher",
+  "group": "street",
+  "kind": "Ice Fisher",
+  "color": "7fe0c8",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "An orange vest, warm ear flaps and a fishing rod with a catch.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "husky-racer",
+  "name": "Husky Racer",
+  "group": "street",
+  "kind": "Husky Racer",
+  "color": "9fc4ff",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "Silver hair, husky ears, a red coat with a paw print and a fluffy collar.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "blizzard-racer"
+  ]
+ },
+ {
+  "slug": "cocoa-barista",
+  "name": "Cocoa Barista",
+  "group": "street",
+  "kind": "Cocoa Barista",
+  "color": "ffc9a0",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "A red winter hat, a brown apron and a mug of hot cocoa for you.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "cocoa-cutie"
+  ]
+ },
+ {
+  "slug": "viking",
+  "name": "Viking",
+  "group": "street",
+  "kind": "Viking",
+  "color": "a7dcff",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "Long golden braids, a horned helmet, an axe and a round shield.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "aurora-witch",
+  "name": "Aurora Witch",
+  "group": "street",
+  "kind": "Aurora Witch",
+  "color": "c8a8ff",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "Hair in the colors of the northern lights and a ball that glows green.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "aurora-mage"
+  ]
+ },
+ {
+  "slug": "crystal-miner",
+  "name": "Crystal Miner",
+  "group": "street",
+  "kind": "Crystal Miner",
+  "color": "a0f0e0",
+  "mult": 6000000,
+  "city": "Aurora Ice",
+  "city_slug": "aurora-ice",
+  "city_mult": "6M",
+  "blurb": "A yellow helmet with a lamp, blue dungarees and a pickaxe.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$1.2 billion",
+    "price": "$36 billion",
+    "barks": 2,
+    "zones": "Snowball Square",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$7.2 billion",
+    "price": "$216 billion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$48 billion",
+    "price": "$1.44 trillion",
+    "barks": 2,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 3,
+    "zones": "Snowball Square, Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$90 trillion",
+    "price": "$2.7Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$600 trillion",
+    "price": "$18Qa",
+    "barks": 4,
+    "zones": "Cocoa Lane, Frozen Lake, Crystal Cave, Aurora Road, Ice Palace",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "crystal-queen"
+  ]
+ },
+ {
+  "slug": "space-cadet",
+  "name": "Space Cadet",
+  "group": "street",
+  "kind": "Space Cadet",
+  "color": "ffd98a",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "A blue and white uniform, gold trim and a cap with a star.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "galaxy-captain"
+  ]
+ },
+ {
+  "slug": "alien-popstar",
+  "name": "Alien Popstar",
+  "group": "street",
+  "kind": "Alien Popstar",
+  "color": "ffb0e6",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "Green skin, two antennas and pink space buns. Number one on every planet.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "orbit-popstar"
+  ]
+ },
+ {
+  "slug": "robot-mechanic",
+  "name": "Robot Mechanic",
+  "group": "street",
+  "kind": "Robot Mechanic",
+  "color": "8fd8ff",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "Orange work trousers, a big wrench and one robot arm of her own.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "moon-farmer",
+  "name": "Moon Farmer",
+  "group": "street",
+  "kind": "Moon Farmer",
+  "color": "b8a8ff",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "A straw hat, blue dungarees and a basket of moon fruit.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "crater-farmer"
+  ]
+ },
+ {
+  "slug": "comet-surfer",
+  "name": "Comet Surfer",
+  "group": "street",
+  "kind": "Comet Surfer",
+  "color": "6fc8ff",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "Hair like a flame, orange boots and a golden board with a tail of fire.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "comet-captain"
+  ]
+ },
+ {
+  "slug": "star-pilot",
+  "name": "Star Pilot",
+  "group": "street",
+  "kind": "Star Pilot",
+  "color": "ffd27a",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "A leather jacket, a green flight helmet and a red scarf.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": []
+ },
+ {
+  "slug": "galaxy-dj",
+  "name": "Galaxy DJ",
+  "group": "street",
+  "kind": "Galaxy DJ",
+  "color": "8ff0e8",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "Curls of pink and purple, pink shades and a record that glows.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": [
+   "eclipse-dj"
+  ]
+ },
+ {
+  "slug": "android",
+  "name": "Android",
+  "group": "street",
+  "kind": "Android",
+  "color": "c4b0ff",
+  "mult": 1500000000,
+  "city": "Moon Station",
+  "city_slug": "moon-station",
+  "city_mult": "1.5B",
+  "blurb": "Silver hair, a glowing blue core and parts that never get tired.",
+  "tiers": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "rows": [
+   {
+    "tier": "Very Rare",
+    "color": "3ce1e1",
+    "income": "$300 billion",
+    "price": "$9 trillion",
+    "barks": 2,
+    "zones": "Landing Pad",
+    "rank": ""
+   },
+   {
+    "tier": "Epic",
+    "color": "b45fff",
+    "income": "$1.8 trillion",
+    "price": "$54 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall",
+    "rank": ""
+   },
+   {
+    "tier": "Legendary",
+    "color": "ffb92d",
+    "income": "$12 trillion",
+    "price": "$360 trillion",
+    "barks": 2,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club",
+    "rank": ""
+   },
+   {
+    "tier": "Mythical",
+    "color": "ff5fc8",
+    "income": "$75 trillion",
+    "price": "$2.25Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Ruby",
+    "color": "eb2346",
+    "income": "$450 trillion",
+    "price": "$13.5Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Emerald",
+    "color": "14c86e",
+    "income": "$3Qa",
+    "price": "$90Qa",
+    "barks": 3,
+    "zones": "Landing Pad, Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Secret",
+    "color": "2d2d3c",
+    "income": "$22.5Qa",
+    "price": "$675Qa",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   },
+   {
+    "tier": "Godly",
+    "color": "fff5be",
+    "income": "$150Qa",
+    "price": "$4.5Qi",
+    "barks": 4,
+    "zones": "Crater Mall, Robot Row, Comet Club, Eclipse Point, Star Throne",
+    "rank": ""
+   }
+  ],
+  "family": [
    "robo-racer"
   ]
  },
@@ -1931,11 +5882,9 @@
   "family": [
    "anime-moon-mage",
    "moon-empress",
-   "countdown-queen",
-   "lantern-mage",
-   "runway-queen",
-   "aurora-mage"
-  ]
+   "countdown-queen"
+  ],
+  "dark": "285abe"
  },
  {
   "slug": "bubblegum-star",
@@ -2064,11 +6013,9 @@
    "popstar",
    "new-year-diva",
    "lava-diva",
-   "party-queen",
-   "perfume-diva",
-   "drumline-diva",
-   "orbit-popstar"
-  ]
+   "party-queen"
+  ],
+  "dark": "e1288c"
  },
  {
   "slug": "toxic-ninja",
@@ -2195,9 +6142,9 @@
   ],
   "family": [
    "anime-ninja",
-   "jungle-ninja",
-   "blizzard-ninja"
-  ]
+   "jungle-ninja"
+  ],
+  "dark": "232d28"
  },
  {
   "slug": "sunset-cowgirl",
@@ -2324,10 +6271,9 @@
   ],
   "family": [
    "cowgirl",
-   "rodeo-rampage",
-   "mango-cowgirl",
-   "crater-cowgirl"
-  ]
+   "rodeo-rampage"
+  ],
+  "dark": "be325a"
  },
  {
   "slug": "neon-racer",
@@ -2455,10 +6401,9 @@
   "family": [
    "anime-mech-pilot",
    "mecha-barkzilla",
-   "neon-pilot",
-   "parade-pilot",
-   "robo-racer"
-  ]
+   "neon-pilot"
+  ],
+  "dark": "28195a"
  },
  {
   "slug": "shadow-goth",
@@ -2585,11 +6530,9 @@
   ],
   "family": [
    "goth",
-   "queen-cobra",
-   "beret-rebel",
-   "crystal-goth",
-   "eclipse-goth"
-  ]
+   "queen-cobra"
+  ],
+  "dark": "14101e"
  },
  {
   "slug": "honey-idol",
@@ -2716,10 +6659,9 @@
   ],
   "family": [
    "anime-cat-idol",
-   "ice-princess",
-   "cyber-idol",
-   "carnival-queen"
-  ]
+   "ice-princess"
+  ],
+  "dark": "96550f"
  },
  {
   "slug": "ocean-captain",
@@ -2847,10 +6789,9 @@
   "family": [
    "anime-sky-pirate",
    "captain-thunder",
-   "surf-captain",
-   "parrot-captain",
-   "comet-captain"
-  ]
+   "surf-captain"
+  ],
+  "dark": "0a466e"
  },
  {
   "slug": "cherry-champ",
@@ -2976,11 +6917,9 @@
    }
   ],
   "family": [
-   "sporty",
-   "sakura-skater",
-   "beach-striker",
-   "snow-rider"
-  ]
+   "sporty"
+  ],
+  "dark": "960a28"
  },
  {
   "slug": "moonwalker",
@@ -3106,9 +7045,9 @@
    }
   ],
   "family": [
-   "astronaut",
-   "galaxy-goddess"
-  ]
+   "astronaut"
+  ],
+  "dark": "464b64"
  },
  {
   "slug": "retro-pop",
@@ -3234,10 +7173,9 @@
    }
   ],
   "family": [
-   "y2k",
-   "arcade-angel",
-   "macaron-cutie"
-  ]
+   "y2k"
+  ],
+  "dark": "6e28c8"
  },
  {
   "slug": "royal-blade",
@@ -3363,10 +7301,9 @@
    }
   ],
   "family": [
-   "anime-sword-hero",
-   "dragon-blade",
-   "ice-empress"
-  ]
+   "anime-sword-hero"
+  ],
+  "dark": "3c146e"
  },
  {
   "slug": "new-year-diva",
@@ -3495,11 +7432,9 @@
    "popstar",
    "bubblegum-star",
    "lava-diva",
-   "party-queen",
-   "perfume-diva",
-   "drumline-diva",
-   "orbit-popstar"
-  ]
+   "party-queen"
+  ],
+  "dark": "281e5a"
  },
  {
   "slug": "queen-cobra",
@@ -3586,11 +7521,9 @@
   ],
   "family": [
    "goth",
-   "shadow-goth",
-   "beret-rebel",
-   "crystal-goth",
-   "eclipse-goth"
-  ]
+   "shadow-goth"
+  ],
+  "dark": "0f462d"
  },
  {
   "slug": "captain-thunder",
@@ -3678,10 +7611,9 @@
   "family": [
    "anime-sky-pirate",
    "ocean-captain",
-   "surf-captain",
-   "parrot-captain",
-   "comet-captain"
-  ]
+   "surf-captain"
+  ],
+  "dark": "1e236e"
  },
  {
   "slug": "lava-diva",
@@ -3770,11 +7702,9 @@
    "popstar",
    "bubblegum-star",
    "new-year-diva",
-   "party-queen",
-   "perfume-diva",
-   "drumline-diva",
-   "orbit-popstar"
-  ]
+   "party-queen"
+  ],
+  "dark": "6e0f05"
  },
  {
   "slug": "mecha-barkzilla",
@@ -3862,10 +7792,9 @@
   "family": [
    "anime-mech-pilot",
    "neon-racer",
-   "neon-pilot",
-   "parade-pilot",
-   "robo-racer"
-  ]
+   "neon-pilot"
+  ],
+  "dark": "2d3241"
  },
  {
   "slug": "moon-empress",
@@ -3953,11 +7882,9 @@
   "family": [
    "anime-moon-mage",
    "frost-queen",
-   "countdown-queen",
-   "lantern-mage",
-   "runway-queen",
-   "aurora-mage"
-  ]
+   "countdown-queen"
+  ],
+  "dark": "3c1e78"
  },
  {
   "slug": "rodeo-rampage",
@@ -4044,10 +7971,9 @@
   ],
   "family": [
    "cowgirl",
-   "sunset-cowgirl",
-   "mango-cowgirl",
-   "crater-cowgirl"
-  ]
+   "sunset-cowgirl"
+  ],
+  "dark": "692d14"
  },
  {
   "slug": "countdown-queen",
@@ -4135,11 +8061,9 @@
   "family": [
    "anime-moon-mage",
    "frost-queen",
-   "moon-empress",
-   "lantern-mage",
-   "runway-queen",
-   "aurora-mage"
-  ]
+   "moon-empress"
+  ],
+  "dark": "78550a"
  },
  {
   "slug": "ice-princess",
@@ -4176,10 +8100,9 @@
   ],
   "family": [
    "anime-cat-idol",
-   "honey-idol",
-   "cyber-idol",
-   "carnival-queen"
-  ]
+   "honey-idol"
+  ],
+  "dark": "3278c8"
  },
  {
   "slug": "candy-cutie",
@@ -4215,10 +8138,9 @@
    }
   ],
   "family": [
-   "preppy",
-   "cafe-muse",
-   "cocoa-cutie"
-  ]
+   "preppy"
+  ],
+  "dark": "e64696"
  },
  {
   "slug": "jungle-ninja",
@@ -4255,9 +8177,9 @@
   ],
   "family": [
    "anime-ninja",
-   "toxic-ninja",
-   "blizzard-ninja"
-  ]
+   "toxic-ninja"
+  ],
+  "dark": "194b23"
  },
  {
   "slug": "neon-pilot",
@@ -4295,10 +8217,9 @@
   "family": [
    "anime-mech-pilot",
    "neon-racer",
-   "mecha-barkzilla",
-   "parade-pilot",
-   "robo-racer"
-  ]
+   "mecha-barkzilla"
+  ],
+  "dark": "3c0a64"
  },
  {
   "slug": "surf-captain",
@@ -4336,10 +8257,9 @@
   "family": [
    "anime-sky-pirate",
    "ocean-captain",
-   "captain-thunder",
-   "parrot-captain",
-   "comet-captain"
-  ]
+   "captain-thunder"
+  ],
+  "dark": "006e96"
  },
  {
   "slug": "party-queen",
@@ -4378,26 +8298,25 @@
    "popstar",
    "bubblegum-star",
    "new-year-diva",
-   "lava-diva",
-   "perfume-diva",
-   "drumline-diva",
-   "orbit-popstar"
-  ]
+   "lava-diva"
+  ],
+  "dark": "501982"
  },
  {
-  "slug": "sakura-skater",
-  "name": "Sakura Skater",
+  "slug": "sakura-dancer",
+  "name": "Sakura Dancer",
   "group": "star",
-  "kind": "Sporty",
+  "kind": "Kimono Dancer",
   "color": "ecafc9",
   "glow": "ffcde1",
+  "dark": "96285a",
   "mult": 40,
   "city": "Neon Tokyo",
   "city_slug": "neon-tokyo",
   "city_mult": "4",
   "zone": "Arcade Alley",
-  "loud": "16,000",
-  "blurb": "The star of Arcade Alley in Neon Tokyo. She wears the Sporty outfit in colors nobody else has.",
+  "loud": "24,000",
+  "blurb": "The star of Arcade Alley in Neon Tokyo. She wears the Kimono Dancer outfit in colors nobody else has.",
   "tiers": [
    3,
    4,
@@ -4463,26 +8382,24 @@
    }
   ],
   "family": [
-   "sporty",
-   "cherry-champ",
-   "beach-striker",
-   "snow-rider"
+   "kimono-dancer"
   ]
  },
  {
   "slug": "arcade-angel",
   "name": "Arcade Angel",
   "group": "star",
-  "kind": "Y2K",
+  "kind": "Pro Gamer",
   "color": "6ad7da",
   "glow": "78fff0",
+  "dark": "281e78",
   "mult": 40,
   "city": "Neon Tokyo",
   "city_slug": "neon-tokyo",
   "city_mult": "4",
   "zone": "Cherry Lane",
-  "loud": "27,200",
-  "blurb": "The star of Cherry Lane in Neon Tokyo. She wears the Y2K outfit in colors nobody else has.",
+  "loud": "40,800",
+  "blurb": "The star of Cherry Lane in Neon Tokyo. She wears the Pro Gamer outfit in colors nobody else has.",
   "tiers": [
    4,
    5,
@@ -4558,25 +8475,24 @@
    }
   ],
   "family": [
-   "y2k",
-   "retro-pop",
-   "macaron-cutie"
+   "pro-gamer"
   ]
  },
  {
   "slug": "night-drifter",
   "name": "Night Drifter",
   "group": "star",
-  "kind": "Streetwear",
+  "kind": "Street Racer",
   "color": "d54d8b",
   "glow": "ff5aa0",
+  "dark": "14142d",
   "mult": 40,
   "city": "Neon Tokyo",
   "city_slug": "neon-tokyo",
   "city_mult": "4",
   "zone": "Ramen Row",
-  "loud": "43,200",
-  "blurb": "The star of Ramen Row in Neon Tokyo. She wears the Streetwear outfit in colors nobody else has.",
+  "loud": "64,800",
+  "blurb": "The star of Ramen Row in Neon Tokyo. She wears the Street Racer outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -4642,24 +8558,24 @@
    }
   ],
   "family": [
-   "streetwear",
-   "midnight-model"
+   "street-racer"
   ]
  },
  {
-  "slug": "lantern-mage",
-  "name": "Lantern Mage",
+  "slug": "lantern-keeper",
+  "name": "Lantern Keeper",
   "group": "star",
-  "kind": "Anime Moon Mage",
+  "kind": "Shrine Keeper",
   "color": "e9ac5f",
   "glow": "ffcd6e",
+  "dark": "821419",
   "mult": 40,
   "city": "Neon Tokyo",
   "city_slug": "neon-tokyo",
   "city_mult": "4",
   "zone": "Neon Crossing",
-  "loud": "67,200",
-  "blurb": "The star of Neon Crossing in Neon Tokyo. She wears the Anime Moon Mage outfit in colors nobody else has.",
+  "loud": "100,800",
+  "blurb": "The star of Neon Crossing in Neon Tokyo. She wears the Shrine Keeper outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -4725,28 +8641,24 @@
    }
   ],
   "family": [
-   "anime-moon-mage",
-   "frost-queen",
-   "moon-empress",
-   "countdown-queen",
-   "runway-queen",
-   "aurora-mage"
+   "shrine-keeper"
   ]
  },
  {
   "slug": "cyber-idol",
   "name": "Cyber Idol",
   "group": "star",
-  "kind": "Anime Cat Idol",
+  "kind": "Harajuku Pop",
   "color": "7cb7e5",
   "glow": "8cdcff",
+  "dark": "320f6e",
   "mult": 40,
   "city": "Neon Tokyo",
   "city_slug": "neon-tokyo",
   "city_mult": "4",
   "zone": "Dragon Gate",
-  "loud": "96,000",
-  "blurb": "The star of Dragon Gate in Neon Tokyo. She wears the Anime Cat Idol outfit in colors nobody else has.",
+  "loud": "144,000",
+  "blurb": "The star of Dragon Gate in Neon Tokyo. She wears the Harajuku Pop outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -4802,26 +8714,24 @@
    }
   ],
   "family": [
-   "anime-cat-idol",
-   "honey-idol",
-   "ice-princess",
-   "carnival-queen"
+   "harajuku-pop"
   ]
  },
  {
-  "slug": "dragon-blade",
-  "name": "Dragon Blade",
+  "slug": "dragon-drummer",
+  "name": "Dragon Drummer",
   "group": "star",
-  "kind": "Anime Sword Hero",
+  "kind": "Taiko Drummer",
   "color": "d3c355",
   "glow": "ffdc5a",
+  "dark": "0a503c",
   "mult": 40,
   "city": "Neon Tokyo",
   "city_slug": "neon-tokyo",
   "city_mult": "4",
   "zone": "Sky Tower",
-  "loud": "136,000",
-  "blurb": "The star of Sky Tower in Neon Tokyo. She wears the Anime Sword Hero outfit in colors nobody else has.",
+  "loud": "204,000",
+  "blurb": "The star of Sky Tower in Neon Tokyo. She wears the Taiko Drummer outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -4877,25 +8787,24 @@
    }
   ],
   "family": [
-   "anime-sword-hero",
-   "royal-blade",
-   "ice-empress"
+   "taiko-drummer"
   ]
  },
  {
   "slug": "cafe-muse",
   "name": "Cafe Muse",
   "group": "star",
-  "kind": "Preppy",
+  "kind": "Street Painter",
   "color": "e2cbae",
   "glow": "ffebcd",
+  "dark": "5f3723",
   "mult": 3000,
   "city": "Paris Runway",
   "city_slug": "paris-runway",
   "city_mult": "300",
   "zone": "Cafe Corner",
-  "loud": "150,000",
-  "blurb": "The star of Cafe Corner in Paris Runway. She wears the Preppy outfit in colors nobody else has.",
+  "loud": "160,000",
+  "blurb": "The star of Cafe Corner in Paris Runway. She wears the Street Painter outfit in colors nobody else has.",
   "tiers": [
    3,
    4,
@@ -4961,25 +8870,24 @@
    }
   ],
   "family": [
-   "preppy",
-   "candy-cutie",
-   "cocoa-cutie"
+   "street-painter"
   ]
  },
  {
   "slug": "macaron-cutie",
   "name": "Macaron Cutie",
   "group": "star",
-  "kind": "Y2K",
+  "kind": "Pastry Chef",
   "color": "cee5d5",
   "glow": "c8ffe1",
+  "dark": "eb6ea0",
   "mult": 3000,
   "city": "Paris Runway",
   "city_slug": "paris-runway",
   "city_mult": "300",
   "zone": "Macaron Lane",
-  "loud": "255,000",
-  "blurb": "The star of Macaron Lane in Paris Runway. She wears the Y2K outfit in colors nobody else has.",
+  "loud": "272,000",
+  "blurb": "The star of Macaron Lane in Paris Runway. She wears the Pastry Chef outfit in colors nobody else has.",
   "tiers": [
    4,
    5,
@@ -5055,25 +8963,24 @@
    }
   ],
   "family": [
-   "y2k",
-   "retro-pop",
-   "arcade-angel"
+   "pastry-chef"
   ]
  },
  {
   "slug": "perfume-diva",
   "name": "Perfume Diva",
   "group": "star",
-  "kind": "Popstar",
+  "kind": "Perfume Maker",
   "color": "e5b3e0",
   "glow": "ffd2f5",
+  "dark": "6e2882",
   "mult": 3000,
   "city": "Paris Runway",
   "city_slug": "paris-runway",
   "city_mult": "300",
   "zone": "Perfume Street",
-  "loud": "405,000",
-  "blurb": "The star of Perfume Street in Paris Runway. She wears the Popstar outfit in colors nobody else has.",
+  "loud": "432,000",
+  "blurb": "The star of Perfume Street in Paris Runway. She wears the Perfume Maker outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -5139,29 +9046,24 @@
    }
   ],
   "family": [
-   "popstar",
-   "bubblegum-star",
-   "new-year-diva",
-   "lava-diva",
-   "party-queen",
-   "drumline-diva",
-   "orbit-popstar"
+   "perfume-maker"
   ]
  },
  {
   "slug": "beret-rebel",
   "name": "Beret Rebel",
   "group": "star",
-  "kind": "Goth",
+  "kind": "Mime",
   "color": "c9363f",
   "glow": "f03c46",
+  "dark": "19191e",
   "mult": 3000,
   "city": "Paris Runway",
   "city_slug": "paris-runway",
   "city_mult": "300",
   "zone": "Art Quarter",
-  "loud": "630,000",
-  "blurb": "The star of Art Quarter in Paris Runway. She wears the Goth outfit in colors nobody else has.",
+  "loud": "672,000",
+  "blurb": "The star of Art Quarter in Paris Runway. She wears the Mime outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -5227,27 +9129,24 @@
    }
   ],
   "family": [
-   "goth",
-   "shadow-goth",
-   "queen-cobra",
-   "crystal-goth",
-   "eclipse-goth"
+   "mime"
   ]
  },
  {
   "slug": "midnight-model",
   "name": "Midnight Model",
   "group": "star",
-  "kind": "Streetwear",
+  "kind": "Runway Model",
   "color": "c4bdde",
   "glow": "ebe1ff",
+  "dark": "141946",
   "mult": 3000,
   "city": "Paris Runway",
   "city_slug": "paris-runway",
   "city_mult": "300",
   "zone": "Fashion Avenue",
-  "loud": "900,000",
-  "blurb": "The star of Fashion Avenue in Paris Runway. She wears the Streetwear outfit in colors nobody else has.",
+  "loud": "960,000",
+  "blurb": "The star of Fashion Avenue in Paris Runway. She wears the Runway Model outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -5303,24 +9202,24 @@
    }
   ],
   "family": [
-   "streetwear",
-   "night-drifter"
+   "runway-model"
   ]
  },
  {
   "slug": "runway-queen",
   "name": "Runway Queen",
   "group": "star",
-  "kind": "Anime Moon Mage",
+  "kind": "Masquerade Lady",
   "color": "e9dcb4",
   "glow": "fff8d7",
+  "dark": "825a14",
   "mult": 3000,
   "city": "Paris Runway",
   "city_slug": "paris-runway",
   "city_mult": "300",
   "zone": "Grand Runway",
-  "loud": "1.27 million",
-  "blurb": "The star of Grand Runway in Paris Runway. She wears the Anime Moon Mage outfit in colors nobody else has.",
+  "loud": "1.36 million",
+  "blurb": "The star of Grand Runway in Paris Runway. She wears the Masquerade Lady outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -5376,28 +9275,24 @@
    }
   ],
   "family": [
-   "anime-moon-mage",
-   "frost-queen",
-   "moon-empress",
-   "countdown-queen",
-   "lantern-mage",
-   "aurora-mage"
+   "masquerade-lady"
   ]
  },
  {
   "slug": "beach-striker",
   "name": "Beach Striker",
   "group": "star",
-  "kind": "Sporty",
+  "kind": "Football Striker",
   "color": "d3d655",
   "glow": "ffeb5a",
+  "dark": "0a783c",
   "mult": 400000,
   "city": "Rio Carnival",
   "city_slug": "rio-carnival",
   "city_mult": "40,000",
   "zone": "Sunny Beach",
   "loud": "1.4 million",
-  "blurb": "The star of Sunny Beach in Rio Carnival. She wears the Sporty outfit in colors nobody else has.",
+  "blurb": "The star of Sunny Beach in Rio Carnival. She wears the Football Striker outfit in colors nobody else has.",
   "tiers": [
    3,
    4,
@@ -5463,26 +9358,24 @@
    }
   ],
   "family": [
-   "sporty",
-   "cherry-champ",
-   "sakura-skater",
-   "snow-rider"
+   "football-striker"
   ]
  },
  {
-  "slug": "mango-cowgirl",
-  "name": "Mango Cowgirl",
+  "slug": "mango-queen",
+  "name": "Mango Queen",
   "group": "star",
-  "kind": "Cowgirl",
+  "kind": "Fruit Seller",
   "color": "f5c766",
   "glow": "ffe178",
+  "dark": "c85014",
   "mult": 400000,
   "city": "Rio Carnival",
   "city_slug": "rio-carnival",
   "city_mult": "40,000",
   "zone": "Mango Market",
   "loud": "2.38 million",
-  "blurb": "The star of Mango Market in Rio Carnival. She wears the Cowgirl outfit in colors nobody else has.",
+  "blurb": "The star of Mango Market in Rio Carnival. She wears the Fruit Seller outfit in colors nobody else has.",
   "tiers": [
    4,
    5,
@@ -5558,26 +9451,24 @@
    }
   ],
   "family": [
-   "cowgirl",
-   "sunset-cowgirl",
-   "rodeo-rampage",
-   "crater-cowgirl"
+   "fruit-seller"
   ]
  },
  {
   "slug": "parrot-captain",
   "name": "Parrot Captain",
   "group": "star",
-  "kind": "Anime Sky Pirate",
+  "kind": "Parrot Trainer",
   "color": "d46a5d",
   "glow": "ff6e46",
+  "dark": "0f5ac8",
   "mult": 400000,
   "city": "Rio Carnival",
   "city_slug": "rio-carnival",
   "city_mult": "40,000",
   "zone": "Parrot Park",
   "loud": "3.78 million",
-  "blurb": "The star of Parrot Park in Rio Carnival. She wears the Anime Sky Pirate outfit in colors nobody else has.",
+  "blurb": "The star of Parrot Park in Rio Carnival. She wears the Parrot Trainer outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -5643,27 +9534,24 @@
    }
   ],
   "family": [
-   "anime-sky-pirate",
-   "ocean-captain",
-   "captain-thunder",
-   "surf-captain",
-   "comet-captain"
+   "parrot-trainer"
   ]
  },
  {
   "slug": "drumline-diva",
   "name": "Drumline Diva",
   "group": "star",
-  "kind": "Popstar",
+  "kind": "Carnival Drummer",
   "color": "7dd5b0",
   "glow": "78ffbe",
+  "dark": "96146e",
   "mult": 400000,
   "city": "Rio Carnival",
   "city_slug": "rio-carnival",
   "city_mult": "40,000",
   "zone": "Drum Street",
   "loud": "5.88 million",
-  "blurb": "The star of Drum Street in Rio Carnival. She wears the Popstar outfit in colors nobody else has.",
+  "blurb": "The star of Drum Street in Rio Carnival. She wears the Carnival Drummer outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -5729,29 +9617,24 @@
    }
   ],
   "family": [
-   "popstar",
-   "bubblegum-star",
-   "new-year-diva",
-   "lava-diva",
-   "party-queen",
-   "perfume-diva",
-   "orbit-popstar"
+   "carnival-drummer"
   ]
  },
  {
-  "slug": "parade-pilot",
-  "name": "Parade Pilot",
+  "slug": "parade-flyer",
+  "name": "Parade Flyer",
   "group": "star",
-  "kind": "Anime Mech Pilot",
+  "kind": "Kite Flyer",
   "color": "e0a84a",
   "glow": "ffc83c",
+  "dark": "50148c",
   "mult": 400000,
   "city": "Rio Carnival",
   "city_slug": "rio-carnival",
   "city_mult": "40,000",
   "zone": "Carnival Parade",
   "loud": "8.4 million",
-  "blurb": "The star of Carnival Parade in Rio Carnival. She wears the Anime Mech Pilot outfit in colors nobody else has.",
+  "blurb": "The star of Carnival Parade in Rio Carnival. She wears the Kite Flyer outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -5807,27 +9690,24 @@
    }
   ],
   "family": [
-   "anime-mech-pilot",
-   "neon-racer",
-   "mecha-barkzilla",
-   "neon-pilot",
-   "robo-racer"
+   "kite-flyer"
   ]
  },
  {
   "slug": "carnival-queen",
   "name": "Carnival Queen",
   "group": "star",
-  "kind": "Anime Cat Idol",
+  "kind": "Samba Dancer",
   "color": "f3c875",
   "glow": "fff082",
+  "dark": "be143c",
   "mult": 400000,
   "city": "Rio Carnival",
   "city_slug": "rio-carnival",
   "city_mult": "40,000",
   "zone": "Golden Peak",
   "loud": "11.9 million",
-  "blurb": "The star of Golden Peak in Rio Carnival. She wears the Anime Cat Idol outfit in colors nobody else has.",
+  "blurb": "The star of Golden Peak in Rio Carnival. She wears the Samba Dancer outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -5883,26 +9763,24 @@
    }
   ],
   "family": [
-   "anime-cat-idol",
-   "honey-idol",
-   "ice-princess",
-   "cyber-idol"
+   "samba-dancer"
   ]
  },
  {
   "slug": "snow-rider",
   "name": "Snow Rider",
   "group": "star",
-  "kind": "Sporty",
+  "kind": "Snowboarder",
   "color": "d8e1f5",
   "glow": "ffffff",
+  "dark": "285ac8",
   "mult": 60000000,
   "city": "Aurora Ice",
   "city_slug": "aurora-ice",
   "city_mult": "6M",
   "zone": "Snowball Square",
   "loud": "13 million",
-  "blurb": "The star of Snowball Square in Aurora Ice. She wears the Sporty outfit in colors nobody else has.",
+  "blurb": "The star of Snowball Square in Aurora Ice. She wears the Snowboarder outfit in colors nobody else has.",
   "tiers": [
    3,
    4,
@@ -5968,26 +9846,24 @@
    }
   ],
   "family": [
-   "sporty",
-   "cherry-champ",
-   "sakura-skater",
-   "beach-striker"
+   "snowboarder"
   ]
  },
  {
   "slug": "cocoa-cutie",
   "name": "Cocoa Cutie",
   "group": "star",
-  "kind": "Preppy",
+  "kind": "Cocoa Barista",
   "color": "e2c2c4",
   "glow": "ffe1e6",
+  "dark": "5f3228",
   "mult": 60000000,
   "city": "Aurora Ice",
   "city_slug": "aurora-ice",
   "city_mult": "6M",
   "zone": "Cocoa Lane",
   "loud": "22.1 million",
-  "blurb": "The star of Cocoa Lane in Aurora Ice. She wears the Preppy outfit in colors nobody else has.",
+  "blurb": "The star of Cocoa Lane in Aurora Ice. She wears the Cocoa Barista outfit in colors nobody else has.",
   "tiers": [
    4,
    5,
@@ -6063,25 +9939,24 @@
    }
   ],
   "family": [
-   "preppy",
-   "candy-cutie",
-   "cafe-muse"
+   "cocoa-barista"
   ]
  },
  {
-  "slug": "blizzard-ninja",
-  "name": "Blizzard Ninja",
+  "slug": "blizzard-racer",
+  "name": "Blizzard Racer",
   "group": "star",
-  "kind": "Anime Ninja",
+  "kind": "Husky Racer",
   "color": "a1d4e5",
   "glow": "bef5ff",
+  "dark": "1e3c6e",
   "mult": 60000000,
   "city": "Aurora Ice",
   "city_slug": "aurora-ice",
   "city_mult": "6M",
   "zone": "Frozen Lake",
   "loud": "35.1 million",
-  "blurb": "The star of Frozen Lake in Aurora Ice. She wears the Anime Ninja outfit in colors nobody else has.",
+  "blurb": "The star of Frozen Lake in Aurora Ice. She wears the Husky Racer outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -6147,25 +10022,24 @@
    }
   ],
   "family": [
-   "anime-ninja",
-   "toxic-ninja",
-   "jungle-ninja"
+   "husky-racer"
   ]
  },
  {
-  "slug": "crystal-goth",
-  "name": "Crystal Goth",
+  "slug": "crystal-queen",
+  "name": "Crystal Queen",
   "group": "star",
-  "kind": "Goth",
+  "kind": "Crystal Miner",
   "color": "94b8e1",
   "glow": "aadcff",
+  "dark": "2d145a",
   "mult": 60000000,
   "city": "Aurora Ice",
   "city_slug": "aurora-ice",
   "city_mult": "6M",
   "zone": "Crystal Cave",
   "loud": "54.6 million",
-  "blurb": "The star of Crystal Cave in Aurora Ice. She wears the Goth outfit in colors nobody else has.",
+  "blurb": "The star of Crystal Cave in Aurora Ice. She wears the Crystal Miner outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -6231,27 +10105,24 @@
    }
   ],
   "family": [
-   "goth",
-   "shadow-goth",
-   "queen-cobra",
-   "beret-rebel",
-   "eclipse-goth"
+   "crystal-miner"
   ]
  },
  {
   "slug": "aurora-mage",
   "name": "Aurora Mage",
   "group": "star",
-  "kind": "Anime Moon Mage",
+  "kind": "Aurora Witch",
   "color": "96e5b8",
   "glow": "b4ffc8",
+  "dark": "0f6e6e",
   "mult": 60000000,
   "city": "Aurora Ice",
   "city_slug": "aurora-ice",
   "city_mult": "6M",
   "zone": "Aurora Road",
   "loud": "78 million",
-  "blurb": "The star of Aurora Road in Aurora Ice. She wears the Anime Moon Mage outfit in colors nobody else has.",
+  "blurb": "The star of Aurora Road in Aurora Ice. She wears the Aurora Witch outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -6307,28 +10178,24 @@
    }
   ],
   "family": [
-   "anime-moon-mage",
-   "frost-queen",
-   "moon-empress",
-   "countdown-queen",
-   "lantern-mage",
-   "runway-queen"
+   "aurora-witch"
   ]
  },
  {
   "slug": "ice-empress",
   "name": "Ice Empress",
   "group": "star",
-  "kind": "Anime Sword Hero",
+  "kind": "Figure Skater",
   "color": "d4e6f7",
   "glow": "f5fcff",
+  "dark": "3c82d2",
   "mult": 60000000,
   "city": "Aurora Ice",
   "city_slug": "aurora-ice",
   "city_mult": "6M",
   "zone": "Ice Palace",
   "loud": "110.5 million",
-  "blurb": "The star of Ice Palace in Aurora Ice. She wears the Anime Sword Hero outfit in colors nobody else has.",
+  "blurb": "The star of Ice Palace in Aurora Ice. She wears the Figure Skater outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -6384,25 +10251,24 @@
    }
   ],
   "family": [
-   "anime-sword-hero",
-   "royal-blade",
-   "dragon-blade"
+   "figure-skater"
   ]
  },
  {
-  "slug": "crater-cowgirl",
-  "name": "Crater Cowgirl",
+  "slug": "crater-farmer",
+  "name": "Crater Farmer",
   "group": "star",
-  "kind": "Cowgirl",
+  "kind": "Moon Farmer",
   "color": "e0b280",
   "glow": "ffc882",
+  "dark": "555078",
   "mult": 15000000000,
   "city": "Moon Station",
   "city_slug": "moon-station",
   "city_mult": "1.5B",
   "zone": "Landing Pad",
   "loud": "120 million",
-  "blurb": "The star of Landing Pad in Moon Station. She wears the Cowgirl outfit in colors nobody else has.",
+  "blurb": "The star of Landing Pad in Moon Station. She wears the Moon Farmer outfit in colors nobody else has.",
   "tiers": [
    3,
    4,
@@ -6468,26 +10334,24 @@
    }
   ],
   "family": [
-   "cowgirl",
-   "sunset-cowgirl",
-   "rodeo-rampage",
-   "mango-cowgirl"
+   "moon-farmer"
   ]
  },
  {
   "slug": "orbit-popstar",
   "name": "Orbit Popstar",
   "group": "star",
-  "kind": "Popstar",
+  "kind": "Alien Popstar",
   "color": "73d5ec",
   "glow": "78ffff",
+  "dark": "5a1496",
   "mult": 15000000000,
   "city": "Moon Station",
   "city_slug": "moon-station",
   "city_mult": "1.5B",
   "zone": "Crater Mall",
   "loud": "204 million",
-  "blurb": "The star of Crater Mall in Moon Station. She wears the Popstar outfit in colors nobody else has.",
+  "blurb": "The star of Crater Mall in Moon Station. She wears the Alien Popstar outfit in colors nobody else has.",
   "tiers": [
    4,
    5,
@@ -6563,29 +10427,24 @@
    }
   ],
   "family": [
-   "popstar",
-   "bubblegum-star",
-   "new-year-diva",
-   "lava-diva",
-   "party-queen",
-   "perfume-diva",
-   "drumline-diva"
+   "alien-popstar"
   ]
  },
  {
   "slug": "robo-racer",
   "name": "Robo Racer",
   "group": "star",
-  "kind": "Anime Mech Pilot",
+  "kind": "Android",
   "color": "6ad975",
   "glow": "78ff82",
+  "dark": "282d3c",
   "mult": 15000000000,
   "city": "Moon Station",
   "city_slug": "moon-station",
   "city_mult": "1.5B",
   "zone": "Robot Row",
   "loud": "324 million",
-  "blurb": "The star of Robot Row in Moon Station. She wears the Anime Mech Pilot outfit in colors nobody else has.",
+  "blurb": "The star of Robot Row in Moon Station. She wears the Android outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -6651,27 +10510,24 @@
    }
   ],
   "family": [
-   "anime-mech-pilot",
-   "neon-racer",
-   "mecha-barkzilla",
-   "neon-pilot",
-   "parade-pilot"
+   "android"
   ]
  },
  {
   "slug": "comet-captain",
   "name": "Comet Captain",
   "group": "star",
-  "kind": "Anime Sky Pirate",
+  "kind": "Comet Surfer",
   "color": "f2ca7f",
   "glow": "ffeb96",
+  "dark": "b43214",
   "mult": 15000000000,
   "city": "Moon Station",
   "city_slug": "moon-station",
   "city_mult": "1.5B",
   "zone": "Comet Club",
   "loud": "504 million",
-  "blurb": "The star of Comet Club in Moon Station. She wears the Anime Sky Pirate outfit in colors nobody else has.",
+  "blurb": "The star of Comet Club in Moon Station. She wears the Comet Surfer outfit in colors nobody else has.",
   "tiers": [
    5,
    6,
@@ -6737,27 +10593,24 @@
    }
   ],
   "family": [
-   "anime-sky-pirate",
-   "ocean-captain",
-   "captain-thunder",
-   "surf-captain",
-   "parrot-captain"
+   "comet-surfer"
   ]
  },
  {
-  "slug": "eclipse-goth",
-  "name": "Eclipse Goth",
+  "slug": "eclipse-dj",
+  "name": "Eclipse DJ",
   "group": "star",
-  "kind": "Goth",
+  "kind": "Galaxy DJ",
   "color": "d38d35",
   "glow": "ffaa3c",
+  "dark": "0a0814",
   "mult": 15000000000,
   "city": "Moon Station",
   "city_slug": "moon-station",
   "city_mult": "1.5B",
   "zone": "Eclipse Point",
   "loud": "720 million",
-  "blurb": "The star of Eclipse Point in Moon Station. She wears the Goth outfit in colors nobody else has.",
+  "blurb": "The star of Eclipse Point in Moon Station. She wears the Galaxy DJ outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -6813,27 +10666,24 @@
    }
   ],
   "family": [
-   "goth",
-   "shadow-goth",
-   "queen-cobra",
-   "beret-rebel",
-   "crystal-goth"
+   "galaxy-dj"
   ]
  },
  {
-  "slug": "galaxy-goddess",
-  "name": "Galaxy Goddess",
+  "slug": "galaxy-captain",
+  "name": "Galaxy Captain",
   "group": "star",
-  "kind": "Astronaut",
+  "kind": "Space Cadet",
   "color": "dcb4e9",
   "glow": "ffd7ff",
+  "dark": "3c1482",
   "mult": 15000000000,
   "city": "Moon Station",
   "city_slug": "moon-station",
   "city_mult": "1.5B",
   "zone": "Star Throne",
   "loud": "1.02 billion",
-  "blurb": "The star of Star Throne in Moon Station. She wears the Astronaut outfit in colors nobody else has.",
+  "blurb": "The star of Star Throne in Moon Station. She wears the Space Cadet outfit in colors nobody else has.",
   "tiers": [
    6,
    7,
@@ -6889,8 +10739,7 @@
    }
   ],
   "family": [
-   "astronaut",
-   "moonwalker"
+   "space-cadet"
   ]
  }
 ]

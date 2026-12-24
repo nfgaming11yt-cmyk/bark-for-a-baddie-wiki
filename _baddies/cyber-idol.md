@@ -2,6 +2,6 @@
 layout: baddie
 title: Cyber Idol
 key: cyber-idol
-prev_key: lantern-mage
-next_key: dragon-blade
+prev_key: lantern-keeper
+next_key: dragon-drummer
 ---

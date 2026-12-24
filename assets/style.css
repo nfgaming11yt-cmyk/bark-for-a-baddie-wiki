@@ -72,6 +72,8 @@ button,input,select{font:inherit}
 .tile:focus-visible .who img,.tile:focus-visible .who canvas{transform:translateY(-5%) scale(1.15)}
 .grid.small{grid-template-columns:repeat(auto-fill,minmax(8.4rem,10rem))}
 .grid.six{grid-template-columns:repeat(auto-fill,minmax(min(9.4rem,100%),1fr))}
+@media (min-width:36rem){.grid.eight{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:70rem){.group .grid.eight{grid-template-columns:repeat(8,minmax(0,1fr));gap:2.9rem .8rem}.group .grid.eight b{font-size:1.1rem}}
 @media (min-width:70rem){.grid.six{grid-template-columns:repeat(6,minmax(0,1fr))}}
 
 /* a baddie's page */

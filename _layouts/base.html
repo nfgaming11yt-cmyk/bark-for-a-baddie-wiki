@@ -18,7 +18,7 @@
 <body data-base="{{ site.baseurl }}"{% if b %} style="--c:#{{ b.color }}"{% endif %}>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="bar">
-  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/icon-180.png' | relative_url }}" alt="" width="44" height="44"><span>Bark for a Baddie</span></a>
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/icon-180.png' | relative_url }}" alt="" width="44" height="44"><span>Bark for Baddies</span></a>
   <div class="search" role="search">
     <label class="sr" for="q">Search the wiki</label>
     <input id="q" type="search" placeholder="Search" autocomplete="off">
@@ -30,7 +30,7 @@
   </details>
 </header>
 {{ content }}
-<footer><p>Numbers are from game version {{ site.game_version }}, checked on {{ site.updated }}. The game's page on Roblox is called Bark Crew.</p><p>This is the game's own wiki. It is not made or endorsed by Roblox Corporation.</p></footer>
+<footer><p>Numbers are from game version {{ site.game_version }}, checked on {{ site.updated }}.</p><p>This is the game's own wiki. It is not made or endorsed by Roblox Corporation.</p></footer>
 <script type="application/json" id="schedule">{{ site.data.schedule | jsonify }}</script>
 <script src="{{ '/assets/wiki.js' | relative_url }}?v={{ site.time | date: '%s' }}" type="module"></script>
 </body>

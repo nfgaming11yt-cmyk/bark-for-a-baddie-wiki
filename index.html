@@ -1,26 +1,36 @@
 ---
 layout: base
-title: Bark for a Baddie
+title: Bark for Baddies
 home: true
 ---
 <main id="main" class="home">
   <section class="hero">
     <div class="hero-text">
-      <h1 class="sticker">Bark for a Baddie</h1>
+      <h1 class="sticker">Bark for Baddies</h1>
       <p>Pick a baddie to see her in 3D, with all her looks, sizes and perks.</p>
-      <p class="note">The game is still private, so you can't play it yet. Its page on Roblox will be called <strong>Bark Crew</strong>.</p>
+      <p class="note">The game is still private, so you can't play it yet.</p>
     </div>
     <a class="week" id="week" href="#limited" hidden>
       <span class="week-stage"><img alt="" width="480" height="640"><canvas></canvas></span>
       <span class="week-text"><span>Limited baddie of this week</span><b data-now="baddie"></b>Leaves in <span class="clock" id="clock"></span></span>
     </a>
   </section>
-  <nav class="jump" aria-label="Jump to"><a href="#street">Street</a><a href="#limited">Limited</a><a href="#boss">Raid bosses</a><a href="#season">Season</a><a href="#stars">City stars</a></nav>
-  {% assign groups = "street,limited,boss,season" | split: "," %}
+  <nav class="jump" aria-label="Jump to">{% for c in site.data.cities %}<a href="#{{ c.slug }}">{{ c.name }}</a>{% endfor %}<a href="#limited">Limited</a><a href="#boss">Raid bosses</a><a href="#season">Season</a></nav>
+  {% assign street = site.data.baddies | where: "group", "street" %}{% assign stars = site.data.baddies | where: "group", "star" %}
+  {% for c in site.data.cities %}{% assign list = street | where: "city", c.name %}{% assign six = stars | where: "city", c.name %}
+  <section class="group" id="{{ c.slug }}">
+    <h2>{{ c.name }}</h2>
+    {% if forloop.first %}<p>The {{ c.types }} types of your first street, in all 11 rarities.</p>
+    {% else %}<p>{{ c.types }} types that only walk here, with x{{ c.label }} money. <a href="{{ '/world-tour/#' | append: c.slug | relative_url }}">About this city</a>.</p>{% endif %}
+    <ul class="grid{% if c.types == 8 %} eight{% endif %}">{% for b in list %}{% include tile.html b=b %}{% endfor %}</ul>
+    {% if six.size > 0 %}<h3>Stars of {{ c.name }}</h3>
+    <ul class="grid six">{% for b in six %}{% include tile.html b=b %}{% endfor %}</ul>{% endif %}
+  </section>
+  {% endfor %}
+  {% assign groups = "limited,boss,season" | split: "," %}
   {% for g in groups %}{% assign list = site.data.baddies | where: "group", g %}
   <section class="group" id="{{ g }}">
     {% case g %}
-    {% when "street" %}<h2>Street baddies</h2><p>The 14 types that walk the streets, in all 11 rarities.</p>
     {% when "limited" %}<h2>Limited baddies</h2><p>One per week, with x10 money.</p>
     {% when "boss" %}<h2>Raid bosses</h2><p>One per week, with x5 money. Win her in a <a href="{{ '/raids/' | relative_url }}">raid</a>.</p>
     {% when "season" %}<h2>Season baddies</h2><p>One per <a href="{{ '/packs-and-seasons/#season-themes' | relative_url }}">season</a>, with x10 money.</p>
@@ -28,11 +38,4 @@ home: true
     <ul class="grid">{% for b in list %}{% include tile.html b=b %}{% endfor %}</ul>
   </section>
   {% endfor %}
-  <section class="group" id="stars">
-    <h2>City stars</h2><p>Six in every city of the <a href="{{ '/world-tour/' | relative_url }}">World Tour</a>, with x10 money on top of the city.</p>
-    {% for c in site.data.cities offset:1 %}{% assign list = site.data.baddies | where: "city", c.name %}
-    <h3 id="{{ c.slug }}">{{ c.name }}</h3>
-    <ul class="grid six">{% for b in list %}{% include tile.html b=b %}{% endfor %}</ul>
-    {% endfor %}
-  </section>
 </main>

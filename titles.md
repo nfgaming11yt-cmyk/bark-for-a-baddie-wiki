@@ -17,7 +17,7 @@ lead: Titles are for you. Trophies go in your house.
 | Raid Legend | 100 raids |
 | Top Dog | 10 battles won against players |
 | Collector | 50 cards in the Baddie Book |
-| Book Master | All 154 cards |
+| Book Master | All 474 cards in the Baddie Book |
 | Viral | Go viral once |
 | Superstar | Go viral 5 times |
 | Neon Rider | Open 2 cities |

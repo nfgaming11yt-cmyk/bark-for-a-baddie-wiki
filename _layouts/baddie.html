@@ -2,7 +2,7 @@
 layout: base
 ---
 {% assign b = site.data.baddies | where: "slug", page.key | first %}{% assign prev = site.data.baddies | where: "slug", page.prev_key | first %}{% assign next = site.data.baddies | where: "slug", page.next_key | first %}{% capture img %}{{ '/assets/img/baddies/' | relative_url }}{% endcapture %}
-<main id="main" class="baddie" data-slug="{{ b.slug }}" data-group="{{ b.group }}" data-mult="{{ b.mult | round }}" data-name="{{ b.name }}"{% if b.glow %} data-glow="#{{ b.glow }}"{% endif %}>
+<main id="main" class="baddie" data-slug="{{ b.slug }}" data-kind="{{ b.kind | slugify }}" data-group="{{ b.group }}" data-mult="{{ b.mult | round }}" data-name="{{ b.name }}"{% if b.glow %} data-glow="#{{ b.glow }}" data-dark="#{{ b.dark }}"{% endif %}>
   <section class="show">
     <div class="show-in">
       <div class="stage">
@@ -14,7 +14,7 @@ layout: base
       <div class="info">
         <h1 class="sticker">{{ b.name }}</h1>
         <p class="blurb">{{ b.blurb }}</p>
-        <p class="when" data-when hidden></p>{% if b.group == "star" %}<p class="when">{{ b.city }}, {{ b.zone }}</p>{% endif %}
+        <p class="when" data-when hidden></p>{% if b.group == "star" %}<p class="when">{{ b.city }}, {{ b.zone }}</p>{% elsif b.group == "street" %}<p class="when">Walks in {{ b.city }}</p>{% endif %}
         <form class="pick" id="pick">
           <output><b id="income">{{ b.rows[0].income }} per second</b><span id="price">Sells for {{ b.rows[0].price }}</span></output>
           {% if b.group == "season" %}
@@ -29,7 +29,7 @@ layout: base
           {% endif %}
           <fieldset><legend>Size</legend><label><input type="radio" name="size" value="0"><span>Tiny</span></label><label><input type="radio" name="size" value="1" checked><span>Normal</span></label><label><input type="radio" name="size" value="2"><span>Big</span></label><label><input type="radio" name="size" value="3"><span>Giant</span></label></fieldset>
           {% endif %}
-          {% if b.group != "season" and b.group != "star" %}<fieldset><legend>Caught in</legend>{% for c in site.data.cities %}<label><input type="radio" name="city" value="{{ forloop.index }}" data-mult="{{ c.mult }}"{% if forloop.first %} checked{% endif %}><span>{{ c.name }}{% unless forloop.first %} x{{ c.label }}{% endunless %}</span></label>{% endfor %}</fieldset>{% endif %}
+          {% if b.group == "limited" or b.group == "boss" %}<fieldset><legend>Caught in</legend>{% for c in site.data.cities %}<label><input type="radio" name="city" value="{{ forloop.index }}" data-mult="{{ c.mult }}"{% if forloop.first %} checked{% endif %}><span>{{ c.name }}{% unless forloop.first %} x{{ c.label }}{% endunless %}</span></label>{% endfor %}</fieldset>{% endif %}
           <label class="level">Level <b id="lv">1</b><input type="range" name="level" min="1" max="10" value="1"></label>
         </form>
       </div>
@@ -38,7 +38,7 @@ layout: base
   <div class="paper text">
     {% if b.group == "street" %}
     <h2 id="looks">Her looks</h2>
-    <p>Pick one to put it on her. Common, Uncommon, Rare, Very Rare, Epic and Mythical all wear her normal look.</p>
+    <p>Pick one to put it on her. {% if b.tiers[0] == 0 %}Common, Uncommon, Rare, {% endif %}Very Rare, Epic and Mythical all wear her normal look.</p>
     <div class="looks">
       {% assign looks = "base,Golden,Lava,Rainbow,Diamond,Galaxy,Legendary,Ruby,Emerald,Secret,Godly" | split: "," %}
       {% assign says = "All other rarities,Version: x2 money,Version: x3 money,Version: x5 money,Version: x8 money,Version: x12 money,Rarity,Rarity,Rarity,Rarity,Rarity" | split: "," %}
@@ -56,7 +56,7 @@ layout: base
     <h2 id="perks">Her perks</h2>
     <ul class="perks">
       {% case b.group %}
-      {% when "street" %}<li><b>+5% money</b>Finding your first {{ b.name }} adds 5% to all your money. Every new type does.</li>
+      {% when "street" %}<li><b>+5% money</b>Finding your first {{ b.name }} adds 5% to all your money. Every new type does.</li>{% if b.mult > 1 %}<li><b>x{{ b.city_mult }} money</b>Every baddie of {{ b.city }} earns x{{ b.city_mult }}. It is already in the numbers here.</li>{% endif %}
       {% when "limited" %}<li><b>x10 money</b>She earns ten times as much as a normal baddie of the same rarity.</li>
       {% when "boss" %}<li><b>x5 money</b>She earns five times as much as a normal baddie of the same rarity.</li>
       {% when "season" %}<li><b>x10 money</b>She earns ten times as much as a normal baddie of the same rarity.</li>
@@ -69,17 +69,17 @@ layout: base
     </ul>
     <h2 id="get">How to get her</h2>
     {% case b.group %}
-    {% when "street" %}<p>Bark at her on the street. Every zone in every city has all 14 types, and the zone decides her rarity. See the chances <a href="{{ '/zones/' | relative_url }}">in Hometown</a> and <a href="{{ '/world-tour/#who-walks-where' | relative_url }}">on the World Tour</a>.</p><p>Catch her in every zone of a city: you need all 14 types in all six zones to <a href="{{ '/world-tour/#how-to-open-a-city' | relative_url }}">open the next city</a>.</p>
+    {% when "street" %}<p>{% assign home = site.data.cities | where: "name", b.city | first %}Bark at her on the street of {% if b.mult == 1 %}Hometown{% else %}<a href="{{ '/world-tour/#' | append: b.city_slug | relative_url }}">{{ b.city }}</a>{% endif %}. She walks in all six zones there and in no other city. The zone decides her rarity: <a href="{% if b.mult == 1 %}{{ '/zones/#who-walks-where' | relative_url }}{% else %}{{ '/world-tour/#who-walks-where' | relative_url }}{% endif %}">see the chances</a>.</p>{% if b.city != "Moon Station" %}<p>Catch her in every zone: you need all {{ home.types }} types in all six zones{% if b.mult > 1 %}, plus the six stars,{% endif %} to <a href="{{ '/world-tour/#how-to-open-a-city' | relative_url }}">open the next city</a>.</p>{% endif %}
     {% when "limited" %}<p>In her week, every new baddie on every street has a 0.7% chance to be her. Luck does not change that.</p>
     {% when "boss" %}<p>Help to win a <a href="{{ '/raids/' | relative_url }}">raid</a> in her week. The rank of the raid decides her rarity and your chance, from 20% to 36%, plus bonuses.</p>
-    {% when "star" %}<p>Bark in {{ b.zone }}, a zone of <a href="{{ '/world-tour/#' | append: b.city_slug | relative_url }}">{{ b.city }}</a> that needs {{ b.loud }} loudness. Every new baddie there has a 1.5% chance to be her, or 6% once you have caught all 14 types of the zone and still miss her. Luck does not change that, but it does help her rarity.</p><p>She leaves when you go viral, but she stays on your list of found stars.</p>
+    {% when "star" %}<p>Bark in {{ b.zone }}, a zone of <a href="{{ '/world-tour/#' | append: b.city_slug | relative_url }}">{{ b.city }}</a> that needs {{ b.loud }} loudness. Every new baddie there has a 1.5% chance to be her, or 6% once you have caught all 8 types of the zone and still miss her. Luck does not change that, but it does help her rarity.</p><p>She leaves when you go viral, but she stays on your list of found stars.</p>
     {% when "season" %}<p>She is a reward on the Season Pass track in her month. The pass costs 299 Robux, and you can buy it when the game opens. <a href="{{ '/packs-and-seasons/#seasons' | relative_url }}">More about seasons</a>.</p>
     {% endcase %}
     <div class="table" tabindex="0" role="region" aria-label="Rarities"><table>
-      <thead><tr><th>Rarity</th><th>Money per second</th><th>Sells for</th>{% if b.group == "boss" %}<th>Raid rank</th>{% elsif b.group == "season" %}<th>Reward</th>{% else %}<th>Barks</th><th>{% if b.group == "star" %}Chance{% else %}Hometown zones{% endif %}</th>{% endif %}</tr></thead>
+      <thead><tr><th>Rarity</th><th>Money per second</th><th>Sells for</th>{% if b.group == "boss" %}<th>Raid rank</th>{% elsif b.group == "season" %}<th>Reward</th>{% else %}<th>Barks</th><th>{% if b.group == "star" %}Chance{% else %}Zones{% endif %}</th>{% endif %}</tr></thead>
       <tbody>{% for r in b.rows %}<tr><td>{{ r.tier }}</td><td>{{ r.income }}</td><td>{{ r.price }}</td>{% if b.group == "boss" %}<td>{{ r.rank }}</td>{% elsif b.group == "season" %}<td>{% if forloop.first %}Level 1, normal size{% else %}Level 20, giant{% endif %}</td>{% else %}<td>{{ r.barks }}</td><td>{{ r.zones }}</td>{% endif %}</tr>{% endfor %}</tbody>
     </table></div>
-    <p>{% if b.group == "season" %}The giant already has her x3 for size in this table.{% elsif b.group == "star" %}These are for normal size at level 1. The chance is for baddies in {{ b.zone }}.{% else %}These are for normal size at level 1 in Hometown. She earns more when you catch her in another <a href="{{ '/world-tour/' | relative_url }}">city</a>.{% endif %}</p>
+    <p>{% if b.group == "season" %}The giant already has her x3 for size in this table.{% elsif b.group == "star" %}These are for normal size at level 1. The chance is for baddies in {{ b.zone }}.{% elsif b.group == "street" %}These are for normal size at level 1.{% else %}These are for normal size at level 1 in Hometown. She earns more when you catch her in another <a href="{{ '/world-tour/' | relative_url }}">city</a>.{% endif %}</p>
     {% if b.family.size > 0 %}
     <h2 id="family">Same outfit</h2>
     <ul class="grid small">{% for s in b.family %}{% assign f = site.data.baddies | where: "slug", s | first %}{% include tile.html b=f %}{% endfor %}</ul>

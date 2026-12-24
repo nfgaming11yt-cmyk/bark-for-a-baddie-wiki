@@ -38,7 +38,7 @@ The career has 10 lifetime goals with 59 steps in total. Collect the rewards in 
 |---|---|---|---|---|---|---|
 | Catch baddies | 50 | 250 | 1,000 | 3,000 | 10,000 | 30,000 |
 | Perfect barks | 25 | 100 | 500 | 2,000 | 6,000 | 15,000 |
-| Baddie Book cards | 20 | 50 | 90 | 120 | 140 | 154 |
+| Baddie Book cards | 20 | 50 | 90 | 150 | 280 | 474 |
 | City stars | 1 | 6 | 12 | 18 | 24 | 30 |
 | Open cities | 2 | 3 | 4 | 5 | 6 | |
 | Win raids | 1 | 5 | 20 | 50 | 120 | 300 |

@@ -10,11 +10,11 @@ lead: The first six zones. The louder you bark, the further you reach.
 | Zone | Loudness | Best baddie there |
 |---|---|---|
 | 1. Front Row | 4 | Rare |
-| 2. Main Street | 22 | Very Rare |
-| 3. Mall Strip | 90 | Epic |
-| 4. Boardwalk | 400 | Mythical |
-| 5. Red Carpet | 1,800 | Emerald |
-| 6. VIP Heights | 9,000 | Godly |
+| 2. Main Street | 24 | Very Rare |
+| 3. Mall Strip | 125 | Epic |
+| 4. Boardwalk | 750 | Mythical |
+| 5. Red Carpet | 4,600 | Emerald |
+| 6. VIP Heights | 23,000 | Godly |
 
 Catch all 14 types in every one of these zones to open Neon Tokyo, the first of five more cities on the [World Tour](../world-tour/#how-to-open-a-city).
 
@@ -30,8 +30,8 @@ The chance that a new baddie has each rarity, in percent.
 | Uncommon | 25 | 38 | 35 | | | |
 | Rare | 5 | 17 | 38 | 34 | | |
 | Very Rare | | 5 | 20 | 36 | 30 | |
-| Epic | | | 7 | 22 | 36 | 38 |
-| Legendary | | | | 7 | 22 | 31 |
+| Epic | | | 7 | 24 | 36 | 38 |
+| Legendary | | | | 7 | 24 | 31 |
 | Mythical | | | | 1 | 9 | 18 |
 | Ruby | | | | | 2.5 | 8 |
 | Emerald | | | | | 0.5 | 3.5 |

@@ -3,36 +3,54 @@
   "name": "Hometown",
   "slug": "hometown",
   "mult": 1,
-  "label": "1"
+  "label": "1",
+  "types": 14,
+  "twist": "",
+  "color": "ffa0be"
  },
  {
   "name": "Neon Tokyo",
   "slug": "neon-tokyo",
   "mult": 4,
-  "label": "4"
+  "label": "4",
+  "types": 8,
+  "twist": "Fast lane: they walk 30% faster, but rare ones come more often",
+  "color": "ff4696"
  },
  {
   "name": "Paris Runway",
   "slug": "paris-runway",
   "mult": 300,
-  "label": "300"
+  "label": "300",
+  "types": 8,
+  "twist": "Fashion week: Golden, Ruby and other special versions are twice as common",
+  "color": "ebc878"
  },
  {
   "name": "Rio Carnival",
   "slug": "rio-carnival",
   "mult": 40000,
-  "label": "40,000"
+  "label": "40,000",
+  "types": 8,
+  "twist": "Carnival crowd: 60% more baddies on the street",
+  "color": "3cd778"
  },
  {
   "name": "Aurora Ice",
   "slug": "aurora-ice",
   "mult": 6000000,
-  "label": "6M"
+  "label": "6M",
+  "types": 8,
+  "twist": "Frozen street: everybody walks 40% slower, easy to aim at",
+  "color": "78d7ff"
  },
  {
   "name": "Moon Station",
   "slug": "moon-station",
   "mult": 1500000000,
-  "label": "1.5B"
+  "label": "1.5B",
+  "types": 8,
+  "twist": "Low gravity: you float when you jump, and giants are four times as common",
+  "color": "aa82ff"
  }
 ]
