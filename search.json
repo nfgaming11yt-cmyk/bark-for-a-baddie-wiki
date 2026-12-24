@@ -1,0 +1,4 @@
+---
+layout: null
+---
+[{% assign first = true %}{% for p in site.pages %}{% if p.lead %}{% unless first %},{% endunless %}{% assign first = false %}{"title":{{ p.title | jsonify }},"url":{{ p.url | relative_url | jsonify }},"html":{{ p.content | markdownify | jsonify }}}{% endif %}{% endfor %}]

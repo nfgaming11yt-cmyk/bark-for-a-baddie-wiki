@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.home %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ page.lead | default: site.description }}">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:description" content="{{ page.lead | default: site.description }}">
+<meta property="og:image" content="{{ '/assets/img/battle.webp' | absolute_url }}">
+<meta name="theme-color" content="#211d33">
+<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/icon-180.png' | relative_url }}">
+<link rel="preload" href="{{ '/assets/fonts/fredoka-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body data-base="{{ site.baseurl }}" {% if page.home %}class="is-home"{% endif %}>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="bar">
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/icon-180.png' | relative_url }}" alt="" width="36" height="36">Bark for a Baddie Wiki</a>
+  <div class="search" role="search">
+    <label class="sr" for="q">Search the wiki</label>
+    <input id="q" type="search" placeholder="Search the wiki" autocomplete="off">
+    <ul id="results" hidden></ul>
+  </div>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+{% if page.home %}
+<main id="main">{{ content }}</main>
+{% else %}
+<div class="head burst {{ page.color }}"><div class="head-in"><h1>{{ page.title }}</h1><p>{{ page.lead }}</p></div></div>
+{% endif %}
+<div class="cols">
+<nav id="nav" aria-label="Wiki pages">
+<ul>
+{% for n in site.data.nav %}<li><a href="{{ n.path | relative_url }}"{% if page.url == n.path %} aria-current="page"{% endif %}>{{ n.title }}</a></li>
+{% endfor %}</ul>
+</nav>
+{% unless page.home %}
+<main id="main" class="text">
+{{ content | replace: '<table>', '<div class="table" tabindex="0" role="region" aria-label="Table"><table>' | replace: '</table>', '</table></div>' }}
+</main>
+{% endunless %}
+</div>
+<footer><p>Numbers are from game version {{ site.game_version }}, checked on {{ site.updated }}. The game's page on Roblox is called Bark Crew.</p><p>This is the game's own wiki. It is not made or endorsed by Roblox Corporation.</p></footer>
+<script type="application/json" id="schedule">{{ site.data.schedule | jsonify }}</script>
+<script src="{{ '/assets/wiki.js' | relative_url }}" defer></script>
+</body>
+</html>

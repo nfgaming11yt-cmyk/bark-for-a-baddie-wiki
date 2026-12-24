@@ -1,0 +1,44 @@
+---
+layout: default
+title: Bark for a Baddie
+home: true
+---
+<section class="hero burst pink">
+  <div class="hero-in">
+    <div class="dog-box">
+      <img class="dog" id="dog" src="{{ '/assets/img/dog.webp' | relative_url }}" alt="Big Dog, a golden dog with a pink collar, barking" width="458" height="754">
+      <span class="woof" id="woof" aria-hidden="true">WOOF!</span>
+    </div>
+    <div class="hero-text">
+      <h1>Bark for a Baddie</h1>
+      <p>Bark loud, catch baddies, earn money, get louder. This wiki has the numbers behind all of it.</p>
+      <div class="try">
+        <div class="meter" aria-hidden="true"><div id="fill"></div><i></i></div>
+        <button id="bark" type="button">Hold to bark</button>
+        <p id="result" role="status">Try it: let go when the bar is almost full. 95% or more is a perfect bark.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="home text">
+  <p class="note">The game is still private, so you can't play it yet. When it opens, its page on Roblox will be called <strong>Bark Crew</strong>. Inside the game it is Bark for a Baddie.</p>
+  <section id="week" hidden>
+    <h2>Out right now</h2>
+    <dl class="week">
+      <div><dt>Limited baddie</dt><dd><a href="{{ '/baddies/#limited-baddies' | relative_url }}" data-now="baddie"></a><span data-until="week"></span></dd></div>
+      <div><dt>Raid boss</dt><dd><a href="{{ '/raids/#bosses' | relative_url }}" data-now="boss"></a><span data-until="week"></span></dd></div>
+      <div><dt>Season</dt><dd><a href="{{ '/packs-and-seasons/#season-themes' | relative_url }}" data-now="season"></a><span data-until="month"></span></dd></div>
+    </dl>
+  </section>
+  <h2>How the game works</h2>
+  <ol class="steps">
+    <li><strong>Bark.</strong> Stand in the bark zone, hold the button and let go at the right moment. A baddie needs 1 to 4 barks.</li>
+    <li><strong>Earn.</strong> Every baddie you catch earns money each second, from $4 for a Common to $100 million for a Godly.</li>
+    <li><strong>Get louder.</strong> Spend it on voice training and speakers, and your bark reaches the next street.</li>
+  </ol>
+  <figure><img src="{{ '/assets/img/map.webp' | relative_url }}" alt="The game map seen from above: the lobby with a fountain and a bark zone, and the streets of baddies behind it" width="1200" height="850"><figcaption>The bark zone and the streets behind it, from an earlier version of the map. Each street needs a louder bark.</figcaption></figure>
+  <h2>Pages</h2>
+  <ul class="pages">
+  {% for n in site.data.nav %}<li><a href="{{ n.path | relative_url }}">{{ n.title }}</a><span>{{ n.about }}</span></li>
+  {% endfor %}</ul>
+</div>

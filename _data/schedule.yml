@@ -1,0 +1,16 @@
+# The same lists as in the game. A week starts on Friday at 16:00 UTC.
+# Keep the order: the week number decides who is out.
+baddies: [Frost Queen, Bubblegum Star, Toxic Ninja, Sunset Cowgirl, Neon Racer, Shadow Goth, Honey Idol, Ocean Captain, Cherry Champ, Moonwalker, Retro Pop, Royal Blade]
+bosses: [Queen Cobra, Captain Thunder, Lava Diva, Mecha Barkzilla, Moon Empress, Rodeo Rampage]
+# January and July, February and August, and so on
+seasons:
+  - {theme: Crystal Dream, baddie: Ice Princess}
+  - {theme: Sweet Tooth, baddie: Candy Cutie}
+  - {theme: Jungle Beat, baddie: Jungle Ninja}
+  - {theme: Neon Nights, baddie: Neon Pilot}
+  - {theme: Ocean Drive, baddie: Surf Captain}
+  - {theme: Starlight Gala, baddie: Party Queen}
+# Special weeks replace the normal baddie or boss. Add a line here for each
+# new line in the game's Updates.luau. "from" is the Friday the week starts.
+special:
+  - {from: "2027-01-01", baddie: New Year Diva, boss: Countdown Queen}
