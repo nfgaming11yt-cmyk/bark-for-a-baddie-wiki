@@ -16,7 +16,7 @@ lead: The first six zones. The louder you bark, the further you reach.
 | 5. Red Carpet | 1,800 | Emerald |
 | 6. VIP Heights | 9,000 | Godly |
 
-After VIP Heights the [World Tour](../world-tour/) goes on in five more cities, with six zones each.
+Catch all 14 types in every one of these zones to open Neon Tokyo, the first of five more cities on the [World Tour](../world-tour/#how-to-open-a-city).
 
 Raise your loudness with [voice training and speakers](../upgrades/).
 

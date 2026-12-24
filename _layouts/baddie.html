@@ -69,10 +69,10 @@ layout: base
     </ul>
     <h2 id="get">How to get her</h2>
     {% case b.group %}
-    {% when "street" %}<p>Bark at her on the street. Every zone in every city has all 14 types, and the zone decides her rarity. See the chances <a href="{{ '/zones/' | relative_url }}">in Hometown</a> and <a href="{{ '/world-tour/#who-walks-where' | relative_url }}">on the World Tour</a>.</p>
+    {% when "street" %}<p>Bark at her on the street. Every zone in every city has all 14 types, and the zone decides her rarity. See the chances <a href="{{ '/zones/' | relative_url }}">in Hometown</a> and <a href="{{ '/world-tour/#who-walks-where' | relative_url }}">on the World Tour</a>.</p><p>Catch her in every zone of a city: you need all 14 types in all six zones to <a href="{{ '/world-tour/#how-to-open-a-city' | relative_url }}">open the next city</a>.</p>
     {% when "limited" %}<p>In her week, every new baddie on every street has a 0.7% chance to be her. Luck does not change that.</p>
     {% when "boss" %}<p>Help to win a <a href="{{ '/raids/' | relative_url }}">raid</a> in her week. The rank of the raid decides her rarity and your chance, from 20% to 36%, plus bonuses.</p>
-    {% when "star" %}<p>Bark in {{ b.zone }}, a zone of <a href="{{ '/world-tour/#' | append: b.city_slug | relative_url }}">{{ b.city }}</a> that needs {{ b.loud }} loudness. Every new baddie there has a 1.5% chance to be her. Luck does not change that, but it does help her rarity.</p><p>She leaves when you go viral, but she stays on your list of found stars.</p>
+    {% when "star" %}<p>Bark in {{ b.zone }}, a zone of <a href="{{ '/world-tour/#' | append: b.city_slug | relative_url }}">{{ b.city }}</a> that needs {{ b.loud }} loudness. Every new baddie there has a 1.5% chance to be her, or 6% once you have caught all 14 types of the zone and still miss her. Luck does not change that, but it does help her rarity.</p><p>She leaves when you go viral, but she stays on your list of found stars.</p>
     {% when "season" %}<p>She is a reward on the Season Pass track in her month. The pass costs 299 Robux, and you can buy it when the game opens. <a href="{{ '/packs-and-seasons/#seasons' | relative_url }}">More about seasons</a>.</p>
     {% endcase %}
     <div class="table" tabindex="0" role="region" aria-label="Rarities"><table>

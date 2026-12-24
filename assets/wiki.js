@@ -100,7 +100,7 @@
       if (!start) return;
       cancelAnimationFrame(raf); start = 0; btn.classList.remove('on'); btn.textContent = 'Hold to bark';
       const pct = Math.floor(level * 100);
-      result.textContent = pct >= 95 ? `${pct}%. Perfect bark!` : pct >= 70 ? `${pct}%. Loud! A perfect bark is 95% or more.` : `${pct}%. Let go closer to the green end.`;
+      result.textContent = pct >= 95 ? `${pct}%. Perfect bark! It goes to your furthest zone.` : `${pct}%. Your bark lands in zone ${Math.min(6, Math.floor(level / .95 * 6) + 1)}.`;
     };
     const cancel = () => { if (!start) return; cancelAnimationFrame(raf); start = 0; btn.classList.remove('on'); btn.textContent = 'Hold to bark'; fill.style.transform = 'scaleX(0)'; };
     btn.onpointerdown = e => { if (e.button) return; btn.setPointerCapture(e.pointerId); press(); };

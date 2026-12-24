@@ -7,18 +7,20 @@ lead: Bark to catch baddies. Baddies earn money. Money makes you louder.
 ---
 ## The bark
 
-Stand in the bark zone and hold the bark button, or **E** on a keyboard. A bar fills up. Let go when it is almost full.
+Stand in the bark zone and hold the bark button, or **E** on a keyboard. A bar fills up. When you let go decides where your bark lands.
 
-- **95% or more** is a perfect bark.
+The bar is cut into equal parts, one for each zone you can reach. Let go early for a zone close by, and late for one far away. Each part also shows how many of that zone's baddies you have.
+
+- **95% or more** is a perfect bark. It goes to your furthest zone with your whole voice.
 - If you hold too long, the bar drops again.
 - A baddie needs 1 to 4 barks, depending on her [rarity](../baddies/#rarities).
 
-Try it here:
+Try it here, with six zones:
 
 <div class="try">
-<div class="meter" aria-hidden="true"><div id="fill"></div><i></i></div>
+<div class="meter" aria-hidden="true"><div id="fill"></div><span class="parts"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b></span><i></i></div>
 <button id="bark" type="button">Hold to bark</button>
-<p id="result" role="status">Let go when the bar is almost full.</p>
+<p id="result" role="status">Let go in the part of the zone you want.</p>
 </div>
 
 ## Your spot
@@ -29,7 +31,7 @@ When it is full, sell the ones that earn the least. A baddie sells for 30 second
 
 ## Getting louder
 
-Each [zone](../zones/) of Hometown needs a certain loudness. Voice training and speakers raise yours. Both are on the [upgrades page](../upgrades/). After Hometown, the [World Tour](../world-tour/) takes you to five more cities.
+Each [zone](../zones/) of Hometown needs a certain loudness. Voice training and speakers raise yours. Both are on the [upgrades page](../upgrades/). After Hometown, the [World Tour](../world-tour/) takes you to five more cities, and you [open them](../world-tour/#how-to-open-a-city) by catching every baddie on your street.
 
 ## Earn more
 

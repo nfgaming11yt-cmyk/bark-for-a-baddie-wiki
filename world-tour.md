@@ -9,22 +9,31 @@ lead: Six cities. Each one pays far more than the one before.
 
 You start in Hometown and travel from the **JOURNEY** window. Every baddie you catch in a city earns the money of that city.
 
-| City | Money | Ticket | You also need |
-|---|---|---|---|
-| Hometown | x1 | Free | Nothing |
-| Neon Tokyo | x4 | $5 billion | 40 cards in the Baddie Book |
-| Paris Runway | x300 | $20 trillion | 4 stars of Neon Tokyo |
-| Rio Carnival | x40,000 | $10Qa | 4 stars of Paris Runway |
-| Aurora Ice | x6M | $6Qi | 4 stars of Rio Carnival |
-| Moon Station | x1.5B | $4Sx | 4 stars of Aurora Ice |
-
-You also need to be loud enough for the last zone of the city before, with your own voice and speaker.
+| City | Money | To open it |
+|---|---|---|
+| Hometown | x1 | Open from the start |
+| Neon Tokyo | x4 | Catch all 84 baddies of Hometown |
+| Paris Runway | x300 | Catch all 90 baddies of Neon Tokyo |
+| Rio Carnival | x40,000 | Catch all 90 baddies of Paris Runway |
+| Aurora Ice | x6M | Catch all 90 baddies of Rio Carnival |
+| Moon Station | x1.5B | Catch all 90 baddies of Aurora Ice |
 
 Cities stay open when you [go viral](../fame/#fame), but you start again in Hometown. You can only trade or lasso a baddie from a city if the player who gets her has opened it.
 
+## How to open a city
+
+Catch **every baddie on the street** of the city before. That is all 14 types in each of its six zones, and from Neon Tokyo on also the [star](#city-stars) of each zone. Opening the city is free.
+
+- Rarity, size and version don't matter.
+- Your street shows your count, and the **JOURNEY** window lists who is missing in each zone. A baddie you still need has a yellow NEW tag.
+- Of all new baddies, 40% are a type you still miss in that zone.
+- Finishing a zone gives **5 treats**.
+- Only baddies you catch with a bark on the street count, so gifts, raids, trades and the shop don't. The one exception is a star: she also counts if you got her in a trade.
+- You keep your progress when you go viral.
+
 ## City stars
 
-There are **30 city stars**, one in every zone of the five new cities. Each new baddie in the zone has a 1.5% chance to be its star, and luck does not change that. A star earns **x10 money**, on top of the money of her city.
+There are **30 city stars**, one in every zone of the five new cities. Each new baddie in the zone has a 1.5% chance to be its star, and luck does not change that. Once you have caught all 14 types of the zone, the chance is **6%** until you find her. A star earns **x10 money**, on top of the money of her city.
 
 Find all six stars of a city and you get **+25% money forever** and a [souvenir](../titles/#world-tour-souvenirs) for your house. When you go viral your stars leave, but they stay found.
 
