@@ -7,7 +7,7 @@ lead: Six cities. Each one pays far more than the one before.
 ---
 ## The cities
 
-You start in Hometown. To travel, walk into the **TRAVEL TO NEXT ZONE** portal of BARK AIR, the dog plane on the left of your bark zone. A menu shows all six cities. You can pick the ones you have opened, and the next one shows how many baddies you still need. You can also travel from the **JOURNEY** window.
+You start in Hometown. To travel, walk into the **TRAVEL TO NEXT ZONE** portal of BARK AIR, the dog plane on the left of the bark zone. A menu shows all six cities. You can pick the ones you have opened, and the next one shows how many baddies you still need. You can also travel from the **JOURNEY** window.
 
 Every city has its own baddies, and every baddie you catch there earns the money of that city.
 
@@ -27,10 +27,11 @@ Cities stay open when you [go viral](../upgrades/#going-viral), but you start ag
 Catch **every baddie on the street** of the city before. That means every type of the city in each of its six zones, and from Neon Tokyo on also the [star](#city-stars) of each zone. Hometown has 14 types, so 84 baddies. The other cities have 8 types and six stars, so 54. Opening the city is free.
 
 - Rarity, size and version don't matter.
-- Your street shows your count, and the **JOURNEY** window lists who is missing in each zone. A baddie you still need has a yellow NEW tag.
-- Of all new baddies, 40% are a type you still miss in that zone.
+- The street shows your count, and the **JOURNEY** window lists who is missing in each zone. A baddie you still need has a yellow NEW tag.
+- Of the new baddies the game picks for you, 40% are a type you still miss in that zone. On a [shared street](../street/#crushes), those are the ones who like you.
 - Finishing a zone gives **5 treats**.
-- Only baddies you catch with a bark on the street count, so gifts, raids, trades and the shop don't. The one exception is a star: she also counts if you got her in a trade.
+- Only baddies you catch with a bark on the street count, so gifts, raids, trades, lassos and the shop don't. The one exception is a star: she also counts if you got her in a trade.
+- A baddie you caught still counts if somebody takes her with a lasso.
 - You keep your progress when you go viral, but not when you just start over.
 
 ## City stars

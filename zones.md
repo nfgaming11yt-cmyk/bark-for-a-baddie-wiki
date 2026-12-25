@@ -30,8 +30,8 @@ The chance that a new baddie has each rarity, in percent.
 | Uncommon | 25 | 38 | 35 | | | |
 | Rare | 5 | 17 | 38 | 34 | | |
 | Very Rare | | 5 | 20 | 36 | 30 | |
-| Epic | | | 7 | 24 | 36 | 38 |
-| Legendary | | | | 7 | 24 | 31 |
+| Epic | | | 7 | 22 | 36 | 38 |
+| Legendary | | | | 7 | 22 | 31 |
 | Mythical | | | | 1 | 9 | 18 |
 | Ruby | | | | | 2.5 | 8 |
 | Emerald | | | | | 0.5 | 3.5 |

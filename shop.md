@@ -14,7 +14,7 @@ You buy a pass once and keep it.
 | x2 Money | Double money, forever | 349 |
 | VIP | +25% money, VIP tag, gifts twice as big | 399 |
 | Mega Lungs | x1.5 loudness, forever | 299 |
-| Auto-Bark | Barks for you while you stand in the bark zone | 249 |
+| Auto-Bark | Barks for you while you stand in the bark zone, also in the zone you picked | 249 |
 | Born Lucky | 2x luck, forever | 299 |
 | Bigger Crew | Room for 10 more baddies | 199 |
 | Forever Skates | Always move at roller skate speed | 79 |
@@ -58,7 +58,7 @@ You see exactly who you get. She brings her own spot, stays through [both restar
 
 | Item | What it does | Robux |
 |---|---|---|
-| Lasso | Steal the baddie following a player next to you | 79 |
+| Lasso | Take a [fresh catch](../street/#fresh-catches), or the baddie following a player next to you | 79 |
 | 5 Lassos | Cheaper per lasso | 299 |
 | +5 Voice Levels | Five gym levels right now | 49 |
 | Viral, Keep It All | +50% money forever without losing anything | 249 |

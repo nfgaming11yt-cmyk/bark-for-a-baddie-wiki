@@ -28,7 +28,7 @@ Qa, Qi and Sx are [big numbers](../how-to-play/#big-numbers).
 
 ## Wider Bark
 
-Wider Bark has 8 levels. The first costs $2,000, and each next one costs 8 times more.
+Wider Bark makes the part of the street that your bark hits wider. It has 8 levels. The first costs $2,000, and each next one costs 8 times more.
 
 ## Going viral
 
@@ -69,7 +69,7 @@ Prices in the market grow with your income.
 | Energy Drink | x2 loudness | 60 seconds |
 | Money Magnet | x2 money | 60 seconds |
 | Lucky Charm | Rarer baddies | 60 seconds |
-| Megaphone | Your bark hits the whole zone | 1 bark |
+| Megaphone | Your bark hits the [whole zone](../street/#megaphones) | 1 bark |
 | Roller Skates | You move faster | 2 minutes |
 | Snack Bag | Barks count double | 60 seconds |
 | Growth Smoothie | Only big and giant baddies | 60 seconds |

@@ -25,7 +25,7 @@ There are six perks with five levels each, and they stay forever. Level 1 costs 
 |---|---|---|
 | True Fans | Going viral keeps 1 more of your best baddies. They [rest](../upgrades/#resting-baddies) first | 5 baddies |
 | Trained Voice | Start 5 voice levels higher after going viral | Voice level 25 |
-| Big Crowds | 10% more baddies on your street | 50% more |
+| Big Crowds | 10% more baddies who [like you](../street/#crushes) | 50% more |
 | Extra Room | Room for 2 more baddies | 10 more |
 | Night Shift | Offline you earn 10% more of your income, for 2 hours longer | 75% of your income, for up to 18 hours |
 | Gift Lover | 10% less waiting for free gifts | Half the wait |
