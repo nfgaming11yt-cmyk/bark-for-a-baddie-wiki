@@ -3,10 +3,8 @@ layout: default
 title: Shop
 permalink: /shop/
 star: anime-cat-idol
-lead: What you can buy with Robux when the game opens.
+lead: What you can buy with Robux.
 ---
-<p class="note">The game is still private, so nobody can buy these yet. Prices can still change.</p>
-
 ## Passes
 
 You buy a pass once and keep it.
@@ -47,7 +45,7 @@ These give you the money you would earn in that time.
 
 ## Baddies
 
-You see exactly who you get. She keeps her own spot and is never used as food.
+You see exactly who you get. She brings her own spot, stays through [both restarts](../upgrades/#going-viral), and is never used as food.
 
 | Item | What it does | Robux |
 |---|---|---|

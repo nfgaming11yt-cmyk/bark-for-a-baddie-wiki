@@ -32,9 +32,33 @@ Wider Bark has 8 levels. The first costs $2,000, and each next one costs 8 times
 
 ## Going viral
 
-Going viral starts you over, and you keep **+50% money forever**. The first time costs $25 billion, and each next time costs 6 times more. It also unlocks the Viral [title](../titles/), and Superstar after 5 times.
+You can restart in two ways, both at the Voice Gym under **Go viral**.
 
-Each time also gives you [Fame](../fame/), 1 for every city you have opened. Your cities stay open, and you start again in Hometown.
+| | Go viral | Just start over |
+|---|---|---|
+| Price | $500 billion the first time, then 6 times more each time | Free |
+| Money bonus | +50% forever | None |
+| [Fame](../fame/) | 1 for every city you have opened | None |
+| Money, voice and speakers | Start again | Start again |
+| Cities | Stay open | All locked except Hometown |
+| Baddie Book and city stars | Stay found | Emptied |
+| Baddies bought with Robux | Stay | Stay |
+| Limited baddies and raid bosses | Stay, but rest first | Leave |
+| True Fans baddies | Stay, but rest first | Leave |
+| Other baddies | Leave | Leave |
+| House, Fame, perks and earlier +50% bonuses | Stay | Stay |
+
+You always start again in Hometown. Going viral also unlocks the Viral [title](../titles/), and Superstar after 5 times.
+
+### Resting baddies
+
+After you go viral, the baddies who stay need a rest, except the ones you bought. A resting baddie earns nothing. You can't sell her, trade her or feed her to another baddie, and nobody can lasso her.
+
+She wakes up when your voice is loud enough for a zone where her rarity walks. An Energy Drink doesn't count for that.
+
+### Just start over
+
+This is a true fresh start, and you can't undo it. The game asks you twice.
 
 ## Market items
 

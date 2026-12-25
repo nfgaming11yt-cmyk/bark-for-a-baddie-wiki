@@ -7,7 +7,9 @@ lead: Six cities. Each one pays far more than the one before.
 ---
 ## The cities
 
-You start in Hometown and travel from the **JOURNEY** window. Every city has its own baddies, and every baddie you catch there earns the money of that city.
+You start in Hometown. To travel, walk into the **TRAVEL TO NEXT ZONE** portal of BARK AIR, the dog plane on the left of your bark zone. A menu shows all six cities. You can pick the ones you have opened, and the next one shows how many baddies you still need. You can also travel from the **JOURNEY** window.
+
+Every city has its own baddies, and every baddie you catch there earns the money of that city.
 
 | City | Money | To open it |
 |---|---|---|
@@ -18,7 +20,7 @@ You start in Hometown and travel from the **JOURNEY** window. Every city has its
 | Aurora Ice | x6M | Catch all 54 baddies of Rio Carnival |
 | Moon Station | x1.5B | Catch all 54 baddies of Aurora Ice |
 
-Cities stay open when you [go viral](../fame/#fame), but you start again in Hometown. You can only trade or lasso a baddie from a city if the player who gets her has opened it.
+Cities stay open when you [go viral](../upgrades/#going-viral), but you start again in Hometown. If you [just start over](../upgrades/#just-start-over), every city except Hometown is locked again. You can only trade or lasso a baddie from a city if the player who gets her has opened it.
 
 ## How to open a city
 
@@ -29,7 +31,7 @@ Catch **every baddie on the street** of the city before. That means every type o
 - Of all new baddies, 40% are a type you still miss in that zone.
 - Finishing a zone gives **5 treats**.
 - Only baddies you catch with a bark on the street count, so gifts, raids, trades and the shop don't. The one exception is a star: she also counts if you got her in a trade.
-- You keep your progress when you go viral.
+- You keep your progress when you go viral, but not when you just start over.
 
 ## City stars
 

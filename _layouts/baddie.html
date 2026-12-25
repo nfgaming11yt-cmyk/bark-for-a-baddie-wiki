@@ -64,7 +64,7 @@ layout: base
       {% endcase %}
       <li><b>x1.5 as your favorite</b>Make her your favorite. While she follows you, you get x1.5 money.</li>
       <li><b>Up to x2.8 with levels</b>Each level adds 20%. She gets a glowing ring at level 3, circling lights at level 6 and wings at level 10.</li>
-      {% if b.group == "limited" or b.group == "boss" or b.group == "season" %}<li><b>She stays</b>You keep her when you go viral. Normal baddies leave.</li>{% endif %}
+      {% if b.group == "limited" or b.group == "boss" %}<li><b>She stays</b>You keep her when you go viral, but she <a href="{{ '/upgrades/#resting-baddies' | relative_url }}">rests</a> until your voice is loud enough again.</li>{% elsif b.group == "season" %}<li><b>She stays</b>She came with the Season Pass, so you keep her in both <a href="{{ '/upgrades/#going-viral' | relative_url }}">restarts</a>, and she never rests.</li>{% endif %}
       <li><b>What she eats</b>Treats, and baddies in the {{ b.kind }} outfit. The same rarity gives 3 points, any other gives 1.</li>
     </ul>
     <h2 id="get">How to get her</h2>
@@ -73,7 +73,7 @@ layout: base
     {% when "limited" %}<p>In her week, every new baddie on every street has a 0.7% chance to be her. Luck does not change that.</p>
     {% when "boss" %}<p>Help to win a <a href="{{ '/raids/' | relative_url }}">raid</a> in her week. The rank of the raid decides her rarity and your chance, from 20% to 36%, plus bonuses.</p>
     {% when "star" %}<p>Bark in {{ b.zone }}, a zone of <a href="{{ '/world-tour/#' | append: b.city_slug | relative_url }}">{{ b.city }}</a> that needs {{ b.loud }} loudness. Every new baddie there has a 1.5% chance to be her, or 6% once you have caught all 8 types of the zone and still miss her. Luck does not change that, but it does help her rarity.</p><p>She leaves when you go viral, but she stays on your list of found stars.</p>
-    {% when "season" %}<p>She is a reward on the Season Pass track in her month. The pass costs 299 Robux, and you can buy it when the game opens. <a href="{{ '/packs-and-seasons/#seasons' | relative_url }}">More about seasons</a>.</p>
+    {% when "season" %}<p>She is a reward on the Season Pass track in her month. The pass costs 299 Robux in the <a href="{{ '/shop/' | relative_url }}">shop</a>. <a href="{{ '/packs-and-seasons/#seasons' | relative_url }}">More about seasons</a>.</p>
     {% endcase %}
     <div class="table" tabindex="0" role="region" aria-label="Rarities"><table>
       <thead><tr><th>Rarity</th><th>Money per second</th><th>Sells for</th>{% if b.group == "boss" %}<th>Raid rank</th>{% elsif b.group == "season" %}<th>Reward</th>{% else %}<th>Barks</th><th>{% if b.group == "star" %}Chance{% else %}Zones{% endif %}</th>{% endif %}</tr></thead>

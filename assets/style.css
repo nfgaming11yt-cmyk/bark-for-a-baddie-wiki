@@ -39,6 +39,8 @@ button,input,select{font:inherit}
 .hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2rem;align-items:center;padding:2.2rem 0 1rem}
 .hero h1{font-size:clamp(3rem,7.6vw,6rem);line-height:.96;padding-left:.08em}
 .hero p{color:#fff;font-size:1.25rem;font-weight:700;line-height:1.45;max-width:36ch;margin:1.3rem 0 0}
+.play{display:inline-block;margin-top:.4rem;background:var(--yellow);color:var(--ink);border-radius:99px;padding:.7rem 1.6rem;font:600 1.3rem/1.2 Fredoka,sans-serif;text-decoration:none}
+@media (hover:hover){.play:hover{background:#fff}}
 .hero p.note{font-size:1rem;font-weight:400;max-width:48ch;margin-top:.7rem}
 .week{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;color:var(--ink);text-decoration:none;background:repeating-conic-gradient(from 0deg at 25% 60%,#fff5 0 9deg,#0000 9deg 18deg),var(--c);border:4px solid var(--ink);border-radius:30px;box-shadow:0 8px 0 var(--ink);height:17.5rem}
 .week[hidden]{display:none}

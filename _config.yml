@@ -5,8 +5,9 @@ baseurl: /bark-for-a-baddie-wiki
 markdown: kramdown
 kramdown:
   input: GFM
-game_version: 26
-updated: 24 December 2026
+game_version: 29
+updated: 25 December 2026
+play_url: https://www.roblox.com/games/130181831381310
 exclude: [README.md]
 collections:
   baddies:

@@ -32,9 +32,9 @@ A season lasts one month, changes on the 1st at 00:00 UTC, and has **20 levels**
 | Win a bark battle | 10 |
 | Finish a [daily mission](../fame/#every-day) | 20 |
 | First visit of the day | 30 |
-| Win a [raid](../raids/#ranks-and-prizes) | 20 to 50 |
+| Win a [raid](../raids/#ranks-and-prizes) | 20 to 70 |
 
-Everyone gets the free track. The Season Pass adds a second track, where every reward is fixed and shown in advance. It costs 299 Robux. You can buy it when the game opens.
+Everyone gets the free track. The Season Pass adds a second track, where every reward is fixed and shown in advance. It costs 299 Robux in the [shop](../shop/).
 
 ## Season themes
 
