@@ -1,12 +1,12 @@
-title: Bark for Baddies Wiki
-description: Every baddie in the Roblox game Bark for Baddies, in 3D, with all her looks, sizes and perks.
+title: Bark to Steal Baddies Wiki
+description: Every baddie in the Roblox game Bark to Steal Baddies, in 3D, with all her looks, sizes and perks.
 url: https://nfgaming11yt-cmyk.github.io
 baseurl: /bark-for-a-baddie-wiki
 markdown: kramdown
 kramdown:
   input: GFM
-game_version: 30
-updated: 25 December 2026
+game_version: 31
+updated: 26 December 2026
 play_url: https://www.roblox.com/games/130181831381310
 exclude: [README.md]
 collections:

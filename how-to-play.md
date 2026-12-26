@@ -57,7 +57,7 @@ After these steps, the **GOALS** box appears. It has three goals at a time, and 
 
 ## Your spot
 
-Caught baddies stand on your own spot and earn money every second. The spot holds **10 baddies**, and you can make it bigger with money, up to **20**. The Extra Room [perk](../fame/#perks) adds 10 more.
+Caught baddies stand on your own spot and earn money every second. The spot holds **10 baddies**, and you can make it bigger with money, up to **20**. The Extra Room [perk](../fame/#perks) adds 10 more. Baddies in the [Baddie Vault](../upgrades/#baddie-vault) take no spot.
 
 When it is full, sell the ones that earn the least. A baddie sells for 30 seconds of her income.
 

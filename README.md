@@ -1,6 +1,6 @@
-# Bark for Baddies Wiki
+# Bark to Steal Baddies Wiki
 
-The wiki for the Roblox game Bark for Baddies.
+The wiki for the Roblox game Bark to Steal Baddies.
 
 ## Change a guide
 

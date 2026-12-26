@@ -23,7 +23,7 @@ There are six perks with five levels each, and they stay forever. Level 1 costs 
 
 | Perk | Each level gives | At level 5 |
 |---|---|---|
-| True Fans | Going viral keeps 1 more of your best baddies. They [rest](../upgrades/#resting-baddies) first | 5 baddies |
+| True Fans | Going viral keeps 1 more of your best baddies. They wait in the [Baddie Vault](../upgrades/#baddie-vault) first | 5 baddies |
 | Trained Voice | Start 5 voice levels higher after going viral | Voice level 25 |
 | Big Crowds | 10% more baddies who [like you](../street/#crushes) | 50% more |
 | Extra Room | Room for 2 more baddies | 10 more |

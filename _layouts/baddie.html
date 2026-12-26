@@ -64,7 +64,7 @@ layout: base
       {% endcase %}
       <li><b>x1.5 as your favorite</b>Make her your favorite. While she follows you, you get x1.5 money.</li>
       <li><b>Up to x2.8 with levels</b>Each level adds 20%. She gets a glowing ring at level 3, circling lights at level 6 and wings at level 10.</li>
-      {% if b.group == "limited" or b.group == "boss" %}<li><b>She stays</b>You keep her when you go viral, but she <a href="{{ '/upgrades/#resting-baddies' | relative_url }}">rests</a> until your voice is loud enough again.</li>{% elsif b.group == "season" %}<li><b>She stays</b>She came with the Season Pass, so you keep her in both <a href="{{ '/upgrades/#going-viral' | relative_url }}">restarts</a>, and she never rests.</li>{% endif %}
+      {% if b.group == "limited" or b.group == "boss" %}<li><b>She stays</b>You keep her when you go viral, but she waits in the <a href="{{ '/upgrades/#baddie-vault' | relative_url }}">Baddie Vault</a> until your voice is loud enough again.</li>{% elsif b.group == "season" %}<li><b>She stays</b>She came with the Season Pass, so you keep her in both <a href="{{ '/upgrades/#going-viral' | relative_url }}">restarts</a>, and she never goes into the vault.</li>{% endif %}
       <li><b>What she eats</b>Treats, and baddies in the {{ b.kind }} outfit. The same rarity gives 3 points, any other gives 1.</li>
     </ul>
     <h2 id="get">How to get her</h2>

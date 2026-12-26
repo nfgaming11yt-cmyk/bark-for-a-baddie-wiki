@@ -43,18 +43,31 @@ You can restart in two ways, both at the Voice Gym under **Go viral**.
 | Cities | Stay open | All locked except Hometown |
 | Baddie Book and city stars | Stay found | Emptied |
 | Baddies bought with Robux | Stay | Stay |
-| Limited baddies and raid bosses | Stay, but rest first | Leave |
-| True Fans baddies | Stay, but rest first | Leave |
+| Limited baddies and raid bosses | Stay, but wait in the [vault](#baddie-vault) | Leave |
+| True Fans baddies | Stay, but wait in the [vault](#baddie-vault) | Leave |
 | Other baddies | Leave | Leave |
 | House, Fame, perks and earlier +50% bonuses | Stay | Stay |
 
 You always start again in Hometown. Going viral also unlocks the Viral [title](../titles/), and Superstar after 5 times.
 
-### Resting baddies
+### Baddie Vault
 
-After you go viral, the baddies who stay need a rest, except the ones you bought. A resting baddie earns nothing. You can't sell her, trade her or feed her to another baddie, and nobody can lasso her.
+After you go viral, the baddies who stay wait in the **Baddie Vault**, except the ones you bought with Robux. They take **no spot in your crew**, so you can build a new one without them. The vault is the purple bank with the round golden door, next to the Voice Gym in every city. Its sign shows how many of yours are inside.
 
-She wakes up when your voice is loud enough for a zone where her rarity walks. An Energy Drink doesn't count for that.
+![The Baddie Vault, with four baddies inside](../assets/img/vault.webp)
+
+While she is in the vault:
+
+- She earns nothing, and she can't be your favorite.
+- You can't sell her, trade her or feed her to another baddie, and nobody can lasso her.
+- You can still give her treats and raise her level.
+- She walks around in your house, where you and your visitors can see her.
+
+**How she comes out:** walk up to the vault to see how loud your voice must be for each baddie. It is the loudness of the first zone in her city where her rarity walks. An Energy Drink doesn't count. When you are loud enough and have a free spot, she comes out by herself, the best one first.
+
+**If your crew is full**, she waits. Press **Swap in** at the vault to sell your weakest baddie and make room. The game asks you first. It never picks your favorite, a limited baddie or one you bought.
+
+If your favorite goes into the vault, you lose her x1.5 money for now. She is your favorite again when she comes out, unless you have picked another one.
 
 ### Just start over
 

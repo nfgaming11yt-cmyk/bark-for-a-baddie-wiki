@@ -37,7 +37,7 @@ The player who loses a baddie gets 5 minutes of her income and 10 minutes of pro
 - players who are still in the first steps
 - players in a bark battle
 - baddies bought with Robux
-- [resting](../upgrades/#resting-baddies) baddies
+- baddies in the [Baddie Vault](../upgrades/#baddie-vault)
 
 ## Megaphones
 
